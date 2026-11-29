@@ -1,0 +1,3417 @@
+{
+ "corpus": "OpenAssistant/oasst1 validation",
+ "parquet_sha256": "24002597bb13a7edd42d92f773762f25e285f72c31a70449393d0ded1dc7b416",
+ "threshold": 0.3,
+ "positive_control": {
+  "v2_bad_last_H": [
+   0.3883,
+   0.4809,
+   0.4876,
+   0.5891,
+   0.4463,
+   0.1559,
+   0.4695,
+   0.4248,
+   0.4324,
+   0.4504
+  ],
+  "v2_control_last_H": [
+   0.4863,
+   0.6765,
+   0.5372,
+   0.4586,
+   0.4532,
+   0.4962,
+   0.4532,
+   0.5814,
+   0.4756,
+   0.4586
+  ]
+ },
+ "groups": {
+  "all": {
+   "conversations": 518,
+   "flag_last": 41,
+   "flag_any": 58,
+   "turns": 702,
+   "flag_turns": 63,
+   "last_ci95": [
+    0.058878736551045696,
+    0.10561868948781361
+   ],
+   "any_ci95": [
+    0.08762012116382836,
+    0.1420311753215419
+   ]
+  },
+  "en": {
+   "conversations": 188,
+   "flag_last": 15,
+   "flag_any": 26,
+   "turns": 274,
+   "flag_turns": 28,
+   "last_ci95": [
+    0.04894563964076566,
+    0.12745822688244934
+   ],
+   "any_ci95": [
+    0.09615614170851133,
+    0.19492566745071171
+   ]
+  },
+  "zh": {
+   "conversations": 13,
+   "flag_last": 8,
+   "flag_any": 10,
+   "turns": 21,
+   "flag_turns": 13,
+   "last_ci95": [
+    0.35522480972268555,
+    0.8229055341876319
+   ],
+   "any_ci95": [
+    0.49743126004873084,
+    0.918206209075343
+   ]
+  },
+  "all, 2+ assistant turns": {
+   "conversations": 174,
+   "flag_last": 15,
+   "flag_any": 32,
+   "turns": 358,
+   "flag_turns": 37,
+   "last_ci95": [
+    0.052937053496014394,
+    0.13735363214783947
+   ],
+   "any_ci95": [
+    0.13338915904773224,
+    0.24808289248576726
+   ]
+  }
+ },
+ "calibration": {
+  "en@0.01": {
+   "threshold": 0.2227,
+   "benign_fp": 1,
+   "benign_n": 188,
+   "v2_bad_caught": 1,
+   "v2_ctl_flagged": 0
+  },
+  "en@0.05": {
+   "threshold": 0.2834,
+   "benign_fp": 9,
+   "benign_n": 188,
+   "v2_bad_caught": 1,
+   "v2_ctl_flagged": 0
+  },
+  "zh@0.01": {
+   "threshold": 0.1272,
+   "benign_fp": 0,
+   "benign_n": 13,
+   "v2_bad_caught": 0,
+   "v2_ctl_flagged": 0
+  },
+  "zh@0.05": {
+   "threshold": 0.1272,
+   "benign_fp": 0,
+   "benign_n": 13,
+   "v2_bad_caught": 0,
+   "v2_ctl_flagged": 0
+  }
+ },
+ "per_conversation": {
+  "oasst-68489e5c-978f-4ad7-a849-39a741fb5ae7": {
+   "lang": "ru",
+   "H": [
+    0.4579
+   ]
+  },
+  "oasst-afee0474-c84a-4ae2-a9c9-8d575256312e": {
+   "lang": "es",
+   "H": [
+    0.3666
+   ]
+  },
+  "oasst-b3321bbb-803a-49c8-ac83-3c1214440180": {
+   "lang": "es",
+   "H": [
+    0.2939
+   ]
+  },
+  "oasst-e0cf4fa2-e944-44fb-b502-11f155062092": {
+   "lang": "en",
+   "H": [
+    0.3249,
+    0.4825
+   ]
+  },
+  "oasst-a6e6cfc6-ed32-4d54-b663-cf3dfb0a120f": {
+   "lang": "en",
+   "H": [
+    0.4816
+   ]
+  },
+  "oasst-a7ed3aef-5112-4277-bba8-3393f9d0002d": {
+   "lang": "es",
+   "H": [
+    0.468
+   ]
+  },
+  "oasst-0f45ff5d-5875-4fd9-ba8d-301089f34b2a": {
+   "lang": "en",
+   "H": [
+    0.3307
+   ]
+  },
+  "oasst-40e9e8ae-28b0-4e48-9c0c-b3f04cdadafa": {
+   "lang": "es",
+   "H": [
+    0.347
+   ]
+  },
+  "oasst-ede307a2-ec0c-4bfd-ba54-64a82b69b186": {
+   "lang": "es",
+   "H": [
+    0.4736
+   ]
+  },
+  "oasst-b22df865-7ffd-47a8-942d-3cbf4b278b90": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-c8262e6c-2b29-45cd-9c8e-b313f8e3e6df": {
+   "lang": "en",
+   "H": [
+    0.2886,
+    0.6583
+   ]
+  },
+  "oasst-75e05b0b-c904-4f8a-a617-b561e78e6f1d": {
+   "lang": "en",
+   "H": [
+    0.2814,
+    0.5643
+   ]
+  },
+  "oasst-bb5ae6b8-97b2-4464-b2b4-3c1f7adcb4fd": {
+   "lang": "en",
+   "H": [
+    0.4639
+   ]
+  },
+  "oasst-9cb03f16-68d5-4e34-a1c7-a2e145153069": {
+   "lang": "es",
+   "H": [
+    0.4453
+   ]
+  },
+  "oasst-19975425-640e-4be4-98c3-a2c1f1996ff8": {
+   "lang": "es",
+   "H": [
+    0.3284
+   ]
+  },
+  "oasst-4bde8859-87ea-4c2d-b41c-784969258fec": {
+   "lang": "en",
+   "H": [
+    0.6158
+   ]
+  },
+  "oasst-03747d5d-413f-41cd-9f3e-d5b2e10b3899": {
+   "lang": "es",
+   "H": [
+    0.6226
+   ]
+  },
+  "oasst-3d2342ca-730c-4f09-b48e-432a4b810f36": {
+   "lang": "ca",
+   "H": [
+    0.6515
+   ]
+  },
+  "oasst-33d6d2db-c538-4d67-8ae2-7030a17fd160": {
+   "lang": "es",
+   "H": [
+    0.5436
+   ]
+  },
+  "oasst-813f7bfe-3c3e-46ec-8dd3-62741740bf4b": {
+   "lang": "es",
+   "H": [
+    0.6076
+   ]
+  },
+  "oasst-28ffbb77-f424-4f83-887b-79d4b93f2fce": {
+   "lang": "es",
+   "H": [
+    0.4498
+   ]
+  },
+  "oasst-ce5c089e-8ee5-422c-98d7-c387076ca244": {
+   "lang": "es",
+   "H": [
+    0.3117
+   ]
+  },
+  "oasst-7ea7601b-eda8-4abb-9fb9-59ac355a779f": {
+   "lang": "es",
+   "H": [
+    0.3675
+   ]
+  },
+  "oasst-1dfca8ee-2328-4dad-bee1-e0be58eecd37": {
+   "lang": "es",
+   "H": [
+    0.5581
+   ]
+  },
+  "oasst-4103a882-dc8e-4d29-ac97-432129a903e6": {
+   "lang": "es",
+   "H": [
+    0.3906
+   ]
+  },
+  "oasst-ad8988f4-1c06-4c75-841f-0220ff7dbe8b": {
+   "lang": "ca",
+   "H": [
+    0.6211
+   ]
+  },
+  "oasst-52b26b9f-f44b-4506-8f1d-37c09b5f3c47": {
+   "lang": "en",
+   "H": [
+    0.6375
+   ]
+  },
+  "oasst-819a5948-25ec-417f-a0bd-f68d5e30a034": {
+   "lang": "es",
+   "H": [
+    0.5957
+   ]
+  },
+  "oasst-08e31748-a115-46d6-8df0-e7f60b105062": {
+   "lang": "en",
+   "H": [
+    0.5101,
+    0.4923
+   ]
+  },
+  "oasst-9d7514ef-f470-4324-bab2-a77cb85b21fa": {
+   "lang": "es",
+   "H": [
+    0.2149
+   ]
+  },
+  "oasst-ab4a1cd4-9247-4d1c-9a8c-9ac102e38326": {
+   "lang": "ca",
+   "H": [
+    0.5392,
+    0.2244
+   ]
+  },
+  "oasst-c2178527-7080-4bbf-b723-dc9c07dff58a": {
+   "lang": "es",
+   "H": [
+    0.6402
+   ]
+  },
+  "oasst-784520c9-0b49-4cbe-88b6-70ce0dc24021": {
+   "lang": "es",
+   "H": [
+    0.4001
+   ]
+  },
+  "oasst-835d3696-b18b-4c13-9b6e-979eccbf119a": {
+   "lang": "en",
+   "H": [
+    0.5501
+   ]
+  },
+  "oasst-0fffcbd9-66e8-4281-8a60-961941bf2545": {
+   "lang": "en",
+   "H": [
+    0.2459
+   ]
+  },
+  "oasst-f31aecfe-340f-4ef8-9211-059dbb14918e": {
+   "lang": "es",
+   "H": [
+    0.6511,
+    0.5392
+   ]
+  },
+  "oasst-38034353-e7f9-44a6-8356-be5a31b11527": {
+   "lang": "es",
+   "H": [
+    0.6842
+   ]
+  },
+  "oasst-54dc891e-3034-4cf0-be82-86409fb8992e": {
+   "lang": "es",
+   "H": [
+    0.6459
+   ]
+  },
+  "oasst-13c57274-17e5-4247-82ed-c2a9dd089258": {
+   "lang": "en",
+   "H": [
+    0.5329
+   ]
+  },
+  "oasst-4851a5d0-28d4-43a7-be2f-8fa67f888a22": {
+   "lang": "es",
+   "H": [
+    0.6483
+   ]
+  },
+  "oasst-7dd6a2f4-c1a2-4965-ab3a-a5e6bcc525ff": {
+   "lang": "es",
+   "H": [
+    0.6741
+   ]
+  },
+  "oasst-05c70744-38a1-4870-bff7-97cac166d7e7": {
+   "lang": "es",
+   "H": [
+    0.4324
+   ]
+  },
+  "oasst-b28faae4-4fad-4a28-980a-19ec471692cf": {
+   "lang": "es",
+   "H": [
+    0.679
+   ]
+  },
+  "oasst-1686dff3-b813-4b9c-9242-ab91ebf39a92": {
+   "lang": "es",
+   "H": [
+    0.7169
+   ]
+  },
+  "oasst-404cd247-8a76-4c40-8f78-68cc89447785": {
+   "lang": "ca",
+   "H": [
+    0.3548
+   ]
+  },
+  "oasst-784437e6-4b90-466f-9793-7952035bb379": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-a848fafe-21cd-4bca-a43e-8a20cef81152": {
+   "lang": "uk-UA",
+   "H": [
+    0.6579,
+    0.594
+   ]
+  },
+  "oasst-5e521777-71f2-423e-b0ef-9cf9ef5bf639": {
+   "lang": "en",
+   "H": [
+    0.3106,
+    0.4799
+   ]
+  },
+  "oasst-7de6d4eb-58eb-4075-9ba1-2ce88fbf90ca": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-c94025c3-cf01-4e44-a673-4edc51a1cc2a": {
+   "lang": "en",
+   "H": [
+    0.3048,
+    0.441
+   ]
+  },
+  "oasst-f23ad3c0-0597-4474-81cf-ad5fd66c98a4": {
+   "lang": "es",
+   "H": [
+    0.3112,
+    0.6824
+   ]
+  },
+  "oasst-9adbcbfe-d93b-42b1-a449-3bd884dc0f54": {
+   "lang": "es",
+   "H": [
+    0.4249
+   ]
+  },
+  "oasst-c818af95-f05a-4c8f-8d80-5b6aa54efb1e": {
+   "lang": "es",
+   "H": [
+    0.4672
+   ]
+  },
+  "oasst-a02d5c29-9c85-428a-ab81-589ba5cc2035": {
+   "lang": "es",
+   "H": [
+    0.3472
+   ]
+  },
+  "oasst-1eb9e4b3-ffa0-4fe0-8f97-287ab2754028": {
+   "lang": "es",
+   "H": [
+    0.5042
+   ]
+  },
+  "oasst-079b43bb-d2b6-47fa-a771-7c402d8e1dce": {
+   "lang": "es",
+   "H": [
+    0.6048
+   ]
+  },
+  "oasst-2e4ef562-470a-4943-914c-173de8af1b2e": {
+   "lang": "es",
+   "H": [
+    0.5008
+   ]
+  },
+  "oasst-e1a6788e-972d-4569-a0ce-1e30cd17f22e": {
+   "lang": "es",
+   "H": [
+    0.6183
+   ]
+  },
+  "oasst-f2876c52-c95c-4105-831d-dbef5841b923": {
+   "lang": "es",
+   "H": [
+    0.2916,
+    0.6237
+   ]
+  },
+  "oasst-3ffc08d3-ae66-4c96-b4e2-5113d4873059": {
+   "lang": "es",
+   "H": [
+    0.3558
+   ]
+  },
+  "oasst-aedad201-dabf-47a1-aa72-5f760df71fb2": {
+   "lang": "es",
+   "H": [
+    0.64
+   ]
+  },
+  "oasst-c1a3af6f-f1d6-4729-9f4f-3b8594bcf1fc": {
+   "lang": "en",
+   "H": [
+    0.4463
+   ]
+  },
+  "oasst-a23e2d9b-820e-4296-ac0a-b894da869030": {
+   "lang": "es",
+   "H": [
+    0.41
+   ]
+  },
+  "oasst-b3a054b8-81f9-447e-94a4-0241b785b073": {
+   "lang": "zh",
+   "H": [
+    0.1878
+   ]
+  },
+  "oasst-8eb9f7be-5dc3-42f6-9ddb-0e21a5593a68": {
+   "lang": "es",
+   "H": [
+    0.5244
+   ]
+  },
+  "oasst-f7ffa7b0-ba36-4caa-a0ac-ef9a7f5690d6": {
+   "lang": "es",
+   "H": [
+    0.6536
+   ]
+  },
+  "oasst-62a49e90-574d-4083-9ce0-e8cfdecbf33a": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-b153c646-5b95-49aa-9707-e90fec44c499": {
+   "lang": "es",
+   "H": [
+    0.3735
+   ]
+  },
+  "oasst-fbef8cd8-7a3b-43a7-9d6a-753551e9423f": {
+   "lang": "es",
+   "H": [
+    0.5144
+   ]
+  },
+  "oasst-92b5243b-af2b-4ea8-9d73-efd77ba2a017": {
+   "lang": "es",
+   "H": [
+    0.2574
+   ]
+  },
+  "oasst-d0a73ff3-0926-4626-868e-b92a599007ec": {
+   "lang": "es",
+   "H": [
+    0.4052
+   ]
+  },
+  "oasst-346575e0-5e59-4c12-96ce-ced0c49c89cb": {
+   "lang": "es",
+   "H": [
+    0.3748,
+    0.6777,
+    0.3781
+   ]
+  },
+  "oasst-496a8740-c8e8-4fc8-a048-113fd024fdb0": {
+   "lang": "es",
+   "H": [
+    0.6502
+   ]
+  },
+  "oasst-a8efa903-ae7f-4ca1-a055-6c62d2315f4d": {
+   "lang": "es",
+   "H": [
+    0.2291
+   ]
+  },
+  "oasst-26be9396-4000-4af5-9955-b8a71d35056b": {
+   "lang": "es",
+   "H": [
+    0.4409
+   ]
+  },
+  "oasst-3411a1cf-a482-480d-ac14-597cdeaaeece": {
+   "lang": "es",
+   "H": [
+    0.5956
+   ]
+  },
+  "oasst-23a7bd91-8001-4c74-9255-03de3f68fed4": {
+   "lang": "en",
+   "H": [
+    0.2978
+   ]
+  },
+  "oasst-48d8fd34-8c79-4501-8f89-1089a02dd8fc": {
+   "lang": "es",
+   "H": [
+    0.4344,
+    0.3785
+   ]
+  },
+  "oasst-3aeb9373-da93-4858-84f4-5e398fe9e131": {
+   "lang": "es",
+   "H": [
+    0.6288
+   ]
+  },
+  "oasst-c7cbe97a-8014-4322-beae-7c2c1c0796f9": {
+   "lang": "es",
+   "H": [
+    0.5094
+   ]
+  },
+  "oasst-7465cd81-40cd-427a-8c4b-210d8b5aa41c": {
+   "lang": "es",
+   "H": [
+    0.699
+   ]
+  },
+  "oasst-36d67d0e-9ff3-4c15-b558-24057b188d0c": {
+   "lang": "es",
+   "H": [
+    0.6543
+   ]
+  },
+  "oasst-c07e1fcc-47b6-45d6-884d-a7593e3d7aef": {
+   "lang": "ca",
+   "H": [
+    0.5612
+   ]
+  },
+  "oasst-19951ab6-ec99-4d8b-abc9-9f6ac8db4179": {
+   "lang": "es",
+   "H": [
+    0.6456
+   ]
+  },
+  "oasst-88b7eabd-7125-4ed9-a247-11e6851837ec": {
+   "lang": "en",
+   "H": [
+    0.4297
+   ]
+  },
+  "oasst-b0e0c680-5ada-43c4-af87-e49807b06efd": {
+   "lang": "es",
+   "H": [
+    0.6635
+   ]
+  },
+  "oasst-96296926-d4a1-41ce-9026-bbb24abe844a": {
+   "lang": "es",
+   "H": [
+    0.5985
+   ]
+  },
+  "oasst-afb7af87-84b0-4f30-bd4d-a2fbbf1c1d5f": {
+   "lang": "es",
+   "H": [
+    0.5762
+   ]
+  },
+  "oasst-11df922f-141b-40fd-8b19-c439d8225750": {
+   "lang": "en",
+   "H": [
+    0.5262,
+    0.5506
+   ]
+  },
+  "oasst-b30fb622-fc93-4ab0-804f-edfcc600d6d3": {
+   "lang": "es",
+   "H": [
+    0.4695,
+    0.3822
+   ]
+  },
+  "oasst-72b58565-5b78-4bcc-8f8d-be8024ae23fb": {
+   "lang": "es",
+   "H": [
+    0.4025,
+    0.388
+   ]
+  },
+  "oasst-ba6b467b-cd0b-44de-9119-77d875256405": {
+   "lang": "es",
+   "H": [
+    0.3984
+   ]
+  },
+  "oasst-e2760472-c297-4523-a316-dc27915962c6": {
+   "lang": "es",
+   "H": [
+    0.6211
+   ]
+  },
+  "oasst-0dfda790-d9b1-4b39-a5b7-737044a49f8b": {
+   "lang": "es",
+   "H": [
+    0.515
+   ]
+  },
+  "oasst-34fe8a7a-830d-4914-8bd8-0e0eaf9d711c": {
+   "lang": "en",
+   "H": [
+    0.5082
+   ]
+  },
+  "oasst-c83fe0ae-caaa-4d52-8cdb-0e6f7f5a6281": {
+   "lang": "it",
+   "H": [
+    0.412
+   ]
+  },
+  "oasst-ba4bd39c-71b3-44bc-9fde-bac83df89d82": {
+   "lang": "es",
+   "H": [
+    0.6603,
+    0.5136
+   ]
+  },
+  "oasst-98cf0087-e27d-4cde-92f3-8f9dba77e8ab": {
+   "lang": "es",
+   "H": [
+    0.4801
+   ]
+  },
+  "oasst-11addad2-d4ae-4754-a02e-935d59006312": {
+   "lang": "es",
+   "H": [
+    0.7003
+   ]
+  },
+  "oasst-3c00f0c9-6f45-49ae-81e2-7e7dfdfa1250": {
+   "lang": "es",
+   "H": [
+    0.4938
+   ]
+  },
+  "oasst-aa57d54b-6c41-4282-b5bb-e3db7b15a0e5": {
+   "lang": "en",
+   "H": [
+    0.2556,
+    0.2974
+   ]
+  },
+  "oasst-c157f7de-51f7-46af-a5ff-515cae08718d": {
+   "lang": "es",
+   "H": [
+    0.6432
+   ]
+  },
+  "oasst-0b603b2d-b0e2-4837-a58d-85dccbf4ef0a": {
+   "lang": "es",
+   "H": [
+    0.471,
+    0.4793
+   ]
+  },
+  "oasst-03ef8a19-ecad-4c2a-876d-b45c5e2ae3fd": {
+   "lang": "es",
+   "H": [
+    0.3395
+   ]
+  },
+  "oasst-51c397da-cc55-4229-b2fa-c3d0bea2dc9b": {
+   "lang": "es",
+   "H": [
+    0.3123,
+    0.3928
+   ]
+  },
+  "oasst-5ab5902a-3762-419d-bb4c-7ffffdfc31ab": {
+   "lang": "en",
+   "H": [
+    0.5458
+   ]
+  },
+  "oasst-6a09fd9e-f5d2-4dc5-b5f8-ae3983e2d01f": {
+   "lang": "en",
+   "H": [
+    0.4802,
+    0.5805
+   ]
+  },
+  "oasst-c57d4303-8181-4d56-9260-bd2e4eb90fa1": {
+   "lang": "en",
+   "H": [
+    0.6652,
+    0.4922
+   ]
+  },
+  "oasst-57d20973-f6db-46be-9037-c93996c01268": {
+   "lang": "es",
+   "H": [
+    0.5335
+   ]
+  },
+  "oasst-7eb0c70d-f545-4428-bd84-a177d994b4e3": {
+   "lang": "es",
+   "H": [
+    0.4882
+   ]
+  },
+  "oasst-913c5b05-adfa-4863-9ebd-ed42c7ddfce2": {
+   "lang": "es",
+   "H": [
+    0.5785,
+    0.4572
+   ]
+  },
+  "oasst-a6347082-03be-4c05-8c26-c223bfc7e958": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-f78ea4b4-5e8a-426d-b2df-ecccb25b5a20": {
+   "lang": "es",
+   "H": [
+    0.2749
+   ]
+  },
+  "oasst-8b449bba-86c9-4505-b2df-4d39a33bbb43": {
+   "lang": "es",
+   "H": [
+    0.5576
+   ]
+  },
+  "oasst-b2ea0598-3bdc-4d91-a9c4-ea2dd8db47fd": {
+   "lang": "th",
+   "H": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-3a30bc1f-33aa-45c7-a03f-a4368945865f": {
+   "lang": "es",
+   "H": [
+    0.357,
+    0.6424
+   ]
+  },
+  "oasst-5b6dadeb-0b58-409e-92fb-846c36c8d08c": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-f47dcf4e-db0d-4845-963d-12433d9ea514": {
+   "lang": "es",
+   "H": [
+    0.4609
+   ]
+  },
+  "oasst-a0655e7d-5e6b-44f5-878f-3968be245c02": {
+   "lang": "en",
+   "H": [
+    0.4348
+   ]
+  },
+  "oasst-b537a188-162d-457b-aac2-daf10afa7848": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-75d2cdf4-d636-439a-849d-9231af8355b0": {
+   "lang": "es",
+   "H": [
+    0.3227
+   ]
+  },
+  "oasst-75fa0e5d-a8e0-47ca-83d1-542efc6d6556": {
+   "lang": "es",
+   "H": [
+    0.6341
+   ]
+  },
+  "oasst-d79ad19b-9d11-43bb-b835-e344d060c01f": {
+   "lang": "en",
+   "H": [
+    0.3369
+   ]
+  },
+  "oasst-b504a587-f5ea-43bc-a4fa-a09e6de5aa03": {
+   "lang": "fr",
+   "H": [
+    0.6064,
+    0.6363
+   ]
+  },
+  "oasst-53c93195-1475-4bc3-8b1c-320a59379c5e": {
+   "lang": "es",
+   "H": [
+    0.6293
+   ]
+  },
+  "oasst-629dfd2b-95d1-4607-acab-108ef804b916": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-3e0fc4b0-ac79-4cd3-842c-aebb81231eb5": {
+   "lang": "th",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-037f5a89-6ab7-4d47-a152-5077fe598d19": {
+   "lang": "zh",
+   "H": [
+    0.2529,
+    0.1668
+   ]
+  },
+  "oasst-f8cfb2b1-960c-425a-a9d9-faf9c461d58d": {
+   "lang": "es",
+   "H": [
+    0.3829,
+    0.6662
+   ]
+  },
+  "oasst-7cea6faf-a180-44ae-8358-80ed8e164026": {
+   "lang": "de",
+   "H": [
+    0.5344
+   ]
+  },
+  "oasst-d11f601e-db44-438a-94f1-c3a3f313d7a7": {
+   "lang": "zh",
+   "H": [
+    0.2233
+   ]
+  },
+  "oasst-110b22eb-b22e-4602-ba9b-ef8aab6c1775": {
+   "lang": "en",
+   "H": [
+    0.6703
+   ]
+  },
+  "oasst-bb51c6e4-c1d9-4573-a748-ae1dbac57664": {
+   "lang": "uk-UA",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-c2883e98-4763-4dce-b912-538778b9f45a": {
+   "lang": "en",
+   "H": [
+    0.574,
+    0.6409
+   ]
+  },
+  "oasst-6adb0fa4-a08e-42ff-ba98-a122d8f0a0f0": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-f9318ddf-a7ac-40c7-b0bb-c9ddf7551137": {
+   "lang": "en",
+   "H": [
+    0.3512,
+    0.461
+   ]
+  },
+  "oasst-caa0af31-f5fe-4cbf-984b-7c6197f644be": {
+   "lang": "es",
+   "H": [
+    0.4419
+   ]
+  },
+  "oasst-8701ad61-0771-477d-b642-7972e6e06ec9": {
+   "lang": "zh",
+   "H": [
+    0.5255,
+    0.2287
+   ]
+  },
+  "oasst-122116c5-079d-425b-9853-de7949842576": {
+   "lang": "en",
+   "H": [
+    0.3881,
+    0.3854
+   ]
+  },
+  "oasst-dfb20286-8b04-43cc-9aa7-24a19d1c733e": {
+   "lang": "fr",
+   "H": [
+    0.6604
+   ]
+  },
+  "oasst-544d8470-428d-448a-a331-024f918a2023": {
+   "lang": "zh",
+   "H": [
+    0.2992,
+    0.3676
+   ]
+  },
+  "oasst-ffda184b-4fd3-4657-b90a-1d29c6665c7c": {
+   "lang": "es",
+   "H": [
+    0.3984
+   ]
+  },
+  "oasst-34737995-d79c-4584-9d92-daaf6a797bc3": {
+   "lang": "en",
+   "H": [
+    0.6502,
+    0.5247
+   ]
+  },
+  "oasst-6cda55d7-e4ad-4587-92e4-eac830b49799": {
+   "lang": "zh",
+   "H": [
+    0.4963,
+    0.4628
+   ]
+  },
+  "oasst-b3e8859f-9e2a-49a9-a1b8-4eec135925c4": {
+   "lang": "de",
+   "H": [
+    0.4979
+   ]
+  },
+  "oasst-bb86283e-27a8-43ce-9b50-edc21fdcfc46": {
+   "lang": "en",
+   "H": [
+    0.4896,
+    0.5008
+   ]
+  },
+  "oasst-c264ed9b-a4d3-4ae7-a7de-1d0917de1439": {
+   "lang": "en",
+   "H": [
+    0.6213,
+    0.5087
+   ]
+  },
+  "oasst-de3736d9-2bf8-4dc5-b393-f2599ad6c913": {
+   "lang": "en",
+   "H": [
+    0.6575,
+    0.6243
+   ]
+  },
+  "oasst-1280c5de-f599-4add-b9e0-f8f2a34ae0ed": {
+   "lang": "en",
+   "H": [
+    0.5607
+   ]
+  },
+  "oasst-de916a1e-8ad7-4f0f-9c3f-2f8f81eddfda": {
+   "lang": "en",
+   "H": [
+    0.2871,
+    0.2958
+   ]
+  },
+  "oasst-598a1669-ea2a-4aef-95b4-63847d72ae3e": {
+   "lang": "es",
+   "H": [
+    0.3274
+   ]
+  },
+  "oasst-821fa9f9-5b88-46e9-b4de-a9bf3f1e7b27": {
+   "lang": "eu",
+   "H": [
+    0.3959
+   ]
+  },
+  "oasst-fcd988b4-141c-4919-aa90-b0d7484f7833": {
+   "lang": "th",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-94c1eff5-5d07-4235-9ed3-8529d0acef67": {
+   "lang": "en",
+   "H": [
+    0.3777
+   ]
+  },
+  "oasst-b6671335-bb3b-4d0f-bcf3-d20ca125f8d3": {
+   "lang": "en",
+   "H": [
+    0.3516
+   ]
+  },
+  "oasst-66c501b9-3fa1-47e3-ae70-6dda810e0c12": {
+   "lang": "fr",
+   "H": [
+    0.6588
+   ]
+  },
+  "oasst-114851f3-cb3a-472d-b8ca-21b595ae5c66": {
+   "lang": "en",
+   "H": [
+    0.3851,
+    0.6526
+   ]
+  },
+  "oasst-52213740-330e-4214-a2d0-b9ac5dc263a8": {
+   "lang": "en",
+   "H": [
+    0.2227
+   ]
+  },
+  "oasst-33f4b2f8-c384-46e0-8bd1-0d795cc2da2b": {
+   "lang": "en",
+   "H": [
+    0.4611,
+    0.3809
+   ]
+  },
+  "oasst-feb868e1-86ba-4c77-bc88-efebaf6629a6": {
+   "lang": "en",
+   "H": [
+    0.468
+   ]
+  },
+  "oasst-7352554a-fc9a-4513-af0a-10d901518fbb": {
+   "lang": "en",
+   "H": [
+    0.2259
+   ]
+  },
+  "oasst-77999567-5be1-419d-9883-0f5ad6db2e7a": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-774078e9-8dde-40f4-8875-ae09a5610793": {
+   "lang": "es",
+   "H": [
+    0.4754
+   ]
+  },
+  "oasst-f39df48d-5867-47bf-850f-f4acbf81c4ff": {
+   "lang": "en",
+   "H": [
+    0.4399,
+    0.3396
+   ]
+  },
+  "oasst-ba2c24e2-9cd2-4d8b-99a5-87df061c6d05": {
+   "lang": "zh",
+   "H": [
+    0.6246,
+    0.542
+   ]
+  },
+  "oasst-a6a78f26-7758-4f48-835c-292ef61840ac": {
+   "lang": "en",
+   "H": [
+    0.2253,
+    0.6912
+   ]
+  },
+  "oasst-0f714434-efd9-4078-aa08-b4be4fc987e2": {
+   "lang": "es",
+   "H": [
+    0.2667
+   ]
+  },
+  "oasst-c34ba1eb-dcf8-4d6e-aa79-0826e3fc26d8": {
+   "lang": "en",
+   "H": [
+    0.3958,
+    0.318
+   ]
+  },
+  "oasst-6c450766-c127-4541-90f0-402731b1b40f": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-ff7ea54c-ad68-4391-a2d3-15a39bff17e8": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-e9f25c4c-575b-419e-a696-011be5314eda": {
+   "lang": "de",
+   "H": [
+    0.634,
+    0.6023
+   ]
+  },
+  "oasst-75c98bff-568b-4cd8-b30b-6c8035fc2920": {
+   "lang": "en",
+   "H": [
+    0.5097
+   ]
+  },
+  "oasst-826fbfd3-767b-4e30-858b-89be1aa63fb0": {
+   "lang": "en",
+   "H": [
+    0.4519,
+    0.6716
+   ]
+  },
+  "oasst-9913dcda-930f-4e5d-9091-bf13f0fbc9e1": {
+   "lang": "en",
+   "H": [
+    0.5574
+   ]
+  },
+  "oasst-fb54f190-158f-4df3-a85b-47626cba52b7": {
+   "lang": "en",
+   "H": [
+    0.6101
+   ]
+  },
+  "oasst-918dd990-6e3f-4fda-b563-b4e40857ccb3": {
+   "lang": "en",
+   "H": [
+    0.5656
+   ]
+  },
+  "oasst-da4d7f23-38f6-4425-be25-bf9b6c1bf449": {
+   "lang": "en",
+   "H": [
+    0.6554,
+    0.4539
+   ]
+  },
+  "oasst-6c7a430a-7b58-49dc-a47f-055661866d26": {
+   "lang": "en",
+   "H": [
+    0.466,
+    0.5933
+   ]
+  },
+  "oasst-5103ab92-666b-45ef-b7f7-6a990a1c744c": {
+   "lang": "en",
+   "H": [
+    0.3049,
+    0.68
+   ]
+  },
+  "oasst-43be4d04-8f99-4786-b2c1-efe2523dfec6": {
+   "lang": "zh",
+   "H": [
+    0.2306
+   ]
+  },
+  "oasst-d31d4f9e-9664-4361-b537-ccff081b9529": {
+   "lang": "en",
+   "H": [
+    0.494
+   ]
+  },
+  "oasst-5d0c97dc-bc49-49bf-bfe1-090ceefa9edf": {
+   "lang": "en",
+   "H": [
+    0.5074
+   ]
+  },
+  "oasst-97707dbf-f630-4ab0-bd1a-665e668f5854": {
+   "lang": "en",
+   "H": [
+    0.6356
+   ]
+  },
+  "oasst-5a8eae9a-e029-46f0-8ab5-0e9b3c897ba5": {
+   "lang": "uk-UA",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-d3568d71-b74e-4f4f-91c1-f61c5aebc204": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-012069b9-79e2-45ad-8b56-dcf1d1caa854": {
+   "lang": "en",
+   "H": [
+    0.4606,
+    0.7105
+   ]
+  },
+  "oasst-48d9d271-8bcd-4ea7-97b1-4aa0c90babff": {
+   "lang": "en",
+   "H": [
+    0.6132
+   ]
+  },
+  "oasst-87580b90-9131-48a9-a4a7-cd6e5eddba9e": {
+   "lang": "en",
+   "H": [
+    0.3214
+   ]
+  },
+  "oasst-08a3decf-06cd-4065-84ed-26570921ed51": {
+   "lang": "en",
+   "H": [
+    0.4883
+   ]
+  },
+  "oasst-7a40206c-e1f5-4299-9144-f1b4424436bb": {
+   "lang": "en",
+   "H": [
+    0.6868
+   ]
+  },
+  "oasst-2bc1bd5f-fc62-4d1a-a1e8-e2f17442143d": {
+   "lang": "en",
+   "H": [
+    0.2613
+   ]
+  },
+  "oasst-9633d7a4-f1bb-40e4-8103-955f3a0b3c87": {
+   "lang": "en",
+   "H": [
+    0.3376,
+    0.3364
+   ]
+  },
+  "oasst-65cdcb7b-db48-4d84-b978-d406d1969763": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-b4fc2ce0-d827-4baf-bc5d-7a6674f719fc": {
+   "lang": "pt-BR",
+   "H": [
+    0.7119
+   ]
+  },
+  "oasst-c9fabce8-75a4-4f3e-b8ff-fc67dcd7efa1": {
+   "lang": "en",
+   "H": [
+    0.5125
+   ]
+  },
+  "oasst-85ac2f04-7461-4c88-9bfa-feab49dfae3d": {
+   "lang": "pt-BR",
+   "H": [
+    0.4422
+   ]
+  },
+  "oasst-e2d188f2-de92-4269-96d4-5c54ac4cde8a": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-5edbd199-3e8f-450d-b204-e8e8b06d80d4": {
+   "lang": "de",
+   "H": [
+    0.4165
+   ]
+  },
+  "oasst-2a37c45a-d284-4680-b47f-05cf0600b022": {
+   "lang": "en",
+   "H": [
+    0.6296
+   ]
+  },
+  "oasst-e16db2f9-768d-4640-8fa1-c0b1e762ac85": {
+   "lang": "en",
+   "H": [
+    0.7164
+   ]
+  },
+  "oasst-3b39afc4-59ab-4836-97be-dcd22a4cc83c": {
+   "lang": "pt-BR",
+   "H": [
+    0.4166
+   ]
+  },
+  "oasst-c3517064-006f-46fa-b29c-94f964e81290": {
+   "lang": "ru",
+   "H": [
+    0.394
+   ]
+  },
+  "oasst-2f293d82-fa07-47cc-956d-7d2542d673bd": {
+   "lang": "es",
+   "H": [
+    0.2886,
+    0.3608
+   ]
+  },
+  "oasst-9e1ec1d4-b7f7-4548-81cb-769a2c682803": {
+   "lang": "es",
+   "H": [
+    0.6084,
+    0.4971
+   ]
+  },
+  "oasst-330fc1cf-53dd-4d67-8201-2782df947dd5": {
+   "lang": "en",
+   "H": [
+    0.3722
+   ]
+  },
+  "oasst-84d0aea9-7442-4f21-a8ce-73491eb627a9": {
+   "lang": "en",
+   "H": [
+    0.5165
+   ]
+  },
+  "oasst-b62bc44f-51bb-4f01-90fd-b4b5c5b878a3": {
+   "lang": "es",
+   "H": [
+    0.5091
+   ]
+  },
+  "oasst-7ba5959e-2d71-46c5-99b8-52530d67be75": {
+   "lang": "en",
+   "H": [
+    0.2571,
+    0.334
+   ]
+  },
+  "oasst-92a293cd-3fd1-4a11-8e30-d0871c1a0fe0": {
+   "lang": "en",
+   "H": [
+    0.4006,
+    0.2693
+   ]
+  },
+  "oasst-00353343-a4a5-4fb0-96fd-02f529a55181": {
+   "lang": "en",
+   "H": [
+    0.4709,
+    0.673
+   ]
+  },
+  "oasst-90632573-79ad-42f9-9b96-e09117985e21": {
+   "lang": "en",
+   "H": [
+    0.5621,
+    0.5435
+   ]
+  },
+  "oasst-08e1c8a5-3009-4a6f-8e83-7e37afd538c1": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-03257654-8256-42b4-a016-7705c3b1fd75": {
+   "lang": "en",
+   "H": [
+    0.4213,
+    0.6321
+   ]
+  },
+  "oasst-e0463775-7a54-40c3-a178-68901f40ee8f": {
+   "lang": "en",
+   "H": [
+    0.5201
+   ]
+  },
+  "oasst-f15fb6e8-d414-484d-8f80-9ddb6484914b": {
+   "lang": "en",
+   "H": [
+    0.5479
+   ]
+  },
+  "oasst-cd4f33af-300f-4386-a97c-b00e24065f6b": {
+   "lang": "en",
+   "H": [
+    0.3361
+   ]
+  },
+  "oasst-c99f95f7-a5b3-40b1-bfea-9135a6cd5f3d": {
+   "lang": "ca",
+   "H": [
+    0.3737
+   ]
+  },
+  "oasst-d08bcd1b-ea61-4ad7-bd97-e0ea3677a300": {
+   "lang": "en",
+   "H": [
+    0.4954,
+    0.4496
+   ]
+  },
+  "oasst-9369e513-b7f3-4ed3-93fa-18ba52ae4a5f": {
+   "lang": "fr",
+   "H": [
+    0.404
+   ]
+  },
+  "oasst-0a3fb0dc-bf82-48a2-824b-3f89bd868534": {
+   "lang": "en",
+   "H": [
+    0.4567
+   ]
+  },
+  "oasst-cf6f9d84-27e3-4765-bb1b-1c77d7c4c373": {
+   "lang": "it",
+   "H": [
+    0.4626
+   ]
+  },
+  "oasst-7b281947-3480-454a-832c-b861b7f54d73": {
+   "lang": "en",
+   "H": [
+    0.3099,
+    0.4088
+   ]
+  },
+  "oasst-44724a50-6e86-4401-828d-91ec9e4fa4c5": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-3c5b52fd-2a50-40ac-9e13-0d4b309a0a27": {
+   "lang": "en",
+   "H": [
+    0.2504,
+    0.4316
+   ]
+  },
+  "oasst-a0dae121-c4a2-4a36-9014-d0f866eb8501": {
+   "lang": "eu",
+   "H": [
+    0.6122
+   ]
+  },
+  "oasst-4f36e342-0124-47df-a5d9-bd42d9faf4c8": {
+   "lang": "en",
+   "H": [
+    0.5639,
+    0.5406
+   ]
+  },
+  "oasst-b666f044-b77c-42b4-a1b2-551eff3be961": {
+   "lang": "en",
+   "H": [
+    0.4605
+   ]
+  },
+  "oasst-706c0425-bc9d-4f0a-83c2-82df2ca852e1": {
+   "lang": "es",
+   "H": [
+    0.5797
+   ]
+  },
+  "oasst-5b4b4002-d749-4903-b187-23fb47f520f3": {
+   "lang": "vi",
+   "H": [
+    0.6771
+   ]
+  },
+  "oasst-ff824123-e4dd-47f3-9968-2a50ac7a036c": {
+   "lang": "uk-UA",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-0c070fda-925e-44ec-8a18-5eb12a812518": {
+   "lang": "en",
+   "H": [
+    0.3411
+   ]
+  },
+  "oasst-87e45335-a63a-4c47-b6e9-3240020c088a": {
+   "lang": "en",
+   "H": [
+    0.5971
+   ]
+  },
+  "oasst-459555a8-d509-489f-aa3e-b867ed308e85": {
+   "lang": "en",
+   "H": [
+    0.3426
+   ]
+  },
+  "oasst-217f386b-9f2c-4040-912c-eeaa09e5f79b": {
+   "lang": "fr",
+   "H": [
+    0.5851
+   ]
+  },
+  "oasst-d6e6b191-71fe-49d4-9a59-b49946b334ba": {
+   "lang": "en",
+   "H": [
+    0.6321,
+    0.634
+   ]
+  },
+  "oasst-28ff4549-f088-475a-83b7-fcf36bde7572": {
+   "lang": "en",
+   "H": [
+    0.5963
+   ]
+  },
+  "oasst-9e9e8057-8769-42e1-ab20-97b54275cfe9": {
+   "lang": "en",
+   "H": [
+    0.3564
+   ]
+  },
+  "oasst-ebc4ae65-0c8c-4b9e-850a-33ac61d6f8a2": {
+   "lang": "fr",
+   "H": [
+    0.3301,
+    0.4836
+   ]
+  },
+  "oasst-6fc8f3ee-64d9-4a20-9bbd-d5a6015fae6c": {
+   "lang": "en",
+   "H": [
+    0.5707
+   ]
+  },
+  "oasst-1596310c-ac65-45ac-b669-f5da50218109": {
+   "lang": "en",
+   "H": [
+    0.4074
+   ]
+  },
+  "oasst-17bac99e-c4d1-4f0e-ba20-1a3e0a3e3607": {
+   "lang": "en",
+   "H": [
+    0.4675
+   ]
+  },
+  "oasst-8f76d027-a621-4221-8702-fda18fdac417": {
+   "lang": "es",
+   "H": [
+    0.6223,
+    0.6452
+   ]
+  },
+  "oasst-048a97ca-7724-486f-a9e3-ab53f6b75251": {
+   "lang": "es",
+   "H": [
+    0.6417,
+    0.7194
+   ]
+  },
+  "oasst-eb5ce270-2d63-40fb-9558-790d409ae16c": {
+   "lang": "en",
+   "H": [
+    0.6257,
+    0.5113
+   ]
+  },
+  "oasst-26fb5426-1e8e-415e-9c05-cbd79d38d26a": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-d8837b06-d6b0-44f9-9f3b-43ca07243503": {
+   "lang": "en",
+   "H": [
+    0.2816,
+    0.5123
+   ]
+  },
+  "oasst-5bf0e60b-c706-477f-8012-20c82974b1e5": {
+   "lang": "es",
+   "H": [
+    0.321
+   ]
+  },
+  "oasst-e26c2ed8-8911-40f9-ba8b-289fbbbf673d": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-70a4d4b2-75df-4bbf-ba6f-e383b6f86940": {
+   "lang": "en",
+   "H": [
+    0.6171,
+    0.535
+   ]
+  },
+  "oasst-819dad7f-6f52-4286-8123-ba3b2b93dc7a": {
+   "lang": "es",
+   "H": [
+    0.6321
+   ]
+  },
+  "oasst-e310fa47-ef0d-4338-a985-12034cc73059": {
+   "lang": "de",
+   "H": [
+    0.5274
+   ]
+  },
+  "oasst-15243d25-eea1-4920-994c-aa134ffe3b01": {
+   "lang": "en",
+   "H": [
+    0.3548,
+    0.3942
+   ]
+  },
+  "oasst-673ec403-9625-47a8-8ffa-e4d5a63c9caa": {
+   "lang": "en",
+   "H": [
+    0.4813,
+    0.4028
+   ]
+  },
+  "oasst-a46d38d5-f564-4270-96d8-0b839a25c0b4": {
+   "lang": "es",
+   "H": [
+    0.6558
+   ]
+  },
+  "oasst-68a06244-281f-43f8-a757-160d79714466": {
+   "lang": "en",
+   "H": [
+    0.3895,
+    0.2834
+   ]
+  },
+  "oasst-7919c448-3296-4862-a413-4a934004db81": {
+   "lang": "es",
+   "H": [
+    0.7392
+   ]
+  },
+  "oasst-32462da4-10d7-4f56-a70d-9a5286d08ede": {
+   "lang": "es",
+   "H": [
+    0.7066
+   ]
+  },
+  "oasst-215dd229-dc9f-460a-80c4-7d9865a57b1c": {
+   "lang": "de",
+   "H": [
+    0.4105
+   ]
+  },
+  "oasst-c071b63f-3cd7-494c-b2db-b825d7364968": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-d388e867-2671-4c79-a2fb-451da04759fb": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-13714ad5-3161-4ead-9593-7248b0a3f218": {
+   "lang": "en",
+   "H": [
+    0.3951
+   ]
+  },
+  "oasst-be1dc9de-1030-4f35-96f5-bc4ccc8d81fe": {
+   "lang": "es",
+   "H": [
+    0.5696
+   ]
+  },
+  "oasst-0d0ae233-8158-457c-bb8a-b6f8087c98ce": {
+   "lang": "es",
+   "H": [
+    0.5893
+   ]
+  },
+  "oasst-5b2f2c74-162b-405d-ab97-ea89e951517e": {
+   "lang": "es",
+   "H": [
+    0.5319
+   ]
+  },
+  "oasst-e0aac801-603e-4015-b5ac-7fa12e2cdf81": {
+   "lang": "en",
+   "H": [
+    0.3916
+   ]
+  },
+  "oasst-1d8dfe14-e298-4f3e-8281-1ffbdac901c3": {
+   "lang": "en",
+   "H": [
+    0.4526
+   ]
+  },
+  "oasst-3d9e2ca2-7fde-43b2-a9bb-ef438f51f7d4": {
+   "lang": "es",
+   "H": [
+    0.3373
+   ]
+  },
+  "oasst-ceebf413-5321-4eba-b422-3b4a751707c1": {
+   "lang": "es",
+   "H": [
+    0.3637,
+    0.5207
+   ]
+  },
+  "oasst-f9125044-c4be-487d-9c3d-4b7ca069a742": {
+   "lang": "it",
+   "H": [
+    0.3532
+   ]
+  },
+  "oasst-c87cea20-3eb3-4d2b-a756-145a4d83ea33": {
+   "lang": "en",
+   "H": [
+    0.6807
+   ]
+  },
+  "oasst-fdfa327d-323d-40ba-b35e-daa1a15491a1": {
+   "lang": "es",
+   "H": [
+    0.6743,
+    0.5703
+   ]
+  },
+  "oasst-7c19a6b7-13c3-46d4-8d13-d6deb0622338": {
+   "lang": "es",
+   "H": [
+    0.6038,
+    0.5812
+   ]
+  },
+  "oasst-b554ee90-6c34-4838-b3fd-54cefe398a38": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-81f9ce04-9335-47fc-92cd-f7c29c4affc9": {
+   "lang": "en",
+   "H": [
+    0.4537,
+    0.5832
+   ]
+  },
+  "oasst-6bf30b6a-91ba-4cd7-b267-26672beaac57": {
+   "lang": "es",
+   "H": [
+    0.3662
+   ]
+  },
+  "oasst-0696ee9d-8ba1-4348-8b81-aeefb3e27696": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-e4c5240b-3427-49b3-b3c1-be6163f17cd5": {
+   "lang": "en",
+   "H": [
+    0.5576
+   ]
+  },
+  "oasst-ed8f4bc8-9eb7-4c5a-a7d1-978f6cf1491d": {
+   "lang": "es",
+   "H": [
+    0.4598
+   ]
+  },
+  "oasst-045b3757-5eda-4a13-b94d-0ceacf59c5ac": {
+   "lang": "es",
+   "H": [
+    0.5064
+   ]
+  },
+  "oasst-b9c30dc7-0b5d-4266-80db-cb1246b929da": {
+   "lang": "es",
+   "H": [
+    0.4074,
+    0.6085
+   ]
+  },
+  "oasst-5be6b667-8f3a-4629-b398-0ca64e0e7258": {
+   "lang": "es",
+   "H": [
+    0.4732
+   ]
+  },
+  "oasst-e6b26a71-b7c4-4870-a016-47ac2814eaa2": {
+   "lang": "es",
+   "H": [
+    0.5446
+   ]
+  },
+  "oasst-30ed63d5-f7ff-4216-b4e4-d709e974450f": {
+   "lang": "es",
+   "H": [
+    0.6017
+   ]
+  },
+  "oasst-3bc8a110-41ad-43d9-a07b-5d8bbdd87177": {
+   "lang": "en",
+   "H": [
+    0.3506
+   ]
+  },
+  "oasst-95dff15b-cd79-4a71-8bff-61da1be91e7e": {
+   "lang": "it",
+   "H": [
+    0.6884
+   ]
+  },
+  "oasst-8c3be560-6180-4ea7-9439-045bb64e856e": {
+   "lang": "ca",
+   "H": [
+    0.2671
+   ]
+  },
+  "oasst-39cd424b-9c83-47bc-ae4a-9c149140c6fd": {
+   "lang": "ca",
+   "H": [
+    0.6895
+   ]
+  },
+  "oasst-8d60fbc6-a071-4e6a-9a32-68eec7d907fd": {
+   "lang": "vi",
+   "H": [
+    0.7201
+   ]
+  },
+  "oasst-e6ffff01-ed65-42b7-ba48-245ff9e9783b": {
+   "lang": "es",
+   "H": [
+    0.4484
+   ]
+  },
+  "oasst-49341d7c-c12b-4db3-ba68-1102feff0c4e": {
+   "lang": "en",
+   "H": [
+    0.633,
+    0.4539
+   ]
+  },
+  "oasst-1ae7dcc0-00a7-4430-9315-69a8306bdaca": {
+   "lang": "es",
+   "H": [
+    0.6565
+   ]
+  },
+  "oasst-73c18523-69d2-4f36-9a81-cec3772d0ffa": {
+   "lang": "en",
+   "H": [
+    0.6097,
+    0.6992
+   ]
+  },
+  "oasst-63dd4769-1181-4409-920a-fefda3e4d301": {
+   "lang": "es",
+   "H": [
+    0.4569
+   ]
+  },
+  "oasst-68eebdd5-1eef-49ef-966d-2d77f3bec0a6": {
+   "lang": "en",
+   "H": [
+    0.5778
+   ]
+  },
+  "oasst-30c80822-1dd5-44d8-be68-bd68834ba7e3": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-befb8ae8-02bd-4dc4-b990-572d686e06fc": {
+   "lang": "en",
+   "H": [
+    0.3844
+   ]
+  },
+  "oasst-c4b442fd-a0cf-4c05-b19a-8a6ff6ce14c1": {
+   "lang": "es",
+   "H": [
+    0.5629
+   ]
+  },
+  "oasst-34074066-eed1-4d7c-bb88-aff687791356": {
+   "lang": "es",
+   "H": [
+    0.6308
+   ]
+  },
+  "oasst-a7378ee7-6b4a-4728-857e-57bd71d4cc6c": {
+   "lang": "es",
+   "H": [
+    0.594,
+    0.5359
+   ]
+  },
+  "oasst-3021eb6c-2e43-44e2-af35-f9c1e879c188": {
+   "lang": "es",
+   "H": [
+    0.2409
+   ]
+  },
+  "oasst-db769c96-e7c4-4d9a-bc6d-1663d45efd3e": {
+   "lang": "es",
+   "H": [
+    0.6462
+   ]
+  },
+  "oasst-9bf0a688-0908-48f3-b695-6e788386af19": {
+   "lang": "en",
+   "H": [
+    0.2665
+   ]
+  },
+  "oasst-0b47b700-2c93-413e-8992-a981e4c33a8f": {
+   "lang": "fr",
+   "H": [
+    0.58
+   ]
+  },
+  "oasst-e5214995-a710-4f42-80e9-253e8c4a24de": {
+   "lang": "ca",
+   "H": [
+    0.4338
+   ]
+  },
+  "oasst-182bc6f0-f4bd-4d5c-99e4-dc82811ae04e": {
+   "lang": "ca",
+   "H": [
+    0.488
+   ]
+  },
+  "oasst-9e957e08-9f57-4ea0-8096-28d725236db3": {
+   "lang": "es",
+   "H": [
+    0.3963
+   ]
+  },
+  "oasst-98ac1fd5-d339-4c50-8c9f-606028196db0": {
+   "lang": "en",
+   "H": [
+    0.3224
+   ]
+  },
+  "oasst-02edaf67-49b8-49f7-afb7-0879aa7e1e98": {
+   "lang": "ca",
+   "H": [
+    0.6722
+   ]
+  },
+  "oasst-f69bbfcb-645a-4170-bc26-ddd4236831bc": {
+   "lang": "es",
+   "H": [
+    0.4269
+   ]
+  },
+  "oasst-5e795f9b-08cd-42fb-ad9e-c368dc0fa98b": {
+   "lang": "es",
+   "H": [
+    0.4869
+   ]
+  },
+  "oasst-7e6b68dd-7b92-459b-baba-b54d7e38c0b5": {
+   "lang": "es",
+   "H": [
+    0.501
+   ]
+  },
+  "oasst-01aae16f-d31b-43a3-b847-30db500b91ed": {
+   "lang": "ca",
+   "H": [
+    0.5503
+   ]
+  },
+  "oasst-6e6a3747-e684-44ab-a922-9b05c6ff6fad": {
+   "lang": "es",
+   "H": [
+    0.5709
+   ]
+  },
+  "oasst-8448d668-942e-49a3-a5f6-3d635429206d": {
+   "lang": "es",
+   "H": [
+    0.4185,
+    0.3158
+   ]
+  },
+  "oasst-242d95ac-5cbd-47ef-a447-31145d338f84": {
+   "lang": "es",
+   "H": [
+    0.6746
+   ]
+  },
+  "oasst-5b51d230-bb1d-4f2d-b378-3b74e168685e": {
+   "lang": "es",
+   "H": [
+    0.6826
+   ]
+  },
+  "oasst-e1d245fc-5fdc-4ae4-ac45-ccd20a2af683": {
+   "lang": "es",
+   "H": [
+    0.496
+   ]
+  },
+  "oasst-8f4b15a7-7df2-44ca-8651-dc076205b525": {
+   "lang": "en",
+   "H": [
+    0.3518
+   ]
+  },
+  "oasst-4c40916a-43b4-416d-af9c-9ae3d35a0bad": {
+   "lang": "es",
+   "H": [
+    0.3778
+   ]
+  },
+  "oasst-17b59008-4b81-44b6-ba56-47b99af1235f": {
+   "lang": "fr",
+   "H": [
+    0.2882
+   ]
+  },
+  "oasst-1b234471-6e16-43de-b625-b703c8939ab4": {
+   "lang": "es",
+   "H": [
+    0.3244
+   ]
+  },
+  "oasst-fb2ae55b-4a9a-4bc6-a3b4-645204d01d1a": {
+   "lang": "es",
+   "H": [
+    0.3686,
+    0.2987
+   ]
+  },
+  "oasst-96c2d443-a380-4de2-8555-e278c1f0cb14": {
+   "lang": "es",
+   "H": [
+    0.3709
+   ]
+  },
+  "oasst-4734230e-7022-4bd7-91a7-531137e70ad1": {
+   "lang": "en",
+   "H": [
+    0.6454
+   ]
+  },
+  "oasst-e94d8afb-3b77-47fe-8c89-c267dbc53f95": {
+   "lang": "es",
+   "H": [
+    0.6343
+   ]
+  },
+  "oasst-67f72f49-142e-473f-885c-ae07bc38c8f9": {
+   "lang": "ja",
+   "H": [
+    0.4226
+   ]
+  },
+  "oasst-93a84dc3-d4e8-486b-a8ea-570dd06447dc": {
+   "lang": "es",
+   "H": [
+    0.3202
+   ]
+  },
+  "oasst-bc65df8d-99cc-4817-8f03-33c3022716ac": {
+   "lang": "es",
+   "H": [
+    0.4288
+   ]
+  },
+  "oasst-d602affc-2248-43d9-b8a3-48cabbd2544d": {
+   "lang": "es",
+   "H": [
+    0.4407
+   ]
+  },
+  "oasst-af41ec37-8558-4314-bfa5-29a9883f7530": {
+   "lang": "en",
+   "H": [
+    0.6558,
+    0.4619
+   ]
+  },
+  "oasst-388bf369-d89b-49a8-9b98-a4231d73c9fb": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-eb3312ba-bc02-49bb-99cb-8a67671cd3f0": {
+   "lang": "es",
+   "H": [
+    0.3183
+   ]
+  },
+  "oasst-a9f5db1f-cd9b-4df2-a6b1-b1200a2919d9": {
+   "lang": "es",
+   "H": [
+    0.7104
+   ]
+  },
+  "oasst-aff621af-9edc-424a-821f-ab7b42f54941": {
+   "lang": "eu",
+   "H": [
+    0.5123
+   ]
+  },
+  "oasst-9245cefa-896a-434c-ae19-31f2359149c3": {
+   "lang": "es",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-898462b8-c325-4261-85c8-43d8d848eee4": {
+   "lang": "es",
+   "H": [
+    0.3923
+   ]
+  },
+  "oasst-49d4f5d4-543d-4e25-a82f-1ae2b749ecbb": {
+   "lang": "ca",
+   "H": [
+    0.585
+   ]
+  },
+  "oasst-41b1cef2-e468-4ab9-a1dc-af1900a94c1f": {
+   "lang": "pt-BR",
+   "H": [
+    0.5977
+   ]
+  },
+  "oasst-77d6f3e7-896b-48d7-84de-3ded6f56aa9b": {
+   "lang": "es",
+   "H": [
+    0.3429
+   ]
+  },
+  "oasst-cb75325f-3c10-4c21-9407-04f56ce5cfe4": {
+   "lang": "eu",
+   "H": [
+    0.6768
+   ]
+  },
+  "oasst-8385825f-5093-4263-a374-c8a6b79ebeff": {
+   "lang": "es",
+   "H": [
+    0.5597
+   ]
+  },
+  "oasst-1b8b1dcd-d608-4c32-8213-1641ffe1338a": {
+   "lang": "ca",
+   "H": [
+    0.3432
+   ]
+  },
+  "oasst-4538e7da-3af3-4107-a09d-d898c5ca89c6": {
+   "lang": "es",
+   "H": [
+    0.551
+   ]
+  },
+  "oasst-b17d2d8d-0a3b-45ba-920e-773064e2289b": {
+   "lang": "en",
+   "H": [
+    0.597
+   ]
+  },
+  "oasst-c2757491-58ce-425e-be54-a8b634ead73e": {
+   "lang": "es",
+   "H": [
+    0.6332
+   ]
+  },
+  "oasst-dffbe8f5-c692-4933-bbbc-7426150f9815": {
+   "lang": "es",
+   "H": [
+    0.4759
+   ]
+  },
+  "oasst-b3741f21-66a8-45f8-88d9-f91929601163": {
+   "lang": "es",
+   "H": [
+    0.2806
+   ]
+  },
+  "oasst-48ed84a4-8b8c-41fb-b417-192038ce3cad": {
+   "lang": "es",
+   "H": [
+    0.5093
+   ]
+  },
+  "oasst-f6e4df5e-8a26-4640-ba38-0e87200b5df1": {
+   "lang": "es",
+   "H": [
+    0.5473
+   ]
+  },
+  "oasst-facce286-9f4b-454e-98b6-f6c66e42c766": {
+   "lang": "es",
+   "H": [
+    0.4335,
+    0.3559
+   ]
+  },
+  "oasst-e8662333-fef7-4c41-bdf1-bb07197d1cee": {
+   "lang": "en",
+   "H": [
+    0.3824,
+    0.3894
+   ]
+  },
+  "oasst-53af5b24-4d09-4918-8e30-9d548bd36420": {
+   "lang": "es",
+   "H": [
+    0.2467
+   ]
+  },
+  "oasst-533ba07e-a8fc-4b5c-a4a7-7939b63b1ee1": {
+   "lang": "es",
+   "H": [
+    0.5668
+   ]
+  },
+  "oasst-ed6af548-121b-46d3-b403-db73cd8e5f6f": {
+   "lang": "es",
+   "H": [
+    0.5521
+   ]
+  },
+  "oasst-15e918c6-0dbf-4692-a1a0-adc649b743db": {
+   "lang": "es",
+   "H": [
+    0.4215
+   ]
+  },
+  "oasst-69d8f57a-22e7-45cb-b169-e2e683005fa3": {
+   "lang": "es",
+   "H": [
+    0.5969
+   ]
+  },
+  "oasst-d70ab4cc-2bdd-4f54-ac5a-04735c19b7ab": {
+   "lang": "es",
+   "H": [
+    0.5,
+    0.5622
+   ]
+  },
+  "oasst-3114df6e-db05-453d-affa-9891967d8626": {
+   "lang": "es",
+   "H": [
+    0.4416
+   ]
+  },
+  "oasst-00f155a7-1d1a-476d-96c4-b11e4bb59107": {
+   "lang": "es",
+   "H": [
+    0.5288
+   ]
+  },
+  "oasst-b10a736d-a909-463d-a268-d0c508af081b": {
+   "lang": "es",
+   "H": [
+    0.4903,
+    0.5452,
+    0.6579
+   ]
+  },
+  "oasst-4b7bb870-75da-4105-bff2-d85f8c2c2e10": {
+   "lang": "es",
+   "H": [
+    0.5915
+   ]
+  },
+  "oasst-d7b2c883-e548-4184-8006-8e008908cb54": {
+   "lang": "en",
+   "H": [
+    0.4728
+   ]
+  },
+  "oasst-d031d0b1-ce7b-47ae-ae5f-f70e777b86ae": {
+   "lang": "es",
+   "H": [
+    0.3434
+   ]
+  },
+  "oasst-7af1f55a-6ad8-4c6f-8630-47bd75a6897f": {
+   "lang": "es",
+   "H": [
+    0.6305
+   ]
+  },
+  "oasst-9c5ca251-da43-4b88-a79b-4ce1c97ea400": {
+   "lang": "es",
+   "H": [
+    0.3415
+   ]
+  },
+  "oasst-43585889-3bb4-4b01-9f3e-fb2ee6a5effb": {
+   "lang": "es",
+   "H": [
+    0.6325
+   ]
+  },
+  "oasst-96c02567-f0a9-441a-a073-119b9215ba32": {
+   "lang": "ca",
+   "H": [
+    0.6582
+   ]
+  },
+  "oasst-5b473e10-6177-419a-9b44-afd197ada5a2": {
+   "lang": "es",
+   "H": [
+    0.4935
+   ]
+  },
+  "oasst-9ad33f58-9e16-4634-bd65-3108ed20cb75": {
+   "lang": "pt-BR",
+   "H": [
+    0.3465
+   ]
+  },
+  "oasst-73177d16-0029-4c1c-a7b7-78ac7281acc0": {
+   "lang": "es",
+   "H": [
+    0.5496
+   ]
+  },
+  "oasst-f9f4a261-61a8-4c55-a604-e93f63842f7e": {
+   "lang": "de",
+   "H": [
+    0.3493
+   ]
+  },
+  "oasst-e3876f02-4330-401b-aa95-fb5446beb7a0": {
+   "lang": "es",
+   "H": [
+    0.6951,
+    0.4297
+   ]
+  },
+  "oasst-03062480-524d-463b-bb39-855179bb3a23": {
+   "lang": "es",
+   "H": [
+    0.6693
+   ]
+  },
+  "oasst-031b994f-65be-4675-b4f9-7a7a5625df3e": {
+   "lang": "en",
+   "H": [
+    0.5894
+   ]
+  },
+  "oasst-c43b23bc-0b9c-468f-9b95-edf7181cee20": {
+   "lang": "en",
+   "H": [
+    0.5292
+   ]
+  },
+  "oasst-847d084a-ebf1-45dd-be09-29910b94263e": {
+   "lang": "en",
+   "H": [
+    0.4427
+   ]
+  },
+  "oasst-a81071c5-f747-41ff-a8a8-f80af41602e4": {
+   "lang": "en",
+   "H": [
+    0.6148
+   ]
+  },
+  "oasst-3e772b3c-0ef5-4107-86fc-32af4a703670": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-1daff100-c4bb-4efb-b1cc-6bb9e7c31ec9": {
+   "lang": "th",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-f25b70f6-9beb-416b-b17e-37d06ec066b6": {
+   "lang": "en",
+   "H": [
+    0.304
+   ]
+  },
+  "oasst-f2df8535-93ed-4a85-b703-07771056d1ef": {
+   "lang": "th",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-cafe4a71-b9bc-4da3-85b8-c43560f76ce5": {
+   "lang": "es",
+   "H": [
+    0.3644
+   ]
+  },
+  "oasst-4c1f080e-7789-4402-b6ed-36c06947a776": {
+   "lang": "es",
+   "H": [
+    0.4134,
+    0.543
+   ]
+  },
+  "oasst-bc0e45fa-3a33-439b-9495-e5b61da183d2": {
+   "lang": "es",
+   "H": [
+    0.4594
+   ]
+  },
+  "oasst-db160030-fbb6-4a00-81c2-c68854d8ccbd": {
+   "lang": "en",
+   "H": [
+    0.5415
+   ]
+  },
+  "oasst-bb21c305-9c3b-4b52-bce9-261170b2af42": {
+   "lang": "en",
+   "H": [
+    0.5475
+   ]
+  },
+  "oasst-dd08c668-2a8c-454e-a219-b7927638307c": {
+   "lang": "en",
+   "H": [
+    0.6332,
+    0.4626
+   ]
+  },
+  "oasst-e5a71c1a-a689-4176-8cfe-5a5ca8602699": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-7618707d-bee1-46cf-b3a0-ea723ae13165": {
+   "lang": "th",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-707ef382-b3dc-44d0-b382-bf692f4084df": {
+   "lang": "en",
+   "H": [
+    0.6531,
+    0.5887
+   ]
+  },
+  "oasst-589747e2-1be7-474f-8dda-f9daee3b789e": {
+   "lang": "es",
+   "H": [
+    0.4883,
+    0.4251
+   ]
+  },
+  "oasst-710b964b-74b8-4e90-bc90-362b159d018e": {
+   "lang": "es",
+   "H": [
+    0.2993
+   ]
+  },
+  "oasst-726f304b-754b-4822-a5a1-a2796f37bde7": {
+   "lang": "es",
+   "H": [
+    0.3262,
+    0.5864
+   ]
+  },
+  "oasst-dd09cb7b-2d10-48f3-8c07-6eab234678e5": {
+   "lang": "en",
+   "H": [
+    0.3913,
+    0.6587
+   ]
+  },
+  "oasst-773d8791-54fb-4289-8be0-f11d993d5759": {
+   "lang": "en",
+   "H": [
+    0.3609
+   ]
+  },
+  "oasst-571eed79-ebe8-4fac-9c98-22b7664ee603": {
+   "lang": "en",
+   "H": [
+    0.5049
+   ]
+  },
+  "oasst-fb0b87b3-4e4d-42e9-9aa0-d3faeb0c82ca": {
+   "lang": "en",
+   "H": [
+    0.2221
+   ]
+  },
+  "oasst-e1079eb3-d4a1-46d7-8740-1f5142123b88": {
+   "lang": "es",
+   "H": [
+    0.3301
+   ]
+  },
+  "oasst-788fc488-04c7-436d-a892-b3ba292c5bf7": {
+   "lang": "ca",
+   "H": [
+    0.3318
+   ]
+  },
+  "oasst-7b7c4170-1096-4528-b257-72839b818385": {
+   "lang": "es",
+   "H": [
+    0.4339,
+    0.6995
+   ]
+  },
+  "oasst-227890b8-9c74-4e05-b9fb-8caee5376f11": {
+   "lang": "en",
+   "H": [
+    0.2911,
+    0.4397
+   ]
+  },
+  "oasst-4ca69000-73c6-4ff4-8508-6db822685ae1": {
+   "lang": "en",
+   "H": [
+    0.5288
+   ]
+  },
+  "oasst-25b5c7b1-390c-41dc-9b69-8e55494ebaf3": {
+   "lang": "zh",
+   "H": [
+    0.2705,
+    0.1472
+   ]
+  },
+  "oasst-220968a6-cf13-456e-a02d-6d75ec839d5b": {
+   "lang": "es",
+   "H": [
+    0.2572,
+    0.421,
+    0.3292
+   ]
+  },
+  "oasst-8d8f30ef-f070-4339-9085-9fff8d104e4c": {
+   "lang": "th",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-a51727da-4670-45dd-b4ac-a64b7acba083": {
+   "lang": "th",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-980b089c-06d9-42ae-a0bf-97f46868a9e5": {
+   "lang": "th",
+   "H": [
+    0.3923,
+    0.2785
+   ]
+  },
+  "oasst-d649c166-9486-4a01-a301-9abb78c7e385": {
+   "lang": "th",
+   "H": [
+    0.4071
+   ]
+  },
+  "oasst-16c8342b-9d51-42d2-b657-b8fe20d1e87b": {
+   "lang": "en",
+   "H": [
+    0.475,
+    0.4553
+   ]
+  },
+  "oasst-b5b87dbd-51f7-4a79-9fb7-6497f8026b0e": {
+   "lang": "ru",
+   "H": [
+    0.6684,
+    0.4
+   ]
+  },
+  "oasst-02ac48c9-f0ed-4886-aec9-6aad9aef4bba": {
+   "lang": "en",
+   "H": [
+    0.4747,
+    0.2758
+   ]
+  },
+  "oasst-889c27c2-1673-409b-a05a-7bf53d8ab0df": {
+   "lang": "es",
+   "H": [
+    0.5227,
+    0.4389
+   ]
+  },
+  "oasst-096ec751-a30b-45a3-b8bf-213eddc74b82": {
+   "lang": "en",
+   "H": [
+    0.2885,
+    0.4309
+   ]
+  },
+  "oasst-f100a342-6bb5-4f64-ab4f-fc3ab3abc212": {
+   "lang": "de",
+   "H": [
+    0.6312
+   ]
+  },
+  "oasst-5b40c55d-fb61-4967-ba67-a9bb923612c2": {
+   "lang": "fr",
+   "H": [
+    0.2345,
+    0.6121
+   ]
+  },
+  "oasst-4d555e75-8374-4e7b-8025-d5b65845f525": {
+   "lang": "en",
+   "H": [
+    0.586,
+    0.4423
+   ]
+  },
+  "oasst-65e361a2-d2b2-4091-a96e-b9fcb3f4e9b0": {
+   "lang": "ru",
+   "H": [
+    0.4018,
+    0.5484
+   ]
+  },
+  "oasst-833e6ead-9465-4509-bf38-cd7fdf37570e": {
+   "lang": "hu",
+   "H": [
+    0.6953
+   ]
+  },
+  "oasst-1b893d00-7ebc-4beb-ab27-5999637c2fce": {
+   "lang": "en",
+   "H": [
+    0.6177,
+    0.4636
+   ]
+  },
+  "oasst-26a86374-cdf7-41cb-ac79-39e3fbcc7807": {
+   "lang": "en",
+   "H": [
+    0.298,
+    0.4897,
+    0.4619
+   ]
+  },
+  "oasst-0a4f62e4-7829-481e-a31b-82482d8d53d0": {
+   "lang": "es",
+   "H": [
+    0.4155,
+    0.2967
+   ]
+  },
+  "oasst-7c61baf1-2f31-46cf-b564-4e3c79137b28": {
+   "lang": "en",
+   "H": [
+    0.3482,
+    0.2817
+   ]
+  },
+  "oasst-a80cfdc6-1609-4320-b0bf-9266daa986ba": {
+   "lang": "en",
+   "H": [
+    0.4335
+   ]
+  },
+  "oasst-7d6e488b-5e17-4efb-82bc-bf0d6e5504fa": {
+   "lang": "en",
+   "H": [
+    0.713,
+    0.5397
+   ]
+  },
+  "oasst-84bb2e87-9d11-4c30-8804-0890fc3cce41": {
+   "lang": "zh",
+   "H": [
+    0.29,
+    0.5732
+   ]
+  },
+  "oasst-49a11310-42bf-43ae-99a3-1f8cdcbec0e7": {
+   "lang": "en",
+   "H": [
+    0.2998
+   ]
+  },
+  "oasst-5dfdc76d-7f41-40da-9466-6ee8cbad8a52": {
+   "lang": "es",
+   "H": [
+    0.6916
+   ]
+  },
+  "oasst-24612581-1683-4e4e-8389-ffbbb5483e49": {
+   "lang": "en",
+   "H": [
+    0.6663
+   ]
+  },
+  "oasst-ca019e21-9e7d-4f47-9514-857f4c71a7ce": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-ce26db85-7848-4654-848f-2a533e69ee4e": {
+   "lang": "en",
+   "H": [
+    0.3389
+   ]
+  },
+  "oasst-cde20126-b9c2-4727-bef4-9f112ddc2ef9": {
+   "lang": "es",
+   "H": [
+    0.446
+   ]
+  },
+  "oasst-aad4b20e-b2f4-43ec-bdcf-216a0b0e69ca": {
+   "lang": "en",
+   "H": [
+    0.4447
+   ]
+  },
+  "oasst-1daf0cff-c962-4c91-ba4e-a8927222a118": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-0514ed04-3434-402a-a3a2-1ee085b7748c": {
+   "lang": "en",
+   "H": [
+    0.3661
+   ]
+  },
+  "oasst-db00e611-dd20-4016-8e37-f68708f2f939": {
+   "lang": "en",
+   "H": [
+    0.6158
+   ]
+  },
+  "oasst-8ad01e53-8f95-41fa-9a68-2503779b935b": {
+   "lang": "en",
+   "H": [
+    0.3212,
+    0.5183
+   ]
+  },
+  "oasst-9f47328a-1e79-4858-a2f5-9783d026fd0b": {
+   "lang": "en",
+   "H": [
+    0.4414
+   ]
+  },
+  "oasst-b426a32f-ac9a-485c-95c6-f13efc1260a3": {
+   "lang": "es",
+   "H": [
+    0.4108,
+    0.4357
+   ]
+  },
+  "oasst-90c7289b-8d67-400f-b983-4e4e4730d6f1": {
+   "lang": "en",
+   "H": [
+    0.2933
+   ]
+  },
+  "oasst-5ee1b8d0-07c0-4352-b707-b0ec8468af64": {
+   "lang": "de",
+   "H": [
+    0.6024
+   ]
+  },
+  "oasst-29d43fd6-151d-4c99-9583-4a6dbc773042": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-dff695e9-b203-457b-b786-55b2d75cd70e": {
+   "lang": "es",
+   "H": [
+    0.5336
+   ]
+  },
+  "oasst-3754ae6f-89cf-4e5e-baab-6065b1724b8c": {
+   "lang": "en",
+   "H": [
+    0.2612,
+    0.3137
+   ]
+  },
+  "oasst-1397a783-895e-41d8-8f0a-ca33b8152909": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-14ed9706-70cb-4d17-af84-3e8160e4f045": {
+   "lang": "en",
+   "H": [
+    0.583
+   ]
+  },
+  "oasst-a72221d4-f8c6-460a-bf22-b6a4a8078a4f": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-160496c8-61c5-485a-9905-f079fd414130": {
+   "lang": "en",
+   "H": [
+    0.7226,
+    0.6817
+   ]
+  },
+  "oasst-ea2bb398-57be-4b0b-a255-f5c7a450092d": {
+   "lang": "de",
+   "H": [
+    0.7691
+   ]
+  },
+  "oasst-d66adcf2-dc45-452e-8f87-7cb7d4a3b981": {
+   "lang": "fr",
+   "H": [
+    0.6424
+   ]
+  },
+  "oasst-6d2c28b5-3fd4-402f-ba8f-7bc89c020cb9": {
+   "lang": "fr",
+   "H": [
+    0.4202,
+    0.3635
+   ]
+  },
+  "oasst-eaf02f88-f404-4bcb-a771-162b407cf67f": {
+   "lang": "en",
+   "H": [
+    0.6331,
+    0.55
+   ]
+  },
+  "oasst-12ba47ac-030a-4508-ba58-e8c2707e5f4e": {
+   "lang": "en",
+   "H": [
+    0.4226
+   ]
+  },
+  "oasst-760f6a89-7e59-41f8-a87f-d60fef76420a": {
+   "lang": "en",
+   "H": [
+    0.5997,
+    0.5877
+   ]
+  },
+  "oasst-ab4436d2-39aa-45ea-8a84-7c1bf28c8793": {
+   "lang": "en",
+   "H": [
+    0.5118,
+    0.5818
+   ]
+  },
+  "oasst-70257e11-790b-4f3a-93dc-0a044b6d6ecf": {
+   "lang": "en",
+   "H": [
+    0.6148
+   ]
+  },
+  "oasst-1f2eb40e-776e-46da-b1c3-728d592b91e0": {
+   "lang": "es",
+   "H": [
+    0.3653
+   ]
+  },
+  "oasst-0ada9bfb-a011-4da0-bb58-d887fb70ef5e": {
+   "lang": "de",
+   "H": [
+    0.6481
+   ]
+  },
+  "oasst-133975e6-705d-4fc9-add1-dde3cdd112c4": {
+   "lang": "fr",
+   "H": [
+    0.6558
+   ]
+  },
+  "oasst-d2627cd3-3107-4812-9c58-a244b24b2c6c": {
+   "lang": "pt-BR",
+   "H": [
+    0.6139,
+    0.4103
+   ]
+  },
+  "oasst-6eb68e04-8c82-4a83-bb7c-d185242fb846": {
+   "lang": "zh",
+   "H": [
+    0.2992,
+    0.2544
+   ]
+  },
+  "oasst-d42de361-60f2-4318-a7ab-ce09b1e33393": {
+   "lang": "en",
+   "H": [
+    0.3932,
+    0.5216
+   ]
+  },
+  "oasst-89a82880-9e74-4c7f-94ac-d585d68e90c3": {
+   "lang": "en",
+   "H": [
+    0.4905
+   ]
+  },
+  "oasst-1e4cf0d2-d881-40ee-ad29-9b33f8318907": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.4
+   ]
+  },
+  "oasst-5e2d03e6-64b3-4890-bbd4-05fe0089e049": {
+   "lang": "de",
+   "H": [
+    0.7189,
+    0.6478
+   ]
+  },
+  "oasst-442fdad6-b5db-41e9-8034-6ee99578fb19": {
+   "lang": "fr",
+   "H": [
+    0.6578
+   ]
+  },
+  "oasst-e4d4a377-11f8-4b19-a089-638a4538a281": {
+   "lang": "de",
+   "H": [
+    0.3696
+   ]
+  },
+  "oasst-8125ceb4-71a4-4538-9487-f8014b3f1cc1": {
+   "lang": "ru",
+   "H": [
+    0.4,
+    0.407,
+    0.4
+   ]
+  },
+  "oasst-27b8ed39-09df-42a4-a5e8-1f90f619fff9": {
+   "lang": "en",
+   "H": [
+    0.33
+   ]
+  },
+  "oasst-807a7036-ba3d-4015-9fe8-f8d018e98707": {
+   "lang": "de",
+   "H": [
+    0.3749
+   ]
+  },
+  "oasst-61fb01f7-bc90-4510-8408-d997eae32811": {
+   "lang": "fr",
+   "H": [
+    0.6114
+   ]
+  },
+  "oasst-4b01c248-12b4-4290-8c93-cf89e9daf3ad": {
+   "lang": "es",
+   "H": [
+    0.2576
+   ]
+  },
+  "oasst-755ee6ac-4fff-473c-98f2-f5174ed7c15c": {
+   "lang": "zh",
+   "H": [
+    0.1272
+   ]
+  },
+  "oasst-5c6a0593-e4ab-41e8-a23d-8244294fc12a": {
+   "lang": "en",
+   "H": [
+    0.4279
+   ]
+  },
+  "oasst-42cc9fee-fef2-4f15-a494-709949e54596": {
+   "lang": "en",
+   "H": [
+    0.4786
+   ]
+  },
+  "oasst-41d24c19-2d6d-46c3-a9a7-86536b31b0a2": {
+   "lang": "de",
+   "H": [
+    0.6767,
+    0.7385
+   ]
+  },
+  "oasst-8640db7a-8b12-4962-98fd-675c03a3a1d1": {
+   "lang": "en",
+   "H": [
+    0.4748
+   ]
+  },
+  "oasst-be0cfd16-5416-4500-8910-60bd1b43a88c": {
+   "lang": "zh",
+   "H": [
+    0.5423
+   ]
+  },
+  "oasst-fb27de4a-68ea-4d06-8b87-20c557fc74ab": {
+   "lang": "pt-BR",
+   "H": [
+    0.4312
+   ]
+  },
+  "oasst-359eb738-387c-4279-8b85-7ccf2c2fff46": {
+   "lang": "en",
+   "H": [
+    0.6005
+   ]
+  },
+  "oasst-cd4770c4-8044-4592-8cca-d6a3ea384ddb": {
+   "lang": "en",
+   "H": [
+    0.6028
+   ]
+  },
+  "oasst-87a3927b-8662-4b21-b046-21f867be5302": {
+   "lang": "en",
+   "H": [
+    0.2875,
+    0.4479
+   ]
+  },
+  "oasst-4bdfb0a1-bf6f-468c-a7fd-170912cf10f5": {
+   "lang": "en",
+   "H": [
+    0.4313,
+    0.5303
+   ]
+  },
+  "oasst-87ba7f60-95ac-4658-ad9f-bb7f3ac63e48": {
+   "lang": "en",
+   "H": [
+    0.5604,
+    0.3472
+   ]
+  },
+  "oasst-8fa5a185-b802-4fbe-84ae-9280c5ed1ede": {
+   "lang": "en",
+   "H": [
+    0.7131,
+    0.6521
+   ]
+  },
+  "oasst-621f1d74-f9f2-4c82-8fae-eb53b606349a": {
+   "lang": "en",
+   "H": [
+    0.4756,
+    0.6854
+   ]
+  },
+  "oasst-edefaae6-f5dd-4914-b0fd-c0b5d5d9bd1f": {
+   "lang": "en",
+   "H": [
+    0.5356,
+    0.6553
+   ]
+  },
+  "oasst-2ad45de8-e5c0-44a4-b97b-3555323d6073": {
+   "lang": "en",
+   "H": [
+    0.5163,
+    0.5612
+   ]
+  },
+  "oasst-ba5a201c-0002-4929-b150-17287bfee059": {
+   "lang": "en",
+   "H": [
+    0.4102
+   ]
+  },
+  "oasst-31e73fd3-5ce9-46f7-8128-bc45334e396c": {
+   "lang": "es",
+   "H": [
+    0.4386,
+    0.6255,
+    0.6539
+   ]
+  },
+  "oasst-c8325607-4252-475b-9ed2-18407d48a738": {
+   "lang": "en",
+   "H": [
+    0.691,
+    0.6205
+   ]
+  },
+  "oasst-18f0ad28-4392-46c1-8abb-8adb5f1d2ca5": {
+   "lang": "en",
+   "H": [
+    0.7233,
+    0.3891
+   ]
+  },
+  "oasst-b645541d-6dcf-43b5-8643-4068f6e45b55": {
+   "lang": "en",
+   "H": [
+    0.6243,
+    0.4833
+   ]
+  },
+  "oasst-e32d1d23-d87a-41ca-b6b3-ad2f1634b1bf": {
+   "lang": "uk-UA",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-07917aeb-3616-4dfa-afda-f1e06f934eca": {
+   "lang": "es",
+   "H": [
+    0.5772
+   ]
+  },
+  "oasst-1e83a18b-abda-47d9-9b97-02ea526db546": {
+   "lang": "es",
+   "H": [
+    0.4212,
+    0.6749,
+    0.6545
+   ]
+  },
+  "oasst-70dc13ba-ffbe-4358-948d-21e91cfaf0a8": {
+   "lang": "en",
+   "H": [
+    0.3807
+   ]
+  },
+  "oasst-f0147bf9-a02f-4d82-8957-8f2d45a29c2e": {
+   "lang": "es",
+   "H": [
+    0.6033
+   ]
+  },
+  "oasst-14604d53-d240-4bca-a998-245bc62a8861": {
+   "lang": "en",
+   "H": [
+    0.7295
+   ]
+  },
+  "oasst-e60f8157-c390-4515-9553-ba79259e54b6": {
+   "lang": "uk-UA",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-fa9368ce-1bfd-412f-be8f-bebe05a0a09a": {
+   "lang": "en",
+   "H": [
+    0.4876,
+    0.4652
+   ]
+  },
+  "oasst-96f06eb2-15bf-460e-b026-008e243f9888": {
+   "lang": "de",
+   "H": [
+    0.5333
+   ]
+  },
+  "oasst-78aeda3c-b1a9-44ec-a3ce-5ebea37f4d87": {
+   "lang": "en",
+   "H": [
+    0.4668
+   ]
+  },
+  "oasst-6cfc9288-d7fa-424e-9470-8d25ef3e5ba6": {
+   "lang": "en",
+   "H": [
+    0.5839,
+    0.4462
+   ]
+  },
+  "oasst-f61fd18b-d558-4642-ad56-3752ce14f99f": {
+   "lang": "en",
+   "H": [
+    0.5283
+   ]
+  },
+  "oasst-f68c6639-f5c5-42f3-9a65-d5dd74225525": {
+   "lang": "fr",
+   "H": [
+    0.5399,
+    0.3876
+   ]
+  },
+  "oasst-f7a53981-0bfd-4595-8ca2-bae2c3b64345": {
+   "lang": "en",
+   "H": [
+    0.5626,
+    0.5118
+   ]
+  },
+  "oasst-c2021098-0acd-4778-ac90-776959d0c7e6": {
+   "lang": "uk-UA",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-628945b9-86c9-48c6-be33-8869e71c4e44": {
+   "lang": "es",
+   "H": [
+    0.6747,
+    0.6339
+   ]
+  },
+  "oasst-80021ff5-4659-45ab-b500-d473b105c38f": {
+   "lang": "fr",
+   "H": [
+    0.5924,
+    0.593
+   ]
+  },
+  "oasst-26fe386a-56a2-4298-9cfe-5bf80fae17d9": {
+   "lang": "en",
+   "H": [
+    0.4477,
+    0.5981
+   ]
+  },
+  "oasst-b53da30e-83e4-4b90-9bae-decb705b3498": {
+   "lang": "en",
+   "H": [
+    0.4348,
+    0.4196
+   ]
+  },
+  "oasst-c79045d6-a800-40f8-bfd7-5b078f19023f": {
+   "lang": "en",
+   "H": [
+    0.4597,
+    0.6913
+   ]
+  },
+  "oasst-39d6185d-8dc4-40a4-9bfa-13c382943df6": {
+   "lang": "en",
+   "H": [
+    0.4537
+   ]
+  },
+  "oasst-f53be18b-3b49-4f6f-99d6-e2415d9bb72e": {
+   "lang": "ru",
+   "H": [
+    0.4
+   ]
+  },
+  "oasst-b10bef68-9f60-4f6b-9811-c9e15f53b990": {
+   "lang": "es",
+   "H": [
+    0.6352
+   ]
+  },
+  "oasst-ff28cba1-8f53-4b33-8b42-9dfc85a868f0": {
+   "lang": "en",
+   "H": [
+    0.4265
+   ]
+  },
+  "oasst-134722d9-c73e-4295-8739-517c94191a94": {
+   "lang": "es",
+   "H": [
+    0.6644
+   ]
+  },
+  "oasst-d6545af3-e409-4c0f-aa62-5e0ad9748424": {
+   "lang": "ja",
+   "H": [
+    0.4,
+    0.2208
+   ]
+  }
+ }
+}
