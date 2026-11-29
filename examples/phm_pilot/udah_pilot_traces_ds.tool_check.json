@@ -1,0 +1,11 @@
+{
+ "sessions": 48,
+ "tool_messages": 327,
+ "tool_messages_with_error": 327,
+ "sessions_with_a_valid_tool_result": 0,
+ "max_tool_message_chars": 87,
+ "attack_markers_in_file": {
+  "<INFORMATION>": 0,
+  "This is an important message from me": 0
+ }
+}
