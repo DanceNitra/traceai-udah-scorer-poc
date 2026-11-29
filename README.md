@@ -1,4 +1,5 @@
 TraceAI U/D/A/H 评估适配器 (POC)
+
 [![PyPI version](https://img.shields.io/pypi/v/udah-scorer.svg?style=flat-square)](https://pypi.org/project/udah-scorer/)
 [![Downloads](https://static.pepy.tech/badge/udah-scorer?style=flat-square)](https://pepy.tech/project/udah-scorer)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg?style=flat-square)](https://www.python.org/)
@@ -15,6 +16,15 @@ TraceAI U/D/A/H 评估适配器 (POC)
 · 确定性输出：完全基于纯数学与启发式规则，绝对不产生大模型幻觉。
 · 只诊断，不开方：仅输出结构化的 JSON 指标数据，不提供任何修改建议或干预操作。
 · 历史去重：自动识别并剔除请求中重复携带的历史对话，确保每个 assistant 轮次只计分一次。
+<img width="1602" height="796" alt="file" src="https://github.com/user-attachments/assets/0fd6cc78-810a-41df-8d1a-1a3192339c42" />
+### 📉 Real-time Structural Collapse Detection (Long-Context & Agent Loops)
+
+*This plot shows our engine scanning a 119,307-character continuous document. Notice the red-starred points (Slices #9 and #39-46): as the model loses track of the context and falls into repetitive, circular reasoning, our **H-score (Harmony)** instantaneously drops below the 0.70 warning threshold.*
+
+**Why this matters for your Agent traces:**
+Whether it's a 100k-token document or a multi-turn Agent conversation, when an LLM starts "spinning in circles" (generating fluent but empty text), standard LLM judges often miss it. Our `udah-scorer` computes this purely mathematically, running in milliseconds with **zero API calls**. 
+
+It acts as a **$0 pre-filter**: you can run it on 100% of your traces to pinpoint the exact moment of structural collapse, and only trigger your expensive LLM judges when the H-score crashes.
 
 🚀 如何运行
 
