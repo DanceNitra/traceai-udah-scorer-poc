@@ -1,4 +1,5 @@
-TraceAI U/D/A/H 评估适配器 (POC)
+# TraceAI U/D/A/H Scorer (POC)
+💬 **[Showcase & Feedback: Where did U/D/A/H catch a loop in your app?](https://github.com/luoxuejian000/traceai-udah-scorer-poc/issues/6)**
 
 [![PyPI version](https://img.shields.io/pypi/v/udah-scorer.svg?style=flat-square)](https://pypi.org/project/udah-scorer/)
 [![Downloads](https://static.pepy.tech/badge/udah-scorer?style=flat-square)](https://pepy.tech/project/udah-scorer)
