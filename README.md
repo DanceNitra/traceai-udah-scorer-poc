@@ -43,7 +43,7 @@ python traceai_adapter.py --input <trace_export.json>
 
 ⚖️ 许可证与商业合作
 
-本项目采用 Apache-2.0开源许可证。
+本项目采用 MIT 开源许可证。
 
 如需进行企业级集成或商业合作，请联系：
 
