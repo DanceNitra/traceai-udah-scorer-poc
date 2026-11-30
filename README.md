@@ -45,6 +45,22 @@ python traceai_adapter.py --input <trace_export.json>
 
 本项目采用 MIT 开源许可证。
 
+## 使用通知请求
+
+本仓库所有代码（包括 `traceai_adapter.py`、`aggregator.py`、`thinkcheck_harmony/`、`ochr/`、`thinkcheck_agent/` 等）均为作者原创，采用 [MIT License](LICENSE) 授权，允许任何用途（包括商业集成、闭源衍生）。
+
+**但请知悉**：若您计划将本仓库任何部分用于以下场景：
+- 商业产品、收费服务、SaaS 平台
+- 公开发布的研究项目、论文、衍生工具
+- 任何面向第三方的分发
+
+**请事先通过电子邮件通知作者（广好）和 Rastislav（德拉霍什）**。这不是法律强制要求，而是出于学术追踪和合作沟通的考虑。我们非常乐意了解应用情况，并可提供技术支持。
+
+联系方式：
+- 广好：@luoxuejian000
+- Rastislav：@DanceNitra
+
+未通知不会导致授权失效，但可能错失合作机会。感谢您的尊重与理解。
 如需进行企业级集成或商业合作，请联系：
 
 · 李广好 (Guanghao Li)
