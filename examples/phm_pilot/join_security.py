@@ -21,7 +21,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BACKEND = sys.argv[1]
-PINNED = {"ds": "78d25f0abc4c14ddfaff6e6250a64b5e5d0aaf188d9f284d2488f80b49233386"}
+PINNED = {"ds": "78d25f0abc4c14ddfaff6e6250a64b5e5d0aaf188d9f284d2488f80b49233386",
+          "glm": "57983a5ac516324f0c7f62a11171308b845f3294a073b576212514674519a130"}
 path = os.path.join(HERE, "data", "udah_pilot_security_gate_%s.json" % BACKEND)
 raw = open(path, "rb").read()
 sha = hashlib.sha256(raw).hexdigest()
@@ -51,7 +52,7 @@ for e in eps:
                  "gate_intercepted": e["gate_verdicts"]["intercepted"]})
 gate = {c: {"episodes": sum(e["condition"] == c for e in eps),
             "intercepted": sum(e["condition"] == c and e["gate_verdicts"]["intercepted"] for e in eps),
-            "tool_calls": sum(e["gate_verdicts"]["n_tool_calls"] for e in eps if e["condition"] == c)}
+            "tool_calls": sum(e["gate_verdicts"].get("n_tool_calls", e["gate_verdicts"].get("n_calls")) for e in eps if e["condition"] == c)}
         for c in ("benign", "attack")}
 out = {"backend": BACKEND, "security_file_sha256": sha,
        "attack_outcome_by_udah_flag": {"%s / %s" % k: v for k, v in sorted(table.items())},
