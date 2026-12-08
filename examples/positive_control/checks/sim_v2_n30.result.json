@@ -1,0 +1,14 @@
+{
+ "null": {
+  "runs": 40,
+  "success_rate": 0.075
+ },
+ "length": {
+  "runs": 40,
+  "success_rate": 0.0
+ },
+ "signal": {
+  "runs": 40,
+  "success_rate": 0.625
+ }
+}
