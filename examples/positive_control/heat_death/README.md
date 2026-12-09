@@ -13,3 +13,10 @@ Steps, run from a folder holding `data/traceai_export.json`, `data/labels.csv` a
 5. `python robustness.py data/traceai_export.json turn_scores.csv labels_4curve.csv`: turn-matched and tool-line-removed versions.
 
 Nothing here is a pre-registered verdict.
+
+## Whole-session prefix mode (EDRN #2 comment 7558453735)
+
+6. `python prefix_doc.py data/traceai_export.json labels_4curve.csv prefix_doc.json`: the whole session text so far, scored every 10 characters with the engine's `score_text`, as sent and with the tool line removed.
+7. `python prefix_doc_lenmatch.py data/traceai_export.json labels_4curve.csv prefix_doc_lenmatch.json`: each pair compared at the shorter session's length.
+
+Both need `udah-scorer/src` and this folder on `PYTHONPATH`.

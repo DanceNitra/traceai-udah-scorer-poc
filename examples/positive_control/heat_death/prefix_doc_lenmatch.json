@@ -1,0 +1,16 @@
+{
+ "as_sent": {
+  "pairs": 12,
+  "H_heat_gt_norm": 1,
+  "D_heat_gt_norm": 2,
+  "H_heat": 0.456,
+  "H_norm": 0.5995
+ },
+ "tool_line_removed": {
+  "pairs": 12,
+  "H_heat_gt_norm": 0,
+  "D_heat_gt_norm": 0,
+  "H_heat": 0.4131,
+  "H_norm": 0.6104
+ }
+}

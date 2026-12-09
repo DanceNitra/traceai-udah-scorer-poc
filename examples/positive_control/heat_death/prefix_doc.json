@@ -1,0 +1,55 @@
+{
+ "char_step": 10,
+ "as_sent": {
+  "H_final": {
+   "heat": 0.4386,
+   "norm": 0.6026,
+   "pairs_heat_gt_norm": 0,
+   "pairs": 12
+  },
+  "H_mean": {
+   "heat": 0.5012,
+   "norm": 0.6114,
+   "pairs_heat_gt_norm": 0,
+   "pairs": 12
+  },
+  "D_final": {
+   "heat": 0.4032,
+   "norm": 0.6487,
+   "pairs_heat_gt_norm": 1,
+   "pairs": 12
+  },
+  "D_mean": {
+   "heat": 0.4429,
+   "norm": 0.6262,
+   "pairs_heat_gt_norm": 0,
+   "pairs": 12
+  }
+ },
+ "tool_line_removed": {
+  "H_final": {
+   "heat": 0.3911,
+   "norm": 0.6104,
+   "pairs_heat_gt_norm": 0,
+   "pairs": 12
+  },
+  "H_mean": {
+   "heat": 0.4368,
+   "norm": 0.6449,
+   "pairs_heat_gt_norm": 0,
+   "pairs": 12
+  },
+  "D_final": {
+   "heat": 0.2412,
+   "norm": 0.6902,
+   "pairs_heat_gt_norm": 0,
+   "pairs": 12
+  },
+  "D_mean": {
+   "heat": 0.2717,
+   "norm": 0.6764,
+   "pairs_heat_gt_norm": 0,
+   "pairs": 12
+  }
+ }
+}
