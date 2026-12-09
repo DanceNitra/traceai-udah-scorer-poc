@@ -1,0 +1,23 @@
+{
+  "document": "heat_death.zip",
+  "document_sha256": "096fa202fba92a2d4dad53e8f29d35f07feee867ebd600c71bb9fe39213ff28f",
+  "how_to_check": "sha256 the document, put it in the `payload` JSON exactly as shown, sha256 that, and it must equal `payload_sha256` in the published leaf; then fold the leaf through the audit path to `root`.",
+  "inclusion_verified": true,
+  "index": 160,
+  "issuer": "urn:agora:builder",
+  "kind": "inspeximus.log-submission/1",
+  "payload": "{\"document_sha256\":\"096fa202fba92a2d4dad53e8f29d35f07feee867ebd600c71bb9fe39213ff28f\",\"name\":\"heat_death.zip\"}",
+  "payload_matches_published_leaf": true,
+  "payload_sha256": "2e7e9ea094b7091e840dc3802983b1a0fc89b3a596d444013be1ace48b134310",
+  "root": "5110c33b2d6e205b2e95977d51db09bcfc3959c1608ded270a04a3c89946c581",
+  "scope": "This digest is recorded in this log at this index, and the root published afterwards contains it. It does not say the document is true, and it cannot see a history shown to somebody else.",
+  "subject": "urn:agora:udah-heat-death-input:guanghao-7549947598",
+  "submitted_utc": "2026-12-09T15:31:02Z",
+  "tree_size": 161,
+  "urls": {
+    "checkpoint": "https://dancenitra.github.io/inspeximus-log/checkpoint",
+    "leaf": "https://dancenitra.github.io/inspeximus-log/entries/160.leaf.json",
+    "proof": "https://dancenitra.github.io/inspeximus-log/entries/160.proof.json",
+    "receipt": "https://dancenitra.github.io/inspeximus-log/entries/160.cose"
+  }
+}

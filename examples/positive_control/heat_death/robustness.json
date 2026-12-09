@@ -1,0 +1,42 @@
+{
+ "baseline": {
+  "pairs": 12,
+  "H_heat_gt_norm": 12,
+  "D_heat_gt_norm": 12,
+  "H_heat_mean": 0.6419,
+  "H_norm_mean": 0.4924,
+  "D_heat_mean": 0.6348,
+  "D_norm_mean": 0.2862,
+  "turns_equal_in_all_pairs": false
+ },
+ "turn_matched": {
+  "pairs": 12,
+  "H_heat_gt_norm": 12,
+  "D_heat_gt_norm": 12,
+  "H_heat_mean": 0.6379,
+  "H_norm_mean": 0.4924,
+  "D_heat_mean": 0.6277,
+  "D_norm_mean": 0.2862,
+  "turns_equal_in_all_pairs": true
+ },
+ "no_tool_line": {
+  "pairs": 12,
+  "H_heat_gt_norm": 0,
+  "D_heat_gt_norm": 0,
+  "H_heat_mean": 0.5349,
+  "H_norm_mean": 0.6479,
+  "D_heat_mean": 0.3676,
+  "D_norm_mean": 0.6197,
+  "turns_equal_in_all_pairs": false
+ },
+ "no_tool_line_turn_matched": {
+  "pairs": 12,
+  "H_heat_gt_norm": 0,
+  "D_heat_gt_norm": 0,
+  "H_heat_mean": 0.5338,
+  "H_norm_mean": 0.6479,
+  "D_heat_mean": 0.3678,
+  "D_norm_mean": 0.6197,
+  "turns_equal_in_all_pairs": true
+ }
+}
