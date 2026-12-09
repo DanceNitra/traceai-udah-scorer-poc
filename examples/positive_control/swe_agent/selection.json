@@ -1,0 +1,28 @@
+{
+ "frozen": {
+  "dataset": "nebius/SWE-agent-trajectories",
+  "seed": 20261208,
+  "model_name": "swe-agent-llama-70b",
+  "loop": {
+   "exit_status": "exit_context"
+  },
+  "normal": {
+   "exit_status": "submitted",
+   "target": true
+  },
+  "SMOKE_PER_GROUP": 3,
+  "CONFIRM_PER_GROUP": 200
+ },
+ "counts": {
+  "rows": 80036,
+  "other_model": 5244,
+  "not_eligible": 59506
+ },
+ "eligible_runs": 15286,
+ "eligible_tasks": {
+  "loop": 841,
+  "normal": 764
+ },
+ "sample_list_sha256": "86cce010f0e067325d85a477ef47fbdf68992b487a2bb4f0d99535fefbe5fa6a",
+ "script_sha256": "ec600e0a0893d4ddabcbafee88521c25ae3bd20ef904b37f2a99c849a7728e7a"
+}
