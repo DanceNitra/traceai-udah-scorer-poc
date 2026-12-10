@@ -7,7 +7,7 @@ The traces are 37 MB, so they are not stored here. `../swe_agent/extract_swe_age
 |---|---|
 | `run_confirm.sh` | the exact run: analyses A (adapter), B (all spans), C (whole-session prefix), each through the frozen `score_4curve.py` |
 | `A_report.json`, `B_report.json`, `C_report.json` | the three reports (log entries 170-172) |
-| `verify_independent.py`, `.json` | independent recompute and a label-shuffle control (log entries 173-174) |
+| `verify_independent.py`, `.json` | independent recompute and a label-shuffle control (script: log entry 176; result: log entry 174) |
 | `timing.json` | wall time per step (log entry 175) |
 | `B_check.log` | analysis B agrees with A on every span A kept |
 | `C.log` | per-session progress of analysis C |
