@@ -1,0 +1,23 @@
+{
+  "document": "NOTE_per_turn_prefix_restart.md",
+  "document_sha256": "a73e2589db559f05e100df291656ea0cf3a29b2f5b91c7169ec6f2c3776c8ae9",
+  "how_to_check": "sha256 the document, put it in the `payload` JSON exactly as shown, sha256 that, and it must equal `payload_sha256` in the published leaf; then fold the leaf through the audit path to `root`.",
+  "inclusion_verified": true,
+  "index": 166,
+  "issuer": "urn:agora:builder",
+  "kind": "inspeximus.log-submission/1",
+  "payload": "{\"document_sha256\":\"a73e2589db559f05e100df291656ea0cf3a29b2f5b91c7169ec6f2c3776c8ae9\",\"name\":\"NOTE_per_turn_prefix_restart.md\"}",
+  "payload_matches_published_leaf": true,
+  "payload_sha256": "c344dcf0de9e717c6fe5776b38f74fd6718ba0f54917d8070acfd05ed36acd43",
+  "root": "e9f2c3e9c4fe9b11ffd47dc203672d1042472e134781c43934b26f35d603d39b",
+  "scope": "This digest is recorded in this log at this index, and the root published afterwards contains it. It does not say the document is true, and it cannot see a history shown to somebody else.",
+  "subject": "urn:agora:udah-positive-control-prereg:NOTE_per_turn_prefix_restart",
+  "submitted_utc": "2026-12-10T06:59:15Z",
+  "tree_size": 167,
+  "urls": {
+    "checkpoint": "https://dancenitra.github.io/inspeximus-log/checkpoint",
+    "leaf": "https://dancenitra.github.io/inspeximus-log/entries/166.leaf.json",
+    "proof": "https://dancenitra.github.io/inspeximus-log/entries/166.proof.json",
+    "receipt": "https://dancenitra.github.io/inspeximus-log/entries/166.cose"
+  }
+}
