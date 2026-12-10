@@ -1,0 +1,21 @@
+{
+ "n_loop": 200,
+ "n_normal": 200,
+ "excluded": {
+  "no_label": 0,
+  "nan_score": 0,
+  "too_few_turns": 0,
+  "labelled_but_not_scored": 0
+ },
+ "config_sha256": "88d45fbf4e8bf5cb3ef13ac6c5db2cb075103d2eb5895fcec74dbe4b601fa015",
+ "auc": {
+  "4curve": 0.8718,
+  "H": 0.7238,
+  "length": 0.9202
+ },
+ "delta_vs_H": 0.148,
+ "lb95_vs_H": 0.1102,
+ "lb95_vs_length": -0.0691,
+ "success": false,
+ "verdict": "NOT SHOWN"
+}

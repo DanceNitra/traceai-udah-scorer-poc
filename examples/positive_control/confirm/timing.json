@@ -1,0 +1,33 @@
+{
+ "machine": "one desktop PC, AMD CPU with 24 logical cores, CPU only, no GPU, at most 4 scoring processes",
+ "extract_confirm_seconds": 40,
+ "steps": [
+  {
+   "step": "A adapter per turn (udah_scorer.traceai)",
+   "start": "13:16:56",
+   "end": "14:23:17",
+   "minutes": 66,
+   "processes": 1
+  },
+  {
+   "step": "B score_all_spans",
+   "start": "13:16:56",
+   "end": "15:03:23",
+   "minutes": 106,
+   "processes": 1
+  },
+  {
+   "step": "C prefix_session, char step 500",
+   "start": "15:04:44",
+   "end": "20:44:54",
+   "minutes": 340,
+   "processes": 4
+  }
+ ],
+ "total_wall": {
+  "start": "2026-12-10T13:16:56+01:00",
+  "end": "2026-12-10T20:45:48+01:00",
+  "minutes": 449
+ },
+ "A_and_B_ran_in_parallel": true
+}
