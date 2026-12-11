@@ -1,0 +1,23 @@
+{
+  "document": "check_length_control_C.py",
+  "document_sha256": "6235c433e7e7ea9f666d06ff2baf472449f74fc3a02efd4fada759451c8a3a85",
+  "how_to_check": "sha256 the document, put it in the `payload` JSON exactly as shown, sha256 that, and it must equal `payload_sha256` in the published leaf; then fold the leaf through the audit path to `root`.",
+  "inclusion_verified": true,
+  "index": 180,
+  "issuer": "urn:agora:builder",
+  "kind": "inspeximus.log-submission/1",
+  "payload": "{\"document_sha256\":\"6235c433e7e7ea9f666d06ff2baf472449f74fc3a02efd4fada759451c8a3a85\",\"name\":\"check_length_control_C.py\"}",
+  "payload_matches_published_leaf": true,
+  "payload_sha256": "81585963fe23527c019a823d50eacc3a2fc25a246a396a6dd5df97879b5ec478",
+  "root": "bb58f80dd03b20453d4f0d1d70c290d133f85ec2ef254f801026eaad8b1da282",
+  "scope": "This digest is recorded in this log at this index, and the root published afterwards contains it. It does not say the document is true, and it cannot see a history shown to somebody else.",
+  "subject": "urn:agora:udah-confirm-length-control:check_length_control_C.py",
+  "submitted_utc": "2026-12-11T07:04:37Z",
+  "tree_size": 181,
+  "urls": {
+    "checkpoint": "https://dancenitra.github.io/inspeximus-log/checkpoint",
+    "leaf": "https://dancenitra.github.io/inspeximus-log/entries/180.leaf.json",
+    "proof": "https://dancenitra.github.io/inspeximus-log/entries/180.proof.json",
+    "receipt": "https://dancenitra.github.io/inspeximus-log/entries/180.cose"
+  }
+}

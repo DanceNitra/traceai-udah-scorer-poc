@@ -1,0 +1,75 @@
+{
+ "n_sessions": 400,
+ "n_loop": 200,
+ "exploratory": true,
+ "spearman_with_length": {
+  "U": 0.236,
+  "D": -0.729,
+  "A": -0.553,
+  "Hm": -0.516,
+  "Az": -0.526,
+  "Dch": -0.689
+ },
+ "incremental": {
+  "auc_length": 0.9202,
+  "auc_curves": 0.8718,
+  "auc_length_plus_curves": 0.9547,
+  "delta": 0.0345,
+  "delta_lb95_one_sided": 0.0141,
+  "delta_ub95_one_sided": 0.0566,
+  "bootstrap_n": 10000
+ },
+ "residualised_curves_auc": 0.6302,
+ "length_strata": [
+  {
+   "stratum": 0,
+   "n_min": 8,
+   "n_max": 44,
+   "loop": 13,
+   "normal": 66,
+   "auc_curves": 0.1247,
+   "auc_length_within": 0.2063
+  },
+  {
+   "stratum": 1,
+   "n_min": 45,
+   "n_max": 76,
+   "loop": 3,
+   "normal": 78,
+   "auc_curves": 0.7094,
+   "auc_length_within": 0.6175
+  },
+  {
+   "stratum": 2,
+   "n_min": 77,
+   "n_max": 194,
+   "loop": 28,
+   "normal": 52,
+   "auc_curves": 0.7246,
+   "auc_length_within": 0.8894
+  },
+  {
+   "stratum": 3,
+   "n_min": 195,
+   "n_max": 218,
+   "loop": 77,
+   "normal": 3,
+   "auc_curves": 0.8139,
+   "auc_length_within": 0.829
+  },
+  {
+   "stratum": 4,
+   "n_min": 219,
+   "n_max": 281,
+   "loop": 79,
+   "normal": 1,
+   "auc_curves": 0.8481,
+   "auc_length_within": 0.6772
+  }
+ ],
+ "pooled_within_stratum_auc_curves": 0.5539,
+ "shuffle_control": {
+  "auc_length_plus_curves": 0.5042,
+  "auc_length": 0.4402
+ }
+}
