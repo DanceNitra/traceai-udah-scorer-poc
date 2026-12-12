@@ -1,0 +1,101 @@
+{
+ "core_file": "udah_scorer/trajectory_v3_ultra.py",
+ "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+ "sentence_split_pattern": "[。！？；!?;\\n]+",
+ "word_pattern": "[A-Za-z][A-Za-z\\-]{2,}",
+ "cjk_pattern": "[\\u4e00-\\u9fff]{2,}",
+ "texts": {
+  "en_paragraph": {
+   "sentences": 1,
+   "n_terms": 8,
+   "terms": [
+    "errors",
+    "data",
+    "model",
+    "reads",
+    "checking",
+    "matters",
+    "checks",
+    "again"
+   ],
+   "U": 1.0,
+   "D": 0.8044,
+   "valid": false,
+   "reasons": [
+    "u_no_repeated_term"
+   ],
+   "supported_letter_share": 1.0
+  },
+  "en_one_sentence_per_line": {
+   "sentences": 3,
+   "n_terms": 8,
+   "terms": [
+    "errors",
+    "data",
+    "model",
+    "reads",
+    "checking",
+    "matters",
+    "checks",
+    "again"
+   ],
+   "U": 0.7905,
+   "D": 0.8044,
+   "valid": true,
+   "reasons": [],
+   "supported_letter_share": 1.0
+  },
+  "zh": {
+   "sentences": 3,
+   "n_terms": 10,
+   "terms": [
+    "读取数据",
+    "读取数",
+    "取数据",
+    "这个模型",
+    "个模型读",
+    "模型读取",
+    "型读取数",
+    "取数据并",
+    "数据并检",
+    "据并检查"
+   ],
+   "U": 0.7502,
+   "D": 0.1382,
+   "valid": true,
+   "reasons": [],
+   "supported_letter_share": 1.0
+  },
+  "ja_mixed": {
+   "sentences": 3,
+   "n_terms": 5,
+   "terms": [
+    "再度読",
+    "確認",
+    "再度",
+    "度読",
+    "重要"
+   ],
+   "U": 0.8139,
+   "D": 0.4815,
+   "valid": false,
+   "reasons": [
+    "unsupported_script"
+   ],
+   "supported_letter_share": 0.2069
+  },
+  "ja_katakana": {
+   "sentences": 2,
+   "n_terms": 0,
+   "terms": [],
+   "U": 1.0,
+   "D": 0.0,
+   "valid": false,
+   "reasons": [
+    "unsupported_script",
+    "no_terms"
+   ],
+   "supported_letter_share": 0.0147
+  }
+ }
+}
