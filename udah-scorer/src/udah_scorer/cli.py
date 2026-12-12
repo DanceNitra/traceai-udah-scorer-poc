@@ -12,7 +12,7 @@ import json
 import sys
 from typing import List, Optional
 
-from . import CORE_SHA256, __version__, core, core_sha256, traceai
+from . import CORE_SHA256, __version__, core, core_sha256, traceai, validity
 
 
 def _text(argv: List[str]) -> int:
@@ -22,7 +22,10 @@ def _text(argv: List[str]) -> int:
     a = ap.parse_args(argv)
     text = sys.stdin.read() if a.text == "-" else a.text
     u, d, adv, h = core.score_text(text, top_terms=a.top_terms)
-    print(json.dumps({"U": u, "D": d, "A": adv, "H": h}))
+    v = validity.check_text(text, top_terms=a.top_terms)
+    print(json.dumps({"U": u, "D": d, "A": adv, "H": h, "valid": v["valid"], "invalid_reasons": v["reasons"]}))
+    if not v["valid"]:
+        print("warning: U/D are defaults, not measurements: " + ", ".join(v["reasons"]), file=sys.stderr)
     return 0
 
 

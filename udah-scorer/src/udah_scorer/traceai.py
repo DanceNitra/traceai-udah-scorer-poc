@@ -40,6 +40,7 @@ import re
 import sys
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
+from . import validity
 from . import trajectory_v3_ultra as engine  # the scoring core, byte-identical to the repository root copy
 
 INPUT_KEYS = ("gen_ai.input.messages", "llm.input_messages")
@@ -47,7 +48,7 @@ OUTPUT_KEYS = ("gen_ai.output.messages", "llm.output_messages")
 SESSION_KEYS = ("session.id", "gen_ai.conversation.id")
 COLUMNS = ["session.id", "turn_index", "span_id", "gen_ai.input.messages", "gen_ai.output.messages",
            "gen_ai.usage.input_tokens", "gen_ai.usage.output_tokens", "gen_ai.usage.total_tokens",
-           "U", "D", "A", "H"]
+           "U", "D", "A", "H", "valid", "invalid_reasons"]
 
 
 # ---------------------------------------------------------------- reading spans
@@ -218,6 +219,11 @@ def build_sessions(spans: List[Dict[str, Any]]) -> Dict[str, List[Dict[str, Any]
     return sessions
 
 
+def _validity(turn: Any) -> Dict[str, Any]:
+    v = validity.check_text(engine._turn_scored_text(turn, len(turn.assistant)))
+    return {"valid": int(v["valid"]), "invalid_reasons": ";".join(v["reasons"])}
+
+
 def score_sessions(sessions: Dict[str, List[Dict[str, Any]]], top_terms: int = engine.DEFAULT_TOP_TERMS,
                    char_step: int = engine.DEFAULT_CHAR_STEP) -> List[Dict[str, Any]]:
     """Hand every session to the engine as one Case and keep the engine's per-turn rows."""
@@ -230,7 +236,7 @@ def score_sessions(sessions: Dict[str, List[Dict[str, Any]]], top_terms: int = e
         scored = [r for kind, r in engine.iter_case_rows(case, char_step=char_step, top_terms=top_terms) if kind == "turn"]
         # The engine skips a turn only when its (user, assistant) pair repeats an earlier one in the case;
         # outputs are already unique here, so there is one engine row per turn, in order.
-        for i, (t, r) in enumerate(zip(turns, scored), 1):
+        for i, (t, r, t_turn) in enumerate(zip(turns, scored, case.turns), 1):
             u = t["usage"]
             total = u.get("total_tokens")
             if total is None and "input_tokens" in u and "output_tokens" in u:
@@ -241,7 +247,8 @@ def score_sessions(sessions: Dict[str, List[Dict[str, Any]]], top_terms: int = e
                          "gen_ai.usage.input_tokens": u.get("input_tokens", ""),
                          "gen_ai.usage.output_tokens": u.get("output_tokens", ""),
                          "gen_ai.usage.total_tokens": "" if total is None else total,
-                         "U": r["U"], "D": r["D"], "A": r["A"], "H": r["H"]})
+                         "U": r["U"], "D": r["D"], "A": r["A"], "H": r["H"],
+                         **_validity(t_turn)})
     return rows
 
 
