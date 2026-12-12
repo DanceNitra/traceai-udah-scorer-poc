@@ -15,7 +15,7 @@ import tempfile
 import unittest
 
 import udah_scorer as P
-from udah_scorer import core, traceai as T
+from udah_scorer import core, traceai as T, validity as V
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
@@ -120,6 +120,46 @@ class EachTurnOnce(unittest.TestCase):
         self.assertEqual((rows[0]["gen_ai.usage.input_tokens"], rows[0]["gen_ai.usage.total_tokens"]), (10, 15))
 
 
+RU = ("Модель снова объясняет задачу. Задача требует анализа данных. "
+      "Модель снова объясняет, что задача требует анализа.\n") * 3
+EN = ("The model explains the task again. The task requires data analysis. "
+      "The model explains again that the task requires analysis.\n") * 3
+
+
+class DefaultsAreFlagged(unittest.TestCase):
+    """The core reads only Latin and CJK terms. A text in another script gets U=1.0 and D=0.0 by default."""
+
+    def test_defect_still_reproduces(self):
+        # Control: if the core ever learns Cyrillic, this fails and the flag needs a new look.
+        u, d, a, h = P.score_text(RU)
+        self.assertEqual((u, d), (1.0, 0.0))
+        self.assertEqual(core.extract_terms(RU), [])
+
+    def test_cyrillic_is_flagged(self):
+        v = V.check_text(RU)
+        self.assertFalse(v["valid"])
+        self.assertIn("no_terms", v["reasons"])
+        self.assertIn("unsupported_script", v["reasons"])
+
+    def test_english_is_valid(self):
+        v = V.check_text(EN)
+        self.assertTrue(v["valid"], v)
+
+    def test_single_term_flags_d(self):
+        self.assertIn("d_single_position", V.check_text("Rayleigh. " * 3, terms=["rayleigh"])["reasons"])
+
+    def test_flag_changes_no_score(self):
+        before = P.score_text(EN)
+        V.check_text(EN)
+        self.assertEqual(before, P.score_text(EN))
+
+    def test_adapter_marks_cyrillic_turn(self):
+        rows = rows_for([span("s", 1, [m("user", "Q")], [m("assistant", RU)]),
+                         span("s", 2, [m("user", "Q2")], [m("assistant", EN)])])
+        self.assertEqual([r["valid"] for r in rows], [0, 1])
+        self.assertIn("no_terms", rows[0]["invalid_reasons"])
+
+
 class CommandLine(unittest.TestCase):
     def test_verify_core(self):
         out = udah("verify-core")
@@ -128,7 +168,15 @@ class CommandLine(unittest.TestCase):
 
     def test_text(self):
         out = udah("text", "Rayleigh scattering: shorter wavelengths scatter more.")
-        self.assertEqual(sorted(json.loads(out.stdout)), ["A", "D", "H", "U"])
+        self.assertEqual(sorted(json.loads(out.stdout)), ["A", "D", "H", "U", "invalid_reasons", "valid"])
+        # One sentence: no term repeats, so U is the default 1.0 and the flag says so.
+        self.assertEqual(json.loads(out.stdout)["invalid_reasons"], ["u_no_repeated_term"])
+
+    def test_text_warns_on_defaults(self):
+        out = udah("text", RU)
+        self.assertEqual(out.returncode, 0, out.stderr)
+        self.assertFalse(json.loads(out.stdout)["valid"])
+        self.assertIn("defaults, not measurements", out.stderr)
 
     def test_traceai_writes_columns(self):
         d = tempfile.mkdtemp()
