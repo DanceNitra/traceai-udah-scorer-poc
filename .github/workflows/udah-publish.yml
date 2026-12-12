@@ -24,7 +24,7 @@ jobs:
       - name: Test the built wheel
         working-directory: udah-scorer
         run: |
-          python -m pip install --find-links dist udah-scorer
+          python -m pip install --no-index --find-links dist udah-scorer
           python -X utf8 -m unittest discover -s tests
           udah verify-core
       - uses: pypa/gh-action-pypi-publish@release/v1
