@@ -1,0 +1,1 @@
+this is a test document with a lot of words but absolutely no full stops inside the sentences so the old regex would fail to split it into multiple sentences and the u score would just default to one point zero without any actual calculation happening in the background at all
