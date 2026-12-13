@@ -7,12 +7,17 @@ confidence:
   high      the core measured the dimension from the text
   degraded  measured, but part of the value is a default (U) or the measure is binary (A)
   failed    nothing was measured; value is None
+
+extended=True first applies multilingual.prepare: the core then also splits English and Russian
+sentences and reads Cyrillic, Greek and katakana terms. U and D still come from the core's own
+compute_u and compute_d. A keeps the core's markers, so it stays failed outside English and Chinese.
 """
 from __future__ import annotations
 
 from typing import Dict, Optional, Sequence
 
 from . import trajectory_v3_ultra as core
+from . import multilingual
 from .validity import SUPPORTED_SHARE_MIN, _letter_shares
 
 U_MEASURED_SHARE_MIN = 0.5
@@ -23,7 +28,11 @@ def _dim(value: Optional[float], confidence: str, **provenance) -> Dict[str, obj
 
 
 def measure_text(text: str, top_terms: int = core.DEFAULT_TOP_TERMS,
-                 terms: Optional[Sequence[str]] = None) -> Dict[str, object]:
+                 terms: Optional[Sequence[str]] = None, extended: bool = False) -> Dict[str, object]:
+    if extended:
+        text, ext_terms = multilingual.prepare(text, top_terms)
+        if terms is None:
+            terms = ext_terms
     if terms is None:
         terms = core.extract_terms(text, top_terms)
     sentences = core.split_sentences(text)
@@ -31,8 +40,11 @@ def measure_text(text: str, top_terms: int = core.DEFAULT_TOP_TERMS,
     total = sum(letters.values())
     supported = (letters["latin"] + letters["cjk"]) / total if total else 1.0
     script_ok = not total or supported >= SUPPORTED_SHARE_MIN
+    ud_ok = script_ok
+    if extended:
+        ud_ok = multilingual.extended_letter_share(text) >= SUPPORTED_SHARE_MIN
     stage = {"n_sentences": len(sentences), "n_terms": len(terms),
-             "supported_letter_share": round(supported, 4)}
+             "supported_letter_share": round(supported, 4), "extended": extended}
 
     repeated = [t for t in terms if sum(1 for s in sentences if t in s) >= 2]
     u_core = core.compute_u(text, terms)
@@ -58,7 +70,7 @@ def measure_text(text: str, top_terms: int = core.DEFAULT_TOP_TERMS,
     else:
         a = _dim(a_core, "high", **stage)
 
-    if not script_ok:
+    if not ud_ok:
         for dim in (u, d):
             if dim["value"] is not None:
                 dim["confidence"] = "degraded"
