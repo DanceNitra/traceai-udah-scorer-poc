@@ -1,0 +1,36 @@
+# V4 blind test: Chinese and English
+
+Two documents, `blind_en.txt` and `blind_zh.txt`. Each has 8 numbered segments, `[1]` to `[8]`,
+about a web shop's customer policies. Some segments carry one planted defect. How many, and
+which, is written only in the answer key.
+
+## Defect types
+
+| type | what was planted |
+|---|---|
+| C1 | a contradiction that uses a phrase pair from the core's `CONTRADICTION_RULES` |
+| C2 | a contradiction in plain words, with no rule phrase |
+| T | a topic break: the second half of the segment leaves the topic |
+| R | no development: the segment restates one point instead of moving forward |
+
+A defective segment carries exactly one type. A type can occur more than once or not at all.
+
+## Answer key
+
+The key lists, per document and segment, whether the segment is defective and, if it is, the
+type. It also holds a random salt, so its hash cannot be found by trying every possible key.
+Its sha256 is entry 206 of the inspeximus transparency log, written before the documents
+(entries 207 and 208) were shared:
+
+    21d6451bb3c3ffb350a2290e2d21f9ffd783eabfc122e79f8dc4c951e94fb224
+
+## Protocol
+
+1. Score both documents with the V4 layer, with any settings you choose.
+2. For each segment, state defective or not, and the type if you want to. State the rule you
+   used to decide.
+3. Post the result, ideally with its own sha256 in the log.
+4. Then the key is published here. Anyone can check that its sha256 matches the line above.
+
+The comparison reports counts per document: defects found, defects missed and clean segments
+flagged. With 8 segments per document, it reports no rates.
