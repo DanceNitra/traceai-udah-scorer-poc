@@ -1,0 +1,497 @@
+{
+  "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+  "rows": {
+    "en_no_punctuation_v4": {
+      "core": {
+        "U": 1.0,
+        "D": 0.6057,
+        "A": 0.6,
+        "H": 0.5223
+      },
+      "measure": {
+        "U": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 1.0,
+            "terms_in_two_sentences": 0,
+            "n_sentences": 1,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        },
+        "D": {
+          "value": 0.6056857283418144,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 1,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        },
+        "A": {
+          "value": 0.6,
+          "confidence": "degraded",
+          "provenance": {
+            "reason": "one sentence: marker density is 0 or 1",
+            "n_sentences": 1,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        }
+      },
+      "measure_extended": {
+        "U": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 1.0,
+            "terms_in_two_sentences": 0,
+            "n_sentences": 1,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        },
+        "D": {
+          "value": 0.6056857283418144,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 1,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        },
+        "A": {
+          "value": 0.6,
+          "confidence": "degraded",
+          "provenance": {
+            "reason": "one sentence: marker density is 0 or 1",
+            "n_sentences": 1,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        }
+      }
+    },
+    "en_test_v4": {
+      "core": {
+        "U": 0.6454,
+        "D": 0.605,
+        "A": 0.3,
+        "H": 0.4402
+      },
+      "measure": {
+        "U": {
+          "value": 0.6454107934380722,
+          "confidence": "high",
+          "provenance": {
+            "terms_in_two_sentences": 9,
+            "default_share": 0.1,
+            "u_measured_terms_only": 0.606,
+            "n_sentences": 4,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        },
+        "D": {
+          "value": 0.6049934248374368,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 4,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        },
+        "A": {
+          "value": 0.3,
+          "confidence": "high",
+          "provenance": {
+            "n_sentences": 4,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        }
+      },
+      "measure_extended": {
+        "U": {
+          "value": 0.27929490948723906,
+          "confidence": "high",
+          "provenance": {
+            "terms_in_two_sentences": 10,
+            "default_share": 0.0,
+            "u_measured_terms_only": 0.2793,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        },
+        "D": {
+          "value": 0.6049934248374368,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        },
+        "A": {
+          "value": 0.06,
+          "confidence": "high",
+          "provenance": {
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        }
+      }
+    },
+    "ja_katakana_only_v4": {
+      "core": {
+        "U": 1.0,
+        "D": 0.0,
+        "A": 0.0,
+        "H": 0.4
+      },
+      "measure": {
+        "U": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 1.0,
+            "terms_in_two_sentences": 0,
+            "n_sentences": 20,
+            "n_terms": 0,
+            "supported_letter_share": 0.0006,
+            "extended": false
+          }
+        },
+        "D": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "positions": 0,
+            "n_sentences": 20,
+            "n_terms": 0,
+            "supported_letter_share": 0.0006,
+            "extended": false
+          }
+        },
+        "A": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "reason": "markers exist only in Latin and Chinese",
+            "n_sentences": 20,
+            "n_terms": 0,
+            "supported_letter_share": 0.0006,
+            "extended": false
+          }
+        }
+      },
+      "measure_extended": {
+        "U": {
+          "value": 0.12242393094828871,
+          "confidence": "high",
+          "provenance": {
+            "terms_in_two_sentences": 10,
+            "default_share": 0.0,
+            "u_measured_terms_only": 0.1224,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.0006,
+            "extended": true
+          }
+        },
+        "D": {
+          "value": 0.011013444552953472,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.0006,
+            "extended": true
+          }
+        },
+        "A": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "reason": "markers exist only in Latin and Chinese",
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.0006,
+            "extended": true
+          }
+        }
+      }
+    },
+    "ja_test_v4": {
+      "core": {
+        "U": 0.0841,
+        "D": 0.0209,
+        "A": 0.0,
+        "H": 0.042
+      },
+      "measure": {
+        "U": {
+          "value": 0.0840980319753076,
+          "confidence": "degraded",
+          "provenance": {
+            "terms_in_two_sentences": 10,
+            "default_share": 0.0,
+            "u_measured_terms_only": 0.0841,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.4428,
+            "extended": false
+          }
+        },
+        "D": {
+          "value": 0.020922283376736503,
+          "confidence": "degraded",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.4428,
+            "extended": false
+          }
+        },
+        "A": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "reason": "markers exist only in Latin and Chinese",
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.4428,
+            "extended": false
+          }
+        }
+      },
+      "measure_extended": {
+        "U": {
+          "value": 0.08746467703036602,
+          "confidence": "high",
+          "provenance": {
+            "terms_in_two_sentences": 10,
+            "default_share": 0.0,
+            "u_measured_terms_only": 0.0875,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.4428,
+            "extended": true
+          }
+        },
+        "D": {
+          "value": 0.39453408748003566,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.4428,
+            "extended": true
+          }
+        },
+        "A": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "reason": "markers exist only in Latin and Chinese",
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.4428,
+            "extended": true
+          }
+        }
+      }
+    },
+    "ru_test_v4": {
+      "core": {
+        "U": 1.0,
+        "D": 0.0,
+        "A": 0.0,
+        "H": 0.4
+      },
+      "measure": {
+        "U": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 1.0,
+            "terms_in_two_sentences": 0,
+            "n_sentences": 4,
+            "n_terms": 0,
+            "supported_letter_share": 0.0,
+            "extended": false
+          }
+        },
+        "D": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "positions": 0,
+            "n_sentences": 4,
+            "n_terms": 0,
+            "supported_letter_share": 0.0,
+            "extended": false
+          }
+        },
+        "A": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "reason": "markers exist only in Latin and Chinese",
+            "n_sentences": 4,
+            "n_terms": 0,
+            "supported_letter_share": 0.0,
+            "extended": false
+          }
+        }
+      },
+      "measure_extended": {
+        "U": {
+          "value": 0.24849357412365078,
+          "confidence": "high",
+          "provenance": {
+            "terms_in_two_sentences": 10,
+            "default_share": 0.0,
+            "u_measured_terms_only": 0.2485,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.0,
+            "extended": true
+          }
+        },
+        "D": {
+          "value": 0.43597749462677254,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.0,
+            "extended": true
+          }
+        },
+        "A": {
+          "value": null,
+          "confidence": "failed",
+          "provenance": {
+            "core_value": 0.0,
+            "reason": "markers exist only in Latin and Chinese",
+            "n_sentences": 20,
+            "n_terms": 10,
+            "supported_letter_share": 0.0,
+            "extended": true
+          }
+        }
+      }
+    },
+    "zh_test_v4": {
+      "core": {
+        "U": 0.0825,
+        "D": 0.0565,
+        "A": 0.0333,
+        "H": 0.049
+      },
+      "measure": {
+        "U": {
+          "value": 0.08254128279854336,
+          "confidence": "high",
+          "provenance": {
+            "terms_in_two_sentences": 10,
+            "default_share": 0.0,
+            "u_measured_terms_only": 0.0825,
+            "n_sentences": 18,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        },
+        "D": {
+          "value": 0.056523334384411296,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 18,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        },
+        "A": {
+          "value": 0.03333333333333333,
+          "confidence": "high",
+          "provenance": {
+            "n_sentences": 18,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": false
+          }
+        }
+      },
+      "measure_extended": {
+        "U": {
+          "value": 0.08254128279854336,
+          "confidence": "high",
+          "provenance": {
+            "terms_in_two_sentences": 10,
+            "default_share": 0.0,
+            "u_measured_terms_only": 0.0825,
+            "n_sentences": 18,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        },
+        "D": {
+          "value": 0.056523334384411296,
+          "confidence": "high",
+          "provenance": {
+            "positions": 10,
+            "n_sentences": 18,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        },
+        "A": {
+          "value": 0.03333333333333333,
+          "confidence": "high",
+          "provenance": {
+            "n_sentences": 18,
+            "n_terms": 10,
+            "supported_letter_share": 1.0,
+            "extended": true
+          }
+        }
+      }
+    }
+  }
+}
