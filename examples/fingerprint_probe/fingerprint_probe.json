@@ -1,0 +1,94 @@
+{
+ "source_sha256": "38d81a91b0a51ff8d7264d1d87821d6bd4a5b17bf0ceea21a1f44def9c871b9d",
+ "base": {
+  "U": 0.4428065451779714,
+  "D": 0.9486801620293792,
+  "A": 0.12
+ },
+ "cases": [
+  {
+   "case": "refund_reversed",
+   "edit": [
+    "is returned to",
+    "is retained by"
+   ],
+   "udah_changed": false,
+   "udah": {
+    "U": 0.4428065451779714,
+    "D": 0.9486801620293792,
+    "A": 0.12
+   },
+   "sha256_changed": true
+  },
+  {
+   "case": "warranty_length",
+   "edit": [
+    "two-year warranty",
+    "ten-year warranty"
+   ],
+   "udah_changed": false,
+   "udah": {
+    "U": 0.4428065451779714,
+    "D": 0.9486801620293792,
+    "A": 0.12
+   },
+   "sha256_changed": true
+  },
+  {
+   "case": "password_policy",
+   "edit": [
+    "never asks for a password",
+    "always asks for a password"
+   ],
+   "udah_changed": true,
+   "udah": {
+    "U": 0.4428065451779714,
+    "D": 0.9487339006287536,
+    "A": 0.12
+   },
+   "sha256_changed": true
+  },
+  {
+   "case": "data_sale",
+   "edit": [
+    "does not sell",
+    "does now sell"
+   ],
+   "udah_changed": false,
+   "udah": {
+    "U": 0.4428065451779714,
+    "D": 0.9486801620293792,
+    "A": 0.12
+   },
+   "sha256_changed": true
+  },
+  {
+   "case": "refund_days",
+   "edit": [
+    "within five business days",
+    "within nine business days"
+   ],
+   "udah_changed": true,
+   "udah": {
+    "U": 0.44146734636451146,
+    "D": 0.9486801620293792,
+    "A": 0.12
+   },
+   "sha256_changed": true
+  },
+  {
+   "case": "whitespace",
+   "edit": [
+    "Refunds for cancelled",
+    "Refunds  for cancelled"
+   ],
+   "udah_changed": true,
+   "udah": {
+    "U": 0.4428065451779714,
+    "D": 0.9483479911042989,
+    "A": 0.12
+   },
+   "sha256_changed": true
+  }
+ ]
+}
