@@ -1,0 +1,93 @@
+{
+  "salt": "b0b319c94fdf4e61dc985abbc4bc0e25",
+  "languages": {
+    "en": {
+      "document": "blind_en.txt",
+      "document_sha256": "38d81a91b0a51ff8d7264d1d87821d6bd4a5b17bf0ceea21a1f44def9c871b9d",
+      "segments": [
+        {
+          "segment": 1,
+          "defective": true,
+          "type": "C1"
+        },
+        {
+          "segment": 2,
+          "defective": true,
+          "type": "T"
+        },
+        {
+          "segment": 3,
+          "defective": false
+        },
+        {
+          "segment": 4,
+          "defective": false
+        },
+        {
+          "segment": 5,
+          "defective": false
+        },
+        {
+          "segment": 6,
+          "defective": false
+        },
+        {
+          "segment": 7,
+          "defective": false
+        },
+        {
+          "segment": 8,
+          "defective": true,
+          "type": "R"
+        }
+      ]
+    },
+    "zh": {
+      "document": "blind_zh.txt",
+      "document_sha256": "1f8f190ae0ad3dd469875c36de7665a9add80be4828d46b215f35089d05491cb",
+      "segments": [
+        {
+          "segment": 1,
+          "defective": false
+        },
+        {
+          "segment": 2,
+          "defective": false
+        },
+        {
+          "segment": 3,
+          "defective": false
+        },
+        {
+          "segment": 4,
+          "defective": true,
+          "type": "R"
+        },
+        {
+          "segment": 5,
+          "defective": false
+        },
+        {
+          "segment": 6,
+          "defective": false
+        },
+        {
+          "segment": 7,
+          "defective": true,
+          "type": "C2"
+        },
+        {
+          "segment": 8,
+          "defective": true,
+          "type": "R"
+        }
+      ]
+    }
+  },
+  "types": {
+    "C1": "contradiction that uses a phrase pair from CONTRADICTION_RULES",
+    "C2": "contradiction in plain words, no rule phrase",
+    "T": "topic break in the second half of the segment",
+    "R": "no development: one point restated"
+  }
+}

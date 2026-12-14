@@ -34,3 +34,13 @@ Its sha256 is entry 206 of the inspeximus transparency log, written before the d
 
 The comparison reports counts per document: defects found, defects missed and clean segments
 flagged. With 8 segments per document, it reports no rates.
+
+## Result, round 1
+
+The scores were posted in luoxuejian000/traceai-udah-scorer-poc issue 6 (file
+`udah-scorer/tests/blind_test_scores.json`, sha256 445dac5b...). The key is now public here as
+`answer_key.json`. To recompute the counts:
+
+    python compare.py path/to/blind_test_scores.json
+
+`compare.py` refuses a key that does not hash to log entry 206. It writes `comparison.json`.

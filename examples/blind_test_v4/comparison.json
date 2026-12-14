@@ -1,0 +1,130 @@
+{
+ "key_sha256": "21d6451bb3c3ffb350a2290e2d21f9ffd783eabfc122e79f8dc4c951e94fb224",
+ "scores_sha256": "445dac5be84b6abcfc85dc8eb8ed5ed814c99efab612e251ef30ce6013dd3324",
+ "documents": {
+  "en": {
+   "counts": {
+    "defects": 3,
+    "found": 0,
+    "type_correct": 0,
+    "missed": 2,
+    "defects_unmeasurable": 1,
+    "clean": 5,
+    "clean_flagged": 0,
+    "clean_unmeasurable": 0
+   },
+   "segments": [
+    {
+     "segment": 1,
+     "truth": "C1",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 2,
+     "truth": "T",
+     "verdict": "unmeasurable",
+     "type": "n/a"
+    },
+    {
+     "segment": 3,
+     "truth": "clean",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 4,
+     "truth": "clean",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 5,
+     "truth": "clean",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 6,
+     "truth": "clean",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 7,
+     "truth": "clean",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 8,
+     "truth": "R",
+     "verdict": "not defective",
+     "type": "-"
+    }
+   ]
+  },
+  "zh": {
+   "counts": {
+    "defects": 3,
+    "found": 0,
+    "type_correct": 0,
+    "missed": 3,
+    "defects_unmeasurable": 0,
+    "clean": 5,
+    "clean_flagged": 1,
+    "clean_unmeasurable": 2
+   },
+   "segments": [
+    {
+     "segment": 1,
+     "truth": "clean",
+     "verdict": "unmeasurable",
+     "type": "n/a"
+    },
+    {
+     "segment": 2,
+     "truth": "clean",
+     "verdict": "defective",
+     "type": "R"
+    },
+    {
+     "segment": 3,
+     "truth": "clean",
+     "verdict": "unmeasurable",
+     "type": "n/a"
+    },
+    {
+     "segment": 4,
+     "truth": "R",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 5,
+     "truth": "clean",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 6,
+     "truth": "clean",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 7,
+     "truth": "C2",
+     "verdict": "not defective",
+     "type": "-"
+    },
+    {
+     "segment": 8,
+     "truth": "R",
+     "verdict": "not defective",
+     "type": "-"
+    }
+   ]
+  }
+ }
+}
