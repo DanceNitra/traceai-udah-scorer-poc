@@ -48,7 +48,7 @@ The scores were posted in luoxuejian000/traceai-udah-scorer-poc issue 6 (file
 ## Re-score with udah-scorer 0.2.0
 
 `rescore.py` scores both documents again and compares U, D and A with the submitted file at full
-precision. With the source of tag `udah-scorer-v0.2.0`, all 48 values are identical
+precision. With the 0.2.0 wheel from PyPI, installed in an empty environment, all 48 values are identical
 (`rescore.json`):
 
     python rescore.py path/to/blind_test_scores.json
