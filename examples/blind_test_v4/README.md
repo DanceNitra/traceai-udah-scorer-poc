@@ -44,3 +44,15 @@ The scores were posted in luoxuejian000/traceai-udah-scorer-poc issue 6 (file
     python compare.py path/to/blind_test_scores.json
 
 `compare.py` refuses a key that does not hash to log entry 206. It writes `comparison.json`.
+
+## Re-score with udah-scorer 0.2.0
+
+`rescore.py` scores both documents again and compares U, D and A with the submitted file at full
+precision. With the source of tag `udah-scorer-v0.2.0`, all 48 values are identical
+(`rescore.json`):
+
+    python rescore.py path/to/blind_test_scores.json
+
+`rescore.json` also records the sha256 of the four scoring modules. `core_sha256` covers only
+`trajectory_v3_ultra.py`, which is the same in 0.1.0 and 0.2.0. Neither document contains a
+contrast word from rule C1, so C1 could not fire on any segment of this set.

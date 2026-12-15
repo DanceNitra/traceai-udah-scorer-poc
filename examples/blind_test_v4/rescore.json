@@ -1,0 +1,17 @@
+{
+ "scores_sha256": "445dac5be84b6abcfc85dc8eb8ed5ed814c99efab612e251ef30ce6013dd3324",
+ "version": "0.2.0",
+ "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+ "module_sha256": {
+  "trajectory_v3_ultra.py": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+  "measure.py": "817942ae8ae42b68afff37897def10b99e7d1843f73b74a1143c62bbd2d1d268",
+  "multilingual.py": "f0e1f0051468a2b10e21116ba977e3446435a0d300a5afee59addc75cfde30e1",
+  "validity.py": "013fe7d80621dfa201b0ada8380433c8b0e68678c5be0cdfb3000003fb73db75"
+ },
+ "values_compared": 48,
+ "differences": [],
+ "contrast_words_present": {
+  "en": [],
+  "zh": []
+ }
+}
