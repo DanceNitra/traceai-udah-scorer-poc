@@ -1,0 +1,98 @@
+[
+ {
+  "lang": "en",
+  "title": "Wikipedia:Verifiability",
+  "revid": 1390221039,
+  "file": "en_1.txt",
+  "chars": 11900,
+  "sha256": "61c8ee43a0d6dc70576e58a92637a263a0e7c1188379978f531bb56f1bc8a552"
+ },
+ {
+  "lang": "en",
+  "title": "Wikipedia:Neutral point of view",
+  "revid": 1391317380,
+  "file": "en_2.txt",
+  "chars": 21018,
+  "sha256": "e2e540ea5423bc1a4a54f96c453f1d782cfc1f4b7cf98c4081020c7f392eb247"
+ },
+ {
+  "lang": "en",
+  "title": "Wikipedia:No original research",
+  "revid": 1391515261,
+  "file": "en_3.txt",
+  "chars": 10282,
+  "sha256": "5f8c5d959ac65aef31c80216a07b47e9134a7171150a0b660ced18fe2cbcc04d"
+ },
+ {
+  "lang": "en",
+  "title": "Wikipedia:Blocking policy",
+  "revid": 1390143391,
+  "file": "en_4.txt",
+  "chars": 28986,
+  "sha256": "8e22a1572de7148611648da9b42ff8d7fa41491059bde1bc20a2b57a79515f28"
+ },
+ {
+  "lang": "en",
+  "title": "Wikipedia:Deletion policy",
+  "revid": 1391537887,
+  "file": "en_5.txt",
+  "chars": 15201,
+  "sha256": "757701d07ae93ddb44f5e9c6162a73834710eb18335057e7823d10a962b56a4b"
+ },
+ {
+  "lang": "en",
+  "title": "Wikipedia:Biographies of living persons",
+  "revid": 1388589039,
+  "file": "en_6.txt",
+  "chars": 32418,
+  "sha256": "4b608217341499bdda1f3ed3c82cf44e670bbcfc313c986bb3811c6914fd3e57"
+ },
+ {
+  "lang": "zh",
+  "title": "Wikipedia:可供查证",
+  "revid": 94582610,
+  "file": "zh_1.txt",
+  "chars": 2306,
+  "sha256": "4005071dedcfa32ba2c63fe862790982c8b1027deb8ebd9faaf2d4fbdf10530d"
+ },
+ {
+  "lang": "zh",
+  "title": "Wikipedia:中立的观点",
+  "revid": 91623283,
+  "file": "zh_2.txt",
+  "chars": 7312,
+  "sha256": "a3ef00a870fcd6e2d8f4dda7cd78351e4d24f769dc179578dc1e3f6a8abac14c"
+ },
+ {
+  "lang": "zh",
+  "title": "Wikipedia:非原创研究",
+  "revid": 95672986,
+  "file": "zh_3.txt",
+  "chars": 3936,
+  "sha256": "86247a22cd61e172be5bcf4321331bacc5dd839cdbf66a17df30177df02bc226"
+ },
+ {
+  "lang": "zh",
+  "title": "Wikipedia:封禁方针",
+  "revid": 95967111,
+  "file": "zh_4.txt",
+  "chars": 5197,
+  "sha256": "e3d9440c88f82fd4298e9eff225f7d2baaea5b79b36101098dfca9738c841b56"
+ },
+ {
+  "lang": "zh",
+  "title": "Wikipedia:删除方针",
+  "revid": 95398624,
+  "file": "zh_5.txt",
+  "chars": 3685,
+  "sha256": "2194a2a8180d7229d2b09512477d1da6ec26b66834c0112ed74bc447b2e3ea74"
+ },
+ {
+  "lang": "zh",
+  "title": "Wikipedia:生者传记",
+  "revid": 95011242,
+  "file": "zh_6.txt",
+  "chars": 7402,
+  "sha256": "84f58b5a8c647a98579bd472fac82544fa7635883f23e20fba2f73989d3ac721"
+ }
+]

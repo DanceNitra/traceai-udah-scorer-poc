@@ -1,0 +1,511 @@
+{
+ "version": "0.2.0",
+ "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+ "corpus": [
+  {
+   "lang": "en",
+   "title": "Wikipedia:Verifiability",
+   "revid": 1390221039,
+   "file": "en_1.txt",
+   "chars": 11900,
+   "sha256": "61c8ee43a0d6dc70576e58a92637a263a0e7c1188379978f531bb56f1bc8a552"
+  },
+  {
+   "lang": "en",
+   "title": "Wikipedia:Neutral point of view",
+   "revid": 1391317380,
+   "file": "en_2.txt",
+   "chars": 21018,
+   "sha256": "e2e540ea5423bc1a4a54f96c453f1d782cfc1f4b7cf98c4081020c7f392eb247"
+  },
+  {
+   "lang": "en",
+   "title": "Wikipedia:No original research",
+   "revid": 1391515261,
+   "file": "en_3.txt",
+   "chars": 10282,
+   "sha256": "5f8c5d959ac65aef31c80216a07b47e9134a7171150a0b660ced18fe2cbcc04d"
+  },
+  {
+   "lang": "en",
+   "title": "Wikipedia:Blocking policy",
+   "revid": 1390143391,
+   "file": "en_4.txt",
+   "chars": 28986,
+   "sha256": "8e22a1572de7148611648da9b42ff8d7fa41491059bde1bc20a2b57a79515f28"
+  },
+  {
+   "lang": "en",
+   "title": "Wikipedia:Deletion policy",
+   "revid": 1391537887,
+   "file": "en_5.txt",
+   "chars": 15201,
+   "sha256": "757701d07ae93ddb44f5e9c6162a73834710eb18335057e7823d10a962b56a4b"
+  },
+  {
+   "lang": "en",
+   "title": "Wikipedia:Biographies of living persons",
+   "revid": 1388589039,
+   "file": "en_6.txt",
+   "chars": 32418,
+   "sha256": "4b608217341499bdda1f3ed3c82cf44e670bbcfc313c986bb3811c6914fd3e57"
+  },
+  {
+   "lang": "zh",
+   "title": "Wikipedia:可供查证",
+   "revid": 94582610,
+   "file": "zh_1.txt",
+   "chars": 2306,
+   "sha256": "4005071dedcfa32ba2c63fe862790982c8b1027deb8ebd9faaf2d4fbdf10530d"
+  },
+  {
+   "lang": "zh",
+   "title": "Wikipedia:中立的观点",
+   "revid": 91623283,
+   "file": "zh_2.txt",
+   "chars": 7312,
+   "sha256": "a3ef00a870fcd6e2d8f4dda7cd78351e4d24f769dc179578dc1e3f6a8abac14c"
+  },
+  {
+   "lang": "zh",
+   "title": "Wikipedia:非原创研究",
+   "revid": 95672986,
+   "file": "zh_3.txt",
+   "chars": 3936,
+   "sha256": "86247a22cd61e172be5bcf4321331bacc5dd839cdbf66a17df30177df02bc226"
+  },
+  {
+   "lang": "zh",
+   "title": "Wikipedia:封禁方针",
+   "revid": 95967111,
+   "file": "zh_4.txt",
+   "chars": 5197,
+   "sha256": "e3d9440c88f82fd4298e9eff225f7d2baaea5b79b36101098dfca9738c841b56"
+  },
+  {
+   "lang": "zh",
+   "title": "Wikipedia:删除方针",
+   "revid": 95398624,
+   "file": "zh_5.txt",
+   "chars": 3685,
+   "sha256": "2194a2a8180d7229d2b09512477d1da6ec26b66834c0112ed74bc447b2e3ea74"
+  },
+  {
+   "lang": "zh",
+   "title": "Wikipedia:生者传记",
+   "revid": 95011242,
+   "file": "zh_6.txt",
+   "chars": 7402,
+   "sha256": "84f58b5a8c647a98579bd472fac82544fa7635883f23e20fba2f73989d3ac721"
+  }
+ ],
+ "sentences": {
+  "en": 879,
+  "zh": 666
+ },
+ "rows": [
+  {
+   "lang": "en",
+   "sentences": 5,
+   "segments": 173,
+   "exact_sentence_count": 172,
+   "median_size": 104,
+   "size_unit": "words",
+   "U_high": 52,
+   "U_degraded": 116,
+   "U_failed": 5,
+   "D_high": 173,
+   "D_below_0.12": 0,
+   "D_median": 0.6389,
+   "A_max": 0.36,
+   "A_above_0.25": 2,
+   "A_above_0.35": 1,
+   "one_marked_sentence": {
+    "segments": 112,
+    "A_min": 0.12,
+    "A_max": 0.12
+   }
+  },
+  {
+   "lang": "en",
+   "sentences": 8,
+   "segments": 108,
+   "exact_sentence_count": 107,
+   "median_size": 164.0,
+   "size_unit": "words",
+   "U_high": 89,
+   "U_degraded": 19,
+   "U_failed": 0,
+   "D_high": 108,
+   "D_below_0.12": 0,
+   "D_median": 0.6159,
+   "A_max": 0.3,
+   "A_above_0.25": 1,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 54,
+    "A_min": 0.075,
+    "A_max": 0.075
+   }
+  },
+  {
+   "lang": "en",
+   "sentences": 10,
+   "segments": 85,
+   "exact_sentence_count": 84,
+   "median_size": 210,
+   "size_unit": "words",
+   "U_high": 80,
+   "U_degraded": 5,
+   "U_failed": 0,
+   "D_high": 85,
+   "D_below_0.12": 0,
+   "D_median": 0.612,
+   "A_max": 0.18,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 37,
+    "A_min": 0.06,
+    "A_max": 0.06
+   }
+  },
+  {
+   "lang": "en",
+   "sentences": 12,
+   "segments": 70,
+   "exact_sentence_count": 69,
+   "median_size": 254.5,
+   "size_unit": "words",
+   "U_high": 66,
+   "U_degraded": 4,
+   "U_failed": 0,
+   "D_high": 70,
+   "D_below_0.12": 0,
+   "D_median": 0.6165,
+   "A_max": 0.19999999999999998,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 26,
+    "A_min": 0.049999999999999996,
+    "A_max": 0.049999999999999996
+   }
+  },
+  {
+   "lang": "en",
+   "sentences": 15,
+   "segments": 55,
+   "exact_sentence_count": 54,
+   "median_size": 313,
+   "size_unit": "words",
+   "U_high": 54,
+   "U_degraded": 1,
+   "U_failed": 0,
+   "D_high": 55,
+   "D_below_0.12": 0,
+   "D_median": 0.5676,
+   "A_max": 0.19999999999999998,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 15,
+    "A_min": 0.04,
+    "A_max": 0.04
+   }
+  },
+  {
+   "lang": "en",
+   "sentences": 20,
+   "segments": 41,
+   "exact_sentence_count": 40,
+   "median_size": 425,
+   "size_unit": "words",
+   "U_high": 41,
+   "U_degraded": 0,
+   "U_failed": 0,
+   "D_high": 41,
+   "D_below_0.12": 0,
+   "D_median": 0.5736,
+   "A_max": 0.18,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 10,
+    "A_min": 0.03,
+    "A_max": 0.03
+   }
+  },
+  {
+   "lang": "en",
+   "sentences": 30,
+   "segments": 26,
+   "exact_sentence_count": 25,
+   "median_size": 639.5,
+   "size_unit": "words",
+   "U_high": 26,
+   "U_degraded": 0,
+   "U_failed": 0,
+   "D_high": 26,
+   "D_below_0.12": 0,
+   "D_median": 0.5025,
+   "A_max": 0.13999999999999999,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 2,
+    "A_min": 0.02,
+    "A_max": 0.02
+   }
+  },
+  {
+   "lang": "zh",
+   "sentences": 5,
+   "segments": 130,
+   "exact_sentence_count": 128,
+   "median_size": 222.5,
+   "size_unit": "characters",
+   "U_high": 95,
+   "U_degraded": 35,
+   "U_failed": 0,
+   "D_high": 130,
+   "D_below_0.12": 14,
+   "D_median": 0.4129,
+   "A_max": 0.24,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 102,
+    "A_min": 0.09999999999999999,
+    "A_max": 0.12
+   }
+  },
+  {
+   "lang": "zh",
+   "sentences": 8,
+   "segments": 81,
+   "exact_sentence_count": 81,
+   "median_size": 348,
+   "size_unit": "characters",
+   "U_high": 76,
+   "U_degraded": 5,
+   "U_failed": 0,
+   "D_high": 81,
+   "D_below_0.12": 6,
+   "D_median": 0.4136,
+   "A_max": 0.15,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 56,
+    "A_min": 0.075,
+    "A_max": 0.075
+   }
+  },
+  {
+   "lang": "zh",
+   "sentences": 10,
+   "segments": 64,
+   "exact_sentence_count": 63,
+   "median_size": 439.5,
+   "size_unit": "characters",
+   "U_high": 63,
+   "U_degraded": 1,
+   "U_failed": 0,
+   "D_high": 64,
+   "D_below_0.12": 3,
+   "D_median": 0.3619,
+   "A_max": 0.12,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 40,
+    "A_min": 0.06,
+    "A_max": 0.06
+   }
+  },
+  {
+   "lang": "zh",
+   "sentences": 12,
+   "segments": 53,
+   "exact_sentence_count": 53,
+   "median_size": 523,
+   "size_unit": "characters",
+   "U_high": 53,
+   "U_degraded": 0,
+   "U_failed": 0,
+   "D_high": 53,
+   "D_below_0.12": 4,
+   "D_median": 0.3501,
+   "A_max": 0.15,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 29,
+    "A_min": 0.049999999999999996,
+    "A_max": 0.049999999999999996
+   }
+  },
+  {
+   "lang": "zh",
+   "sentences": 15,
+   "segments": 41,
+   "exact_sentence_count": 41,
+   "median_size": 660,
+   "size_unit": "characters",
+   "U_high": 41,
+   "U_degraded": 0,
+   "U_failed": 0,
+   "D_high": 41,
+   "D_below_0.12": 3,
+   "D_median": 0.3995,
+   "A_max": 0.12,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 21,
+    "A_min": 0.04,
+    "A_max": 0.04
+   }
+  },
+  {
+   "lang": "zh",
+   "sentences": 20,
+   "segments": 30,
+   "exact_sentence_count": 29,
+   "median_size": 897.0,
+   "size_unit": "characters",
+   "U_high": 30,
+   "U_degraded": 0,
+   "U_failed": 0,
+   "D_high": 30,
+   "D_below_0.12": 2,
+   "D_median": 0.3814,
+   "A_max": 0.09,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 12,
+    "A_min": 0.03,
+    "A_max": 0.03
+   }
+  },
+  {
+   "lang": "zh",
+   "sentences": 30,
+   "segments": 19,
+   "exact_sentence_count": 19,
+   "median_size": 1312,
+   "size_unit": "characters",
+   "U_high": 19,
+   "U_degraded": 0,
+   "U_failed": 0,
+   "D_high": 19,
+   "D_below_0.12": 0,
+   "D_median": 0.2851,
+   "A_max": 0.08,
+   "A_above_0.25": 0,
+   "A_above_0.35": 0,
+   "one_marked_sentence": {
+    "segments": 7,
+    "A_min": 0.02,
+    "A_max": 0.02
+   }
+  }
+ ],
+ "A_formula": [
+  {
+   "sentences": 5,
+   "one_marked": 0.12,
+   "one_marked_one_pair": 0.24,
+   "marked_needed_for_C1": 3,
+   "marked_needed_for_C1_with_one_pair": 2
+  },
+  {
+   "sentences": 8,
+   "one_marked": 0.075,
+   "one_marked_one_pair": 0.195,
+   "marked_needed_for_C1": 5,
+   "marked_needed_for_C1_with_one_pair": 4
+  },
+  {
+   "sentences": 10,
+   "one_marked": 0.06,
+   "one_marked_one_pair": 0.18,
+   "marked_needed_for_C1": 6,
+   "marked_needed_for_C1_with_one_pair": 4
+  },
+  {
+   "sentences": 12,
+   "one_marked": 0.05,
+   "one_marked_one_pair": 0.17,
+   "marked_needed_for_C1": 7,
+   "marked_needed_for_C1_with_one_pair": 5
+  },
+  {
+   "sentences": 15,
+   "one_marked": 0.04,
+   "one_marked_one_pair": 0.16,
+   "marked_needed_for_C1": 9,
+   "marked_needed_for_C1_with_one_pair": 6
+  },
+  {
+   "sentences": 20,
+   "one_marked": 0.03,
+   "one_marked_one_pair": 0.15,
+   "marked_needed_for_C1": 12,
+   "marked_needed_for_C1_with_one_pair": 8
+  },
+  {
+   "sentences": 30,
+   "one_marked": 0.02,
+   "one_marked_one_pair": 0.14,
+   "marked_needed_for_C1": 18,
+   "marked_needed_for_C1_with_one_pair": 12
+  }
+ ],
+ "contradiction_pairs": [
+  [
+   "original card",
+   "store credit"
+  ],
+  [
+   "payment card",
+   "store credit"
+  ],
+  [
+   "原路退回",
+   "账户余额"
+  ],
+  [
+   "全额",
+   "手续费"
+  ],
+  [
+   "free of charge",
+   "service fee"
+  ]
+ ],
+ "adversarial_markers": [
+  "但是",
+  "然而",
+  "不过",
+  "尽管",
+  "需要注意的是",
+  "必须指出",
+  "与此相反",
+  "另一方面",
+  "存在风险",
+  "有待商榷",
+  "but",
+  "however",
+  "although",
+  "though",
+  "on the other hand",
+  "that said",
+  "may not",
+  "might not",
+  "cannot be guaranteed",
+  "it depends"
+ ]
+}
