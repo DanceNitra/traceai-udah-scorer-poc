@@ -1,0 +1,116 @@
+{
+ "version": "0.2.1",
+ "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+ "rules_sha256": "120c70a2e6b925ceb7fe10c86806b68bcde1b9171a09880584a3c53af1d737c4",
+ "markers": [
+  "but",
+  "however",
+  "although",
+  "though",
+  "yet",
+  "whereas",
+  "nevertheless",
+  "nonetheless",
+  "on the contrary",
+  "on the other hand",
+  "in contrast",
+  "instead",
+  "但是",
+  "然而",
+  "不过",
+  "尽管",
+  "可是",
+  "却",
+  "反而",
+  "相反",
+  "与此相反",
+  "另一方面"
+ ],
+ "markers_core_A_does_not_count": [
+  "yet",
+  "whereas",
+  "nevertheless",
+  "nonetheless",
+  "on the contrary",
+  "in contrast",
+  "instead",
+  "可是",
+  "却",
+  "反而",
+  "相反"
+ ],
+ "languages": {
+  "en": {
+   "segments": 85,
+   "chars_median": 1347,
+   "chars_min": 869,
+   "chars_max": 2369,
+   "chars_per_sentence_median": 125.0,
+   "range": [
+    1200,
+    1600
+   ],
+   "below_range": 21,
+   "in_range": 50,
+   "above_range": 14,
+   "U_high": 80,
+   "U_high_in_range": 49,
+   "U_high_below_range": 20,
+   "segments_with_marker": 52,
+   "marker_counts": {
+    "but": 39,
+    "however": 16,
+    "instead": 14,
+    "although": 11,
+    "though": 7,
+    "whereas": 2,
+    "yet": 2,
+    "nonetheless": 1,
+    "on the other hand": 1
+   },
+   "pair_positions": 3825,
+   "pairs": {
+    "C1": 1566,
+    "C2": 1485,
+    "neither": 774
+   },
+   "pairs_neither_share": 0.2024
+  },
+  "zh": {
+   "segments": 64,
+   "chars_median": 439.5,
+   "chars_min": 234,
+   "chars_max": 651,
+   "chars_per_sentence_median": 42.0,
+   "range": [
+    800,
+    1200
+   ],
+   "below_range": 64,
+   "in_range": 0,
+   "above_range": 0,
+   "U_high": 63,
+   "U_high_in_range": 0,
+   "U_high_below_range": 63,
+   "segments_with_marker": 30,
+   "marker_counts": {
+    "然而": 10,
+    "但是": 8,
+    "却": 8,
+    "不过": 6,
+    "尽管": 4,
+    "另一方面": 3,
+    "可是": 1,
+    "反而": 1,
+    "相反": 1
+   },
+   "pair_positions": 2880,
+   "pairs": {
+    "C1": 762,
+    "C2": 1530,
+    "neither": 588
+   },
+   "pairs_neither_share": 0.2042
+  }
+ }
+}
