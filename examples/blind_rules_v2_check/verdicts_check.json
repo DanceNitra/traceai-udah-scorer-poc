@@ -1,0 +1,95 @@
+{
+ "version": "0.2.1",
+ "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+ "rules_sha256": "41c56df9b0113953252d61cc2d37a878814b12e512360aec45fc3e86cbc8928d",
+ "sentences": 10,
+ "marked_sentences_needed": [
+  {
+   "phrase_pairs": 0,
+   "marked_for_C1": 6,
+   "marked_for_C2": 5
+  },
+  {
+   "phrase_pairs": 1,
+   "marked_for_C1": 4,
+   "marked_for_C2": 3
+  },
+  {
+   "phrase_pairs": 2,
+   "marked_for_C1": 2,
+   "marked_for_C2": 1
+  }
+ ],
+ "languages": {
+  "en": {
+   "segments": 85,
+   "clean_A_max": 0.18,
+   "clean_A_above_C1": 0,
+   "clean_A_above_C2": 0,
+   "planted_C1": {
+    "segments": 85,
+    "A_max": 0.24,
+    "A_above_threshold": 0
+   },
+   "planted_C2": {
+    "segments": 65,
+    "A_max": 0.12,
+    "A_above_threshold": 0
+   },
+   "T_clean_neighbours": {
+    "cases": 79,
+    "fired": 2,
+    "unmeasurable": 0
+   },
+   "T_segment_from_another_page": {
+    "cases": 5449,
+    "fired": 120,
+    "unmeasurable": 0
+   },
+   "T_on_the_returning_segment_by_reading_of_D_prev": {
+    "cases": 109,
+    "comparison_segment": 13,
+    "previous_segment": 5
+   },
+   "separation_same_page_from_other_page_AUC": {
+    "U_drop": 0.505,
+    "shared_terms": 0.863
+   }
+  },
+  "zh": {
+   "segments": 64,
+   "clean_A_max": 0.12,
+   "clean_A_above_C1": 0,
+   "clean_A_above_C2": 0,
+   "planted_C1": {
+    "segments": 64,
+    "A_max": 0.18,
+    "A_above_threshold": 0
+   },
+   "planted_C2": {
+    "segments": 58,
+    "A_max": 0.12,
+    "A_above_threshold": 0
+   },
+   "T_clean_neighbours": {
+    "cases": 58,
+    "fired": 11,
+    "unmeasurable": 0
+   },
+   "T_segment_from_another_page": {
+    "cases": 2980,
+    "fired": 459,
+    "unmeasurable": 0
+   },
+   "T_on_the_returning_segment_by_reading_of_D_prev": {
+    "cases": 392,
+    "comparison_segment": 92,
+    "previous_segment": 135
+   },
+   "separation_same_page_from_other_page_AUC": {
+    "U_drop": 0.503,
+    "shared_terms": 0.83
+   }
+  }
+ }
+}

@@ -25,3 +25,28 @@ The script refuses a rules file with any other sha256. It writes `rules_check.js
   cover a contradiction between them. C1 needs a marker in one of the two sentences or next to one of them.
   C2 needs a segment with no marker at all. A pair fits neither when the segment has a marker somewhere else.
 - **Markers.** The core's A does not count 11 of the 22 markers in the closed list. `rules_check.json` names them.
+
+## After the second freeze: what can the verdict rules reach?
+
+`check_verdicts.py` takes the refrozen file (sha256 `41c56df9...`), whose section 5 gives the verdict to
+thresholds on U, D and A. It uses the same segments and writes `verdicts_check.json`.
+
+    python check_verdicts.py path/to/blind_test_rules_v2.md
+
+| | English | Chinese |
+|---|---|---|
+| clean segments, highest A | 0.18 | 0.12 |
+| one C1 contradiction planted, A above 0.35 | 0 of 85 | 0 of 64 |
+| one C2 contradiction planted, A above 0.25 | 0 of 65 | 0 of 58 |
+| T fires on neighbours from the same page | 2 of 79 | 11 of 58 |
+| T fires on a segment from another page | 120 of 5449 | 459 of 2980 |
+| AUC, same page or another page: drop in U | 0.505 | 0.503 |
+| AUC, same page or another page: shared terms | 0.863 | 0.830 |
+
+- **C1 and C2.** Without a phrase pair, A passes 0.35 when 6 of 10 sentences have a marker that A counts, and
+  0.25 when 5 of 10 have one. The script replaces sentences 4 and 5 with one fixed contradiction. C2 leaves out
+  segments that have a closed-list marker next to the planted sentences.
+- **T.** U and D of a segment are computed from that segment alone. "Shared terms" is the share of the
+  segment's content terms that also occur in the comparison segment. An AUC of 0.5 is no separation.
+- **Limits.** These are constructed cases on public text, not the blind set. All pages are Wikipedia policies,
+  so "another page" is a moderate change of topic. The cases share segments, so they are not independent.
