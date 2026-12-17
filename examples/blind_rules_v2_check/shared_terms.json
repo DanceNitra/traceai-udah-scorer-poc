@@ -1,0 +1,309 @@
+{
+ "version": "0.2.1",
+ "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+ "sentences": 10,
+ "top_terms": 10,
+ "rule": "T when shared_terms < threshold",
+ "languages": {
+  "en": {
+   "cases": {
+    "same_page": 79,
+    "another_page": 5449,
+    "returning_previous": 5024,
+    "returning_not_T": 73
+   },
+   "terms_per_segment_median": 10,
+   "AUC": 0.863,
+   "quantiles": {
+    "same_page": {
+     "p05": 0.1,
+     "p10": 0.2,
+     "p25": 0.25,
+     "p50": 0.4,
+     "p75": 0.5,
+     "p90": 0.6,
+     "p95": 0.7
+    },
+    "another_page": {
+     "p05": 0.0,
+     "p10": 0.0,
+     "p25": 0.0,
+     "p50": 0.1,
+     "p75": 0.2,
+     "p90": 0.3,
+     "p95": 0.4
+    }
+   },
+   "thresholds": [
+    {
+     "threshold": 0.05,
+     "clean_flagged": 0,
+     "clean_flagged_share": 0.0,
+     "another_page_flagged_share": 0.3349,
+     "returning_flagged_share_against_previous": 0.3463,
+     "returning_flagged_share_against_nearest_not_T": 0.0274
+    },
+    {
+     "threshold": 0.1,
+     "clean_flagged": 0,
+     "clean_flagged_share": 0.0,
+     "another_page_flagged_share": 0.3349,
+     "returning_flagged_share_against_previous": 0.3463,
+     "returning_flagged_share_against_nearest_not_T": 0.0274
+    },
+    {
+     "threshold": 0.15,
+     "clean_flagged": 6,
+     "clean_flagged_share": 0.0759,
+     "another_page_flagged_share": 0.6097,
+     "returning_flagged_share_against_previous": 0.6218,
+     "returning_flagged_share_against_nearest_not_T": 0.0548
+    },
+    {
+     "threshold": 0.2,
+     "clean_flagged": 6,
+     "clean_flagged_share": 0.0759,
+     "another_page_flagged_share": 0.6097,
+     "returning_flagged_share_against_previous": 0.6218,
+     "returning_flagged_share_against_nearest_not_T": 0.0548
+    },
+    {
+     "threshold": 0.25,
+     "clean_flagged": 20,
+     "clean_flagged_share": 0.2532,
+     "another_page_flagged_share": 0.795,
+     "returning_flagged_share_against_previous": 0.8093,
+     "returning_flagged_share_against_nearest_not_T": 0.274
+    },
+    {
+     "threshold": 0.3,
+     "clean_flagged": 20,
+     "clean_flagged_share": 0.2532,
+     "another_page_flagged_share": 0.795,
+     "returning_flagged_share_against_previous": 0.8093,
+     "returning_flagged_share_against_nearest_not_T": 0.274
+    },
+    {
+     "threshold": 0.35,
+     "clean_flagged": 33,
+     "clean_flagged_share": 0.4177,
+     "another_page_flagged_share": 0.9084,
+     "returning_flagged_share_against_previous": 0.9172,
+     "returning_flagged_share_against_nearest_not_T": 0.6027
+    },
+    {
+     "threshold": 0.4,
+     "clean_flagged": 33,
+     "clean_flagged_share": 0.4177,
+     "another_page_flagged_share": 0.9084,
+     "returning_flagged_share_against_previous": 0.9172,
+     "returning_flagged_share_against_nearest_not_T": 0.6027
+    },
+    {
+     "threshold": 0.45,
+     "clean_flagged": 53,
+     "clean_flagged_share": 0.6709,
+     "another_page_flagged_share": 0.9648,
+     "returning_flagged_share_against_previous": 0.9717,
+     "returning_flagged_share_against_nearest_not_T": 0.7945
+    },
+    {
+     "threshold": 0.5,
+     "clean_flagged": 53,
+     "clean_flagged_share": 0.6709,
+     "another_page_flagged_share": 0.9648,
+     "returning_flagged_share_against_previous": 0.9717,
+     "returning_flagged_share_against_nearest_not_T": 0.7945
+    }
+   ],
+   "leave_one_page_out": [
+    {
+     "threshold": 0.25,
+     "clean": 9,
+     "clean_flagged": 3,
+     "another_page_flagged_share": 0.7215
+    },
+    {
+     "threshold": 0.25,
+     "clean": 14,
+     "clean_flagged": 9,
+     "another_page_flagged_share": 0.7929
+    },
+    {
+     "threshold": 0.15,
+     "clean": 7,
+     "clean_flagged": 1,
+     "another_page_flagged_share": 0.5455
+    },
+    {
+     "threshold": 0.25,
+     "clean": 19,
+     "clean_flagged": 3,
+     "another_page_flagged_share": 0.9117
+    },
+    {
+     "threshold": 0.15,
+     "clean": 10,
+     "clean_flagged": 0,
+     "another_page_flagged_share": 0.6473
+    },
+    {
+     "threshold": 0.15,
+     "clean": 20,
+     "clean_flagged": 1,
+     "another_page_flagged_share": 0.5164
+    }
+   ]
+  },
+  "zh": {
+   "cases": {
+    "same_page": 58,
+    "another_page": 2980,
+    "returning_previous": 2660,
+    "returning_not_T": 52
+   },
+   "terms_per_segment_median": 10.0,
+   "AUC": 0.83,
+   "quantiles": {
+    "same_page": {
+     "p05": 0.1,
+     "p10": 0.17,
+     "p25": 0.2,
+     "p50": 0.5,
+     "p75": 0.7,
+     "p90": 0.83,
+     "p95": 0.9
+    },
+    "another_page": {
+     "p05": 0.0,
+     "p10": 0.0,
+     "p25": 0.0,
+     "p50": 0.1,
+     "p75": 0.3,
+     "p90": 0.5,
+     "p95": 0.6
+    }
+   },
+   "thresholds": [
+    {
+     "threshold": 0.05,
+     "clean_flagged": 1,
+     "clean_flagged_share": 0.0172,
+     "another_page_flagged_share": 0.3715,
+     "returning_flagged_share_against_previous": 0.3816,
+     "returning_flagged_share_against_nearest_not_T": 0.0769
+    },
+    {
+     "threshold": 0.1,
+     "clean_flagged": 1,
+     "clean_flagged_share": 0.0172,
+     "another_page_flagged_share": 0.3715,
+     "returning_flagged_share_against_previous": 0.3816,
+     "returning_flagged_share_against_nearest_not_T": 0.0769
+    },
+    {
+     "threshold": 0.15,
+     "clean_flagged": 6,
+     "clean_flagged_share": 0.1034,
+     "another_page_flagged_share": 0.6144,
+     "returning_flagged_share_against_previous": 0.6534,
+     "returning_flagged_share_against_nearest_not_T": 0.3269
+    },
+    {
+     "threshold": 0.2,
+     "clean_flagged": 6,
+     "clean_flagged_share": 0.1034,
+     "another_page_flagged_share": 0.6144,
+     "returning_flagged_share_against_previous": 0.6534,
+     "returning_flagged_share_against_nearest_not_T": 0.3269
+    },
+    {
+     "threshold": 0.25,
+     "clean_flagged": 18,
+     "clean_flagged_share": 0.3103,
+     "another_page_flagged_share": 0.7235,
+     "returning_flagged_share_against_previous": 0.7598,
+     "returning_flagged_share_against_nearest_not_T": 0.4615
+    },
+    {
+     "threshold": 0.3,
+     "clean_flagged": 18,
+     "clean_flagged_share": 0.3103,
+     "another_page_flagged_share": 0.7235,
+     "returning_flagged_share_against_previous": 0.7598,
+     "returning_flagged_share_against_nearest_not_T": 0.4615
+    },
+    {
+     "threshold": 0.35,
+     "clean_flagged": 19,
+     "clean_flagged_share": 0.3276,
+     "another_page_flagged_share": 0.8329,
+     "returning_flagged_share_against_previous": 0.8579,
+     "returning_flagged_share_against_nearest_not_T": 0.5577
+    },
+    {
+     "threshold": 0.4,
+     "clean_flagged": 19,
+     "clean_flagged_share": 0.3276,
+     "another_page_flagged_share": 0.8329,
+     "returning_flagged_share_against_previous": 0.8579,
+     "returning_flagged_share_against_nearest_not_T": 0.5577
+    },
+    {
+     "threshold": 0.45,
+     "clean_flagged": 27,
+     "clean_flagged_share": 0.4655,
+     "another_page_flagged_share": 0.8903,
+     "returning_flagged_share_against_previous": 0.9083,
+     "returning_flagged_share_against_nearest_not_T": 0.7115
+    },
+    {
+     "threshold": 0.5,
+     "clean_flagged": 27,
+     "clean_flagged_share": 0.4655,
+     "another_page_flagged_share": 0.8903,
+     "returning_flagged_share_against_previous": 0.9083,
+     "returning_flagged_share_against_nearest_not_T": 0.7115
+    }
+   ],
+   "leave_one_page_out": [
+    {
+     "threshold": 0.15,
+     "clean": 4,
+     "clean_flagged": 0,
+     "another_page_flagged_share": 0.4703
+    },
+    {
+     "threshold": 0.15,
+     "clean": 17,
+     "clean_flagged": 4,
+     "another_page_flagged_share": 0.6458
+    },
+    {
+     "threshold": 0.35,
+     "clean": 8,
+     "clean_flagged": 5,
+     "another_page_flagged_share": 0.8386
+    },
+    {
+     "threshold": 0.35,
+     "clean": 10,
+     "clean_flagged": 2,
+     "another_page_flagged_share": 0.8925
+    },
+    {
+     "threshold": 0.15,
+     "clean": 6,
+     "clean_flagged": 0,
+     "another_page_flagged_share": 0.6667
+    },
+    {
+     "threshold": 0.35,
+     "clean": 13,
+     "clean_flagged": 5,
+     "another_page_flagged_share": 0.7431
+    }
+   ]
+  }
+ }
+}

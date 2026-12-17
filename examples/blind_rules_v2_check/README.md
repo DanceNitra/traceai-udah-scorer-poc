@@ -50,3 +50,20 @@ thresholds on U, D and A. It uses the same segments and writes `verdicts_check.j
   segment's content terms that also occur in the comparison segment. An AUC of 0.5 is no separation.
 - **Limits.** These are constructed cases on public text, not the blind set. All pages are Wikipedia policies,
   so "another page" is a moderate change of topic. The cases share segments, so they are not independent.
+
+## Shared terms: the distribution, for the choice of a threshold
+
+`shared_terms.py` writes `shared_terms.json`. The rule form is "T when shared terms < threshold". A segment has at
+most 10 content terms by default, so the value moves in steps of about 0.1.
+
+| threshold | clean flagged, English | another page flagged, English | clean flagged, Chinese | another page flagged, Chinese |
+|---|---|---|---|---|
+| 0.15 | 6 of 79 | 61.0% | 6 of 58 | 61.4% |
+| 0.25 | 20 of 79 | 79.5% | 18 of 58 | 72.4% |
+| 0.35 | 33 of 79 | 90.8% | 19 of 58 | 83.3% |
+
+- **The segment after a T segment.** At 0.15, when it is compared with the T segment before it, the rule flags it in
+  62.2% of the English cases and 65.3% of the Chinese ones. When it is compared with the segment before the T
+  segment, the figures are 5.5% and 32.7%.
+- **Limits.** The thresholds are counted on the same 12 pages that produced the idea. `leave_one_page_out` in the
+  JSON file picks the threshold on the other pages and counts it on the page that was left out.
