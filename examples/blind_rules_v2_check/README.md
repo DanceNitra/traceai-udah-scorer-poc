@@ -67,3 +67,31 @@ most 10 content terms by default, so the value moves in steps of about 0.1.
   segment, the figures are 5.5% and 32.7%.
 - **Limits.** The thresholds are counted on the same 12 pages that produced the idea. `leave_one_page_out` in the
   JSON file picks the threshold on the other pages and counts it on the page that was left out.
+
+## The scoring script for round 2
+
+`check_scorer.py` checks `score_blind_v2.py` (sha256 `eaffe5a6...`) against the two frozen rule files. It writes
+`scorer_check.json`.
+
+    python check_scorer.py path/to/blind_test_rules_v2
+
+- **Same verdicts.** A second implementation, written from the rule files, gives the same two verdicts as the script
+  in all 10161 rows. The rows include constructed segments that reach C1, C2 and "unmeasurable". Seven deliberate
+  changes to the script are each noticed by the comparison.
+- **Whole pages.** The earlier tables compare pairs of neighbours. Here the script scores whole pages, so a verdict
+  also decides which segment the next one is compared with.
+
+| the script on whole pages | English | Chinese |
+|---|---|---|
+| page as published: clean segments flagged, shared terms | 6 of 79 | 10 of 58 |
+| page as published: clean segments flagged, baseline T | 2 of 79 | 13 of 58 |
+| one segment replaced from another page: found, shared terms | 222 of 395 | 161 of 290 |
+| one segment replaced from another page: found, baseline T | 11 of 395 | 58 of 290 |
+| the other segments of those pages flagged, shared terms | 573 of 5540 | 698 of 3080 |
+| the other segments of those pages flagged, baseline T | 131 of 5540 | 618 of 3080 |
+
+- **What the script does not check.** It stops when the baseline rule file or the segment length is wrong. It does not
+  read the second rule file, and the engine version in its output is fixed text. `run_frozen.py` starts the unchanged
+  script only when the script, both rule files and the installed engine are the agreed ones, and it writes a run record.
+- **Limits.** This is constructed input on the same 12 public pages, not the blind set. The cases share segments, so
+  they are not independent.

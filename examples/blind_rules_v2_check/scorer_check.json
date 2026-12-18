@@ -1,0 +1,230 @@
+{
+ "version": "0.2.1",
+ "core_sha256": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679",
+ "files": {
+  "score_blind_v2.py": "eaffe5a6fd44bf836c55cde2ae12bbfaee253c3dbecc82e55aa782bd83caefc9",
+  "blind_test_rules_v2.md": "41c56df9b0113953252d61cc2d37a878814b12e512360aec45fc3e86cbc8928d",
+  "blind_test_rules_v2_shared_terms.md": "882ff7aa7ae8edbdfefba9f7ede8e13fe0a16979bb5823687996fcc772715138"
+ },
+ "sentences": 10,
+ "languages": {
+  "en": {
+   "pages": 6,
+   "clean": {
+    "segments": 85,
+    "compared": 79
+   },
+   "clean_verdicts_baseline": {
+    "Not defective": 83,
+    "T": 2
+   },
+   "clean_verdicts_shared_terms": {
+    "Not defective": 79,
+    "T": 6
+   },
+   "segments_with_another_sentence_count": 1,
+   "one_replaced_segment": {
+    "pages": 395,
+    "baseline_found": 11,
+    "baseline_false": 131,
+    "shared_found": 222,
+    "shared_false": 573,
+    "clean_compared": 5540,
+    "next_after_missed": 160,
+    "next_flagged_after_missed": 64,
+    "next_after_found": 205,
+    "next_flagged_after_found": 21
+   },
+   "constructed_verdicts": [
+    [
+     "Not defective",
+     "Not defective"
+    ],
+    [
+     "C1",
+     "C1"
+    ],
+    [
+     "C2",
+     "C2"
+    ],
+    [
+     "C2",
+     "C2"
+    ],
+    [
+     "unmeasurable",
+     "unmeasurable"
+    ],
+    [
+     "unmeasurable",
+     "T"
+    ],
+    [
+     "unmeasurable",
+     "T"
+    ],
+    [
+     "unmeasurable",
+     "T"
+    ],
+    [
+     "C2",
+     "C2"
+    ],
+    [
+     "C1",
+     "C1"
+    ],
+    [
+     "Not defective",
+     "Not defective"
+    ]
+   ]
+  },
+  "zh": {
+   "pages": 6,
+   "clean": {
+    "segments": 64,
+    "compared": 58
+   },
+   "clean_verdicts_baseline": {
+    "Not defective": 51,
+    "T": 13
+   },
+   "clean_verdicts_shared_terms": {
+    "Not defective": 54,
+    "T": 10
+   },
+   "segments_with_another_sentence_count": 1,
+   "one_replaced_segment": {
+    "pages": 290,
+    "baseline_found": 58,
+    "baseline_false": 618,
+    "shared_found": 161,
+    "shared_false": 698,
+    "clean_compared": 3080,
+    "next_after_missed": 115,
+    "next_flagged_after_missed": 68,
+    "next_after_found": 145,
+    "next_flagged_after_found": 37
+   },
+   "constructed_verdicts": [
+    [
+     "Not defective",
+     "Not defective"
+    ],
+    [
+     "C1",
+     "C1"
+    ],
+    [
+     "C2",
+     "C2"
+    ],
+    [
+     "C2",
+     "C2"
+    ],
+    [
+     "unmeasurable",
+     "unmeasurable"
+    ],
+    [
+     "unmeasurable",
+     "T"
+    ],
+    [
+     "unmeasurable",
+     "T"
+    ],
+    [
+     "unmeasurable",
+     "T"
+    ],
+    [
+     "C2",
+     "C2"
+    ],
+    [
+     "C1",
+     "C1"
+    ],
+    [
+     "Not defective",
+     "Not defective"
+    ]
+   ]
+  }
+ },
+ "second_reading": {
+  "rows": 10161,
+  "same": 10161,
+  "verdicts_seen": {
+   "Not defective": 17783,
+   "T": 2509,
+   "C1": 8,
+   "C2": 12,
+   "unmeasurable": 10
+  },
+  "changed_verdicts_per_deliberate_change": {
+   "T reference is the segment directly before": 716,
+   "baseline reference is the segment directly before": 149,
+   "D is compared with the baseline reference": 306,
+   "shared-terms threshold 0.25": 1666,
+   "C1 threshold 0.40": 4,
+   "English markers without the closing word boundary": 1,
+   "a missing value counts as clean": 2
+  }
+ },
+ "probes": {
+  "nothing changed": {
+   "stopped": false,
+   "message": "",
+   "reported_engine": "measure_text(segment, extended=True), udah-scorer 0.2.1",
+   "reported_sentences": 10
+  },
+  "baseline rule file edited": {
+   "stopped": true,
+   "message": " sha256 mismatch: b508b795f942d3300cb8f9d4d951803f33f7a34289d86575afc6e5242aa61314 != 41c56df9b0113953252d61cc2d37a878814b12e512360aec45fc3e86cbc8928d",
+   "reported_engine": null,
+   "reported_sentences": null
+  },
+  "baseline rule file with CRLF line ends": {
+   "stopped": true,
+   "message": " sha256 mismatch: 870ce54f70e261d0dd610aab805bc85cf92d27129156f21fe56b9b591a284809 != 41c56df9b0113953252d61cc2d37a878814b12e512360aec45fc3e86cbc8928d",
+   "reported_engine": null,
+   "reported_sentences": null
+  },
+  "second rule file edited": {
+   "stopped": false,
+   "message": "",
+   "reported_engine": "measure_text(segment, extended=True), udah-scorer 0.2.1",
+   "reported_sentences": 10
+  },
+  "second rule file missing": {
+   "stopped": false,
+   "message": "",
+   "reported_engine": "measure_text(segment, extended=True), udah-scorer 0.2.1",
+   "reported_sentences": 10
+  },
+  "--rules names another file that says 5 sentences": {
+   "stopped": false,
+   "message": "",
+   "reported_engine": "measure_text(segment, extended=True), udah-scorer 0.2.1",
+   "reported_sentences": 5
+  },
+  "another engine version": {
+   "stopped": false,
+   "message": "",
+   "reported_engine": "measure_text(segment, extended=True), udah-scorer 0.2.1",
+   "reported_sentences": 10
+  },
+  "a segment with the wrong sentence count": {
+   "stopped": true,
+   "message": "e rule file says 10 sentences per segment, the corpus gives segment 1: 9. Resolve this before scoring; --allow-length-mismatch is for smoke runs only.",
+   "reported_engine": null,
+   "reported_sentences": null
+  }
+ }
+}
