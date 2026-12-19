@@ -26,7 +26,7 @@ looked at, and no text was changed because of a score.
 
 | file | sha256 | log entry |
 |---|---|---|
-| `answer_key.json` (not published yet) | `32be2e75a17cc6933fef986bae3c11d10a7f3960fe05068f33045237c6fd61c2` | 228 |
+| `answer_key.json` | `32be2e75a17cc6933fef986bae3c11d10a7f3960fe05068f33045237c6fd61c2` | 228 |
 | `blind_en.txt` | `7c67c51be6d9830a2d38421c888623ba939bb1c5011ae38b40796351d7e61cea` | 229 |
 | `blind_zh.txt` | `66606b69c48540d4272987df164627cd479a3f7f0eb4d4671840d21309d6178d` | 230 |
 | `compare_v2.py` | `b97a44fa4a3298a0e43148e9f7995fbe9370da7d382889215feed7821b065ec9` | 231 |
@@ -45,3 +45,29 @@ The key contains a random salt, so its hash cannot be found by trying every poss
        python compare_v2.py scores.json scores.json.run.json answer_key.json
 
 With 8 segments per document, the result is counts, not rates.
+
+## Result
+
+Guanghao published `scores.json` (sha256 `9c319ef8...`) and its run record on 2026-12-19, before the key. A second run on
+our side gives the same scores and verdicts. Only `meta.rule_file`, a local path, differs. To recompute the counts:
+
+    python compare_v2.py scores.json scores.json.run.json answer_key.json
+
+| | baseline, English | shared terms, English | baseline, Chinese | shared terms, Chinese |
+|---|---|---|---|---|
+| planted defects flagged, any type | 0 of 4 | 3 of 4 | 2 of 4 | 2 of 4 |
+| planted defects flagged with the right type | 0 of 4 | 1 of 4 | 0 of 4 | 1 of 4 |
+| clean segments flagged | 0 of 4 | 1 of 4 | 1 of 4 | 1 of 4 |
+
+- **T.** Each document has one T segment. Shared terms finds both, and the baseline finds none.
+- **T on other segments.** Shared terms also gives T to 5 of the 14 segments without a planted T, the baseline to 3 of 14.
+  Every contradiction that counts as flagged has the verdict T, so it is flagged for the wrong reason.
+- **C1 and C2.** No contradiction (0 of 6) gets its own type. A is 0.00 or 0.06 on this set, below both thresholds.
+  This was known before the key and is not a detection result.
+- **Limits.** Two T segments are too few for a detection rate.
+
+Before the texts were published, we ran the frozen script on them once, to see that it accepts the files. The output was
+deleted and not looked at.
+
+`evidence_checks.py` belongs to the review of `evidence_pack_template.md`: with an edited verdict and an updated run
+record, checks K1 to K5 still pass. A new scoring run and the sha256 published in the issue both show the edit.

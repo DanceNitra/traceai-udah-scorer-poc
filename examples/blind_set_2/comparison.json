@@ -1,0 +1,118 @@
+{
+ "key_sha256": "32be2e75a17cc6933fef986bae3c11d10a7f3960fe05068f33045237c6fd61c2",
+ "scores_sha256": "9c319ef8a19bfd22303577c358a54893f73c0b733c2bedc155e235f6fe3b76bf",
+ "documents": {
+  "en": {
+   "verdict_baseline": {
+    "defects": 4,
+    "found_any_type": 0,
+    "found_right_type": 0,
+    "defects_called_clean": 4,
+    "defects_unmeasurable": 0,
+    "clean": 4,
+    "clean_flagged": 0,
+    "clean_unmeasurable": 0,
+    "by_type": {
+     "C2": {
+      "planted": 2,
+      "found_any_type": 0,
+      "found_right_type": 0
+     },
+     "T": {
+      "planted": 1,
+      "found_any_type": 0,
+      "found_right_type": 0
+     },
+     "C1": {
+      "planted": 1,
+      "found_any_type": 0,
+      "found_right_type": 0
+     }
+    }
+   },
+   "verdict_new": {
+    "defects": 4,
+    "found_any_type": 3,
+    "found_right_type": 1,
+    "defects_called_clean": 1,
+    "defects_unmeasurable": 0,
+    "clean": 4,
+    "clean_flagged": 1,
+    "clean_unmeasurable": 0,
+    "by_type": {
+     "C2": {
+      "planted": 2,
+      "found_any_type": 2,
+      "found_right_type": 0
+     },
+     "T": {
+      "planted": 1,
+      "found_any_type": 1,
+      "found_right_type": 1
+     },
+     "C1": {
+      "planted": 1,
+      "found_any_type": 0,
+      "found_right_type": 0
+     }
+    }
+   }
+  },
+  "zh": {
+   "verdict_baseline": {
+    "defects": 4,
+    "found_any_type": 2,
+    "found_right_type": 0,
+    "defects_called_clean": 2,
+    "defects_unmeasurable": 0,
+    "clean": 4,
+    "clean_flagged": 1,
+    "clean_unmeasurable": 0,
+    "by_type": {
+     "C1": {
+      "planted": 2,
+      "found_any_type": 1,
+      "found_right_type": 0
+     },
+     "C2": {
+      "planted": 1,
+      "found_any_type": 1,
+      "found_right_type": 0
+     },
+     "T": {
+      "planted": 1,
+      "found_any_type": 0,
+      "found_right_type": 0
+     }
+    }
+   },
+   "verdict_new": {
+    "defects": 4,
+    "found_any_type": 2,
+    "found_right_type": 1,
+    "defects_called_clean": 2,
+    "defects_unmeasurable": 0,
+    "clean": 4,
+    "clean_flagged": 1,
+    "clean_unmeasurable": 0,
+    "by_type": {
+     "C1": {
+      "planted": 2,
+      "found_any_type": 1,
+      "found_right_type": 0
+     },
+     "C2": {
+      "planted": 1,
+      "found_any_type": 0,
+      "found_right_type": 0
+     },
+     "T": {
+      "planted": 1,
+      "found_any_type": 1,
+      "found_right_type": 1
+     }
+    }
+   }
+  }
+ }
+}

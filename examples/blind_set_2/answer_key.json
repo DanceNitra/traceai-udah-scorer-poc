@@ -1,0 +1,149 @@
+{
+  "salt": "291a0b79ddf1e18b15b6ed4c7082fe32",
+  "languages": {
+    "en": {
+      "document": "blind_en.txt",
+      "document_sha256": "7c67c51be6d9830a2d38421c888623ba939bb1c5011ae38b40796351d7e61cea",
+      "segments": [
+        {
+          "segment": 1,
+          "defective": false
+        },
+        {
+          "segment": 2,
+          "defective": true,
+          "sentences": [
+            {
+              "number": 3,
+              "text": "The loan period for a book is four weeks."
+            },
+            {
+              "number": 7,
+              "text": "The loan period for a book is seven days."
+            }
+          ],
+          "type": "C2"
+        },
+        {
+          "segment": 3,
+          "defective": false
+        },
+        {
+          "segment": 4,
+          "defective": true,
+          "sentences": [
+            {
+              "number": 4,
+              "text": "Readers under fifteen years pay no late fee."
+            },
+            {
+              "number": 9,
+              "text": "Readers under fifteen years pay the same late fee as adults."
+            }
+          ],
+          "type": "C2"
+        },
+        {
+          "segment": 5,
+          "defective": true,
+          "type": "T"
+        },
+        {
+          "segment": 6,
+          "defective": true,
+          "sentences": [
+            {
+              "number": 2,
+              "text": "A reservation costs the reader nothing."
+            },
+            {
+              "number": 7,
+              "text": "However, the library charges two euros for each reservation."
+            }
+          ],
+          "type": "C1"
+        },
+        {
+          "segment": 7,
+          "defective": false
+        },
+        {
+          "segment": 8,
+          "defective": false
+        }
+      ]
+    },
+    "zh": {
+      "document": "blind_zh.txt",
+      "document_sha256": "66606b69c48540d4272987df164627cd479a3f7f0eb4d4671840d21309d6178d",
+      "segments": [
+        {
+          "segment": 1,
+          "defective": false
+        },
+        {
+          "segment": 2,
+          "defective": true,
+          "sentences": [
+            {
+              "number": 4,
+              "text": "六岁以下的儿童免费进入博物馆。"
+            },
+            {
+              "number": 10,
+              "text": "但是六岁以下的儿童也要购买全价门票。"
+            }
+          ],
+          "type": "C1"
+        },
+        {
+          "segment": 3,
+          "defective": false
+        },
+        {
+          "segment": 4,
+          "defective": true,
+          "sentences": [
+            {
+              "number": 1,
+              "text": "观众可以在博物馆的展厅里拍照。"
+            },
+            {
+              "number": 8,
+              "text": "博物馆的所有展厅都禁止观众拍照。"
+            }
+          ],
+          "type": "C2"
+        },
+        {
+          "segment": 5,
+          "defective": false
+        },
+        {
+          "segment": 6,
+          "defective": true,
+          "sentences": [
+            {
+              "number": 3,
+              "text": "小手提包可以带进展厅。"
+            },
+            {
+              "number": 10,
+              "text": "但是任何手提包，无论大小，都不能带进展厅。"
+            }
+          ],
+          "type": "C1"
+        },
+        {
+          "segment": 7,
+          "defective": false
+        },
+        {
+          "segment": 8,
+          "defective": true,
+          "type": "T"
+        }
+      ]
+    }
+  }
+}
