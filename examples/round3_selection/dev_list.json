@@ -1,0 +1,489 @@
+{
+ "window": "dev",
+ "dates": [
+  "2013-12-31T23:59:59",
+  "2016-01-01T00:00:00"
+ ],
+ "drand_round": 5000000,
+ "drand_time": "2025-04-23T17:57:00+00:00",
+ "randomness": "1e34f63155d517d1ae660021f12010acbbe1ab0dd7f2af3128830216c89af76d",
+ "engine": "0.2.1",
+ "languages": {
+  "en": {
+   "pages": [
+    376,
+    437,
+    356,
+    446,
+    422,
+    577,
+    40,
+    88,
+    461
+   ],
+   "dropped": {
+    "fewer than 3 segments": 67,
+    "a segment does not count as 10 sentences": 2
+   },
+   "documents": [
+    {
+     "id": 507311,
+     "date": "2015-02-04T14:56:25",
+     "link": "https://globalvoices.org/2015/02/04/who-do-we-lose-with-internet-censorship-and-control/",
+     "segments": 7,
+     "replaced": {
+      "segment": 7,
+      "from_id": 516993,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 506541,
+     "date": "2015-02-05T00:09:22",
+     "link": "https://globalvoices.org/2015/02/05/with-the-falling-price-of-petrol-pakistan-plunges-into-a-deeper-fuel-crisis/",
+     "segments": 3,
+     "replaced": {
+      "segment": 2,
+      "from_id": 519779,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 506802,
+     "date": "2015-02-05T10:08:04",
+     "link": "https://globalvoices.org/2015/02/05/elections-are-coming-up-in-nigeria-here-comes-the-mudslinging/",
+     "segments": 3,
+     "replaced": {
+      "segment": 2,
+      "from_id": 518351,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 518058,
+     "date": "2015-04-15T19:11:31",
+     "link": "https://globalvoices.org/2015/04/15/tajik-authorities-hunt-the-hijab-and-battle-the-bearded/",
+     "segments": 4,
+     "replaced": {
+      "segment": 4,
+      "from_id": 516993,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 518351,
+     "date": "2015-04-16T02:57:27",
+     "link": "https://globalvoices.org/2015/04/16/theres-already-a-rap-song-dedicated-to-russias-twerking-bee-costumed-teens/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 544736,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 515665,
+     "date": "2015-04-16T11:18:12",
+     "link": "https://globalvoices.org/2015/04/16/arab-gulf-countries-crackdown-on-anti-war-voices-has-a-long-history/",
+     "segments": 5,
+     "replaced": {
+      "segment": 5,
+      "from_id": 518058,
+      "from_segment": 4
+     }
+    },
+    {
+     "id": 516993,
+     "date": "2015-04-16T16:04:25",
+     "link": "https://globalvoices.org/2015/04/16/what-does-censoring-nude-art-say-about-us-and-our-social-networks/",
+     "segments": 3,
+     "replaced": {
+      "segment": 2,
+      "from_id": 515665,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 502648,
+     "date": "2014-12-29T21:25:31",
+     "link": "https://globalvoices.org/2014/12/29/with-protesters-under-threat-hong-kong-must-increase-transparency-on-personal-data-requests/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 515412,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 519779,
+     "date": "2015-04-27T08:23:15",
+     "link": "https://globalvoices.org/2015/04/27/southeast-asian-activists-unite-in-peoples-walk-ahead-of-regional-leaders-summit/",
+     "segments": 3,
+     "replaced": {
+      "segment": 2,
+      "from_id": 522345,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 517680,
+     "date": "2015-04-27T11:42:04",
+     "link": "https://globalvoices.org/2015/04/27/the-curious-chronology-of-russian-twitter-bots/",
+     "segments": 4,
+     "replaced": {
+      "segment": 2,
+      "from_id": 518058,
+      "from_segment": 4
+     }
+    },
+    {
+     "id": 519430,
+     "date": "2015-04-28T03:02:43",
+     "link": "https://globalvoices.org/2015/04/28/peru-struggles-to-navigate-the-needs-of-intelligence-collection-and-privacy-rights/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 519779,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 515654,
+     "date": "2015-03-28T10:33:15",
+     "link": "https://globalvoices.org/2015/03/28/how-one-woman-fought-one-of-the-worlds-biggest-oil-companies-and-won/",
+     "segments": 5,
+     "replaced": {
+      "segment": 5,
+      "from_id": 544810,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 515412,
+     "date": "2015-03-28T13:30:44",
+     "link": "https://globalvoices.org/2015/03/28/pakistani-journalist-and-blogger-remains-in-exile-one-year-after-violent-attack/",
+     "segments": 3,
+     "replaced": {
+      "segment": 2,
+      "from_id": 518351,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 545012,
+     "date": "2015-10-29T05:28:24",
+     "link": "https://globalvoices.org/2015/10/29/women-survivors-speak-out-about-indonesias-1965-mass-killings/",
+     "segments": 5,
+     "replaced": {
+      "segment": 2,
+      "from_id": 453694,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 544810,
+     "date": "2015-10-29T09:09:35",
+     "link": "https://globalvoices.org/2015/10/29/tajikistans-aylan-a-migrant-child-dies-in-the-arms-of-the-russian-authorities/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 515665,
+      "from_segment": 5
+     }
+    },
+    {
+     "id": 545013,
+     "date": "2015-10-29T12:17:25",
+     "link": "https://globalvoices.org/2015/10/29/want-to-research-the-russian-internet-but-dont-speak-russian-we-can-help/",
+     "segments": 5,
+     "replaced": {
+      "segment": 2,
+      "from_id": 515654,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 544736,
+     "date": "2015-10-29T13:42:17",
+     "link": "https://globalvoices.org/2015/10/29/indian-scholars-return-their-national-awards-to-protest-rising-intolerance/",
+     "segments": 4,
+     "replaced": {
+      "segment": 2,
+      "from_id": 515654,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 454792,
+     "date": "2014-02-02T21:57:50",
+     "link": "https://globalvoices.org/2014/02/02/13-olympic-memes-as-sochi-games-approach/",
+     "segments": 6,
+     "replaced": {
+      "segment": 4,
+      "from_id": 522345,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 453694,
+     "date": "2014-02-02T23:41:20",
+     "link": "https://globalvoices.org/2014/02/02/political-pressure-on-serbian-media-begins-to-show-on-tv/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 454792,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 522345,
+     "date": "2015-05-14T22:21:01",
+     "link": "https://globalvoices.org/2015/05/14/israeli-feminist-professor/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 545012,
+      "from_segment": 1
+     }
+    }
+   ]
+  },
+  "zh": {
+   "pages": [
+    13,
+    31,
+    1,
+    8,
+    30,
+    23,
+    12,
+    34
+   ],
+   "dropped": {
+    "fewer than 3 segments": 57
+   },
+   "documents": [
+    {
+     "id": 13528,
+     "date": "2014-05-14T00:40:45",
+     "link": "https://zhs.globalvoices.org/2014/05/14/13528/",
+     "segments": 5,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13330,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 15138,
+     "date": "2015-03-29T20:51:18",
+     "link": "https://zhs.globalvoices.org/2015/03/29/15138/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13076,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 14135,
+     "date": "2015-03-30T00:12:32",
+     "link": "https://zhs.globalvoices.org/2015/03/30/14135/",
+     "segments": 4,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13528,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 14153,
+     "date": "2015-04-05T23:33:30",
+     "link": "https://zhs.globalvoices.org/2015/04/05/14153/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13837,
+      "from_segment": 4
+     }
+    },
+    {
+     "id": 14156,
+     "date": "2015-04-07T12:20:55",
+     "link": "https://zhs.globalvoices.org/2015/04/07/14156/",
+     "segments": 5,
+     "replaced": {
+      "segment": 4,
+      "from_id": 14105,
+      "from_segment": 4
+     }
+    },
+    {
+     "id": 14159,
+     "date": "2015-04-07T13:56:19",
+     "link": "https://zhs.globalvoices.org/2015/04/07/14159/",
+     "segments": 4,
+     "replaced": {
+      "segment": 3,
+      "from_id": 14121,
+      "from_segment": 6
+     }
+    },
+    {
+     "id": 13076,
+     "date": "2014-01-04T11:59:59",
+     "link": "https://zhs.globalvoices.org/2014/01/04/13076/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13828,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 13096,
+     "date": "2014-01-12T12:32:49",
+     "link": "https://zhs.globalvoices.org/2014/01/12/13096/",
+     "segments": 7,
+     "replaced": {
+      "segment": 7,
+      "from_id": 14153,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 13295,
+     "date": "2014-03-22T15:07:15",
+     "link": "https://zhs.globalvoices.org/2014/03/22/13295/",
+     "segments": 5,
+     "replaced": {
+      "segment": 2,
+      "from_id": 13096,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 13330,
+     "date": "2014-03-27T23:09:13",
+     "link": "https://zhs.globalvoices.org/2014/03/27/13330/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13841,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 14105,
+     "date": "2015-03-17T15:28:05",
+     "link": "https://zhs.globalvoices.org/2015/03/17/14105/",
+     "segments": 4,
+     "replaced": {
+      "segment": 2,
+      "from_id": 13076,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 14114,
+     "date": "2015-03-22T15:35:08",
+     "link": "https://zhs.globalvoices.org/2015/03/22/14114/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13841,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 14121,
+     "date": "2015-03-24T14:09:40",
+     "link": "https://zhs.globalvoices.org/2015/03/24/14121/",
+     "segments": 6,
+     "replaced": {
+      "segment": 2,
+      "from_id": 13076,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 13828,
+     "date": "2014-11-15T10:21:19",
+     "link": "https://zhs.globalvoices.org/2014/11/15/13828/",
+     "segments": 3,
+     "replaced": {
+      "segment": 2,
+      "from_id": 13330,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 13837,
+     "date": "2014-11-15T11:59:54",
+     "link": "https://zhs.globalvoices.org/2014/11/15/13837/",
+     "segments": 6,
+     "replaced": {
+      "segment": 4,
+      "from_id": 14156,
+      "from_segment": 4
+     }
+    },
+    {
+     "id": 13841,
+     "date": "2014-11-17T21:48:08",
+     "link": "https://zhs.globalvoices.org/2014/11/17/13841/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 13528,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 13847,
+     "date": "2014-11-30T23:23:40",
+     "link": "https://zhs.globalvoices.org/2014/11/30/13847/",
+     "segments": 4,
+     "replaced": {
+      "segment": 4,
+      "from_id": 14248,
+      "from_segment": 1
+     }
+    },
+    {
+     "id": 13448,
+     "date": "2014-05-04T23:13:04",
+     "link": "https://zhs.globalvoices.org/2014/05/04/13448/",
+     "segments": 7,
+     "replaced": {
+      "segment": 7,
+      "from_id": 14153,
+      "from_segment": 3
+     }
+    },
+    {
+     "id": 13452,
+     "date": "2014-05-06T19:46:07",
+     "link": "https://zhs.globalvoices.org/2014/05/06/13452/",
+     "segments": 3,
+     "replaced": {
+      "segment": 3,
+      "from_id": 14114,
+      "from_segment": 2
+     }
+    },
+    {
+     "id": 14248,
+     "date": "2015-06-19T23:35:40",
+     "link": "https://zhs.globalvoices.org/2015/06/19/14248/",
+     "segments": 3,
+     "replaced": {
+      "segment": 2,
+      "from_id": 13841,
+      "from_segment": 1
+     }
+    }
+   ]
+  }
+ }
+}
