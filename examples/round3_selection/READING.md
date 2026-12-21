@@ -1,6 +1,6 @@
 # Round 3: how to read the result
 
-Guanghao Li confirmed points 1, 3 and 4 on 2026-12-21. The page is frozen when its sha256 is published in the issue. After that it does not change.
+Guanghao Li confirmed points 1, 3, 4 and 5 on 2026-12-21. The page is frozen when its sha256 is published in the issue. After that it does not change.
 
 1. **The rule tested is B.** The frozen rule of round 2 runs next to it, as the reference.
 2. **Two figures per language:** clean flagged and replaced found, from `score_round3.py`.
@@ -29,6 +29,6 @@ One comment in the issue publishes, before the drand round:
 
 - the sha256 of `select_round3.py`, `score_round3.py` and this page, as stored in the repository (LF line ends)
 - the drand round number, udah-scorer 0.2.1 and py_ecc 8.0.0
-- the command. The time of that comment is the value of `--frozen-at`.
+- the command. Its `--frozen-at` time is not earlier than that comment, and the drand round is later than both.
 
 After the run, `round3.json` and the result are published with their sha256. `run_frozen.py` belongs to round 2 and is not used here.
