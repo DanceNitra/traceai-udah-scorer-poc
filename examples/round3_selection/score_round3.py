@@ -10,6 +10,7 @@ Share = the part of a segment's 10 top terms that occur in another segment. T me
 Two figures per language:
   clean flagged   documents as published: segments with T, of the segments after the first one
   replaced found  one segment replaced: documents in which that segment gets T
+A language passes when clean flagged is 20% or less and replaced found is 80% or more.
 The 95% interval comes from 10000 random draws of whole documents.
 """
 import argparse, functools, hashlib, json, random
@@ -17,6 +18,7 @@ import udah_scorer
 from udah_scorer import multilingual, trajectory_v3_ultra as core
 
 TERMS, LIMIT, DRAWS = 10, 0.15, 10000
+MAX_CLEAN, MIN_FOUND = 20, 80             # percent
 ENGINE = {"multilingual.py": "f0e1f0051468a2b10e21116ba977e3446435a0d300a5afee59addc75cfde30e1",
           "trajectory_v3_ultra.py": "37a2c0318679136a278a040406a13df771a514dfaf263e19005bd58fd51e2679"}      # udah-scorer 0.2.1 from PyPI
 prepare = functools.lru_cache(None)(lambda t: multilingual.prepare(t, TERMS))
@@ -30,6 +32,7 @@ def share(a, b, small):
 
 def verdicts(doc, rule):
     """True = T for each segment. A segment without terms gets no T."""
+    assert len(doc) >= 2, "a document needs 2 segments"
     if rule == "B":
         s = [[share(t, u, True) for j, u in enumerate(doc) if j != i] for i, t in enumerate(doc)]
         return [x[0] is not None and max(x) < LIMIT for x in s]
@@ -58,6 +61,8 @@ def score(docs, rule, seed=0):
     for k, p in (("clean_flagged", clean), ("replaced_found", found)):
         a, n = sum(x for x, _ in p), sum(m for _, m in p)
         out[k] = {"count": a, "of": n, "share": round(a / n, 3), "interval_95": interval(p, random.Random(seed))}
+    c, f = out["clean_flagged"], out["replaced_found"]
+    out["passes"] = c["count"] * 100 <= MAX_CLEAN * c["of"] and f["count"] * 100 >= MIN_FOUND * f["of"]
     return out
 
 
