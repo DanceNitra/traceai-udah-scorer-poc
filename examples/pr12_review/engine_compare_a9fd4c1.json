@@ -1,0 +1,170 @@
+{
+ "versions": [
+  "0.2.1",
+  "0.2.2"
+ ],
+ "text": {
+  "policy pages en": {
+   "segments": 85,
+   "U_changed": 73,
+   "D_changed": 60,
+   "A_changed": 0,
+   "core_changed": 61,
+   "baseline_changed": 2,
+   "shared_changed": 0,
+   "median_U": [
+    0.51,
+    0.438
+   ],
+   "without_latin_letters": 0,
+   "scores_changed_without_latin_letters": 0
+  },
+  "policy pages zh": {
+   "segments": 64,
+   "U_changed": 1,
+   "D_changed": 7,
+   "A_changed": 0,
+   "core_changed": 7,
+   "baseline_changed": 1,
+   "shared_changed": 0,
+   "median_U": [
+    0.163,
+    0.163
+   ],
+   "without_latin_letters": 40,
+   "scores_changed_without_latin_letters": 0
+  },
+  "Global Voices before 2016 en": {
+   "segments": 387,
+   "U_changed": 333,
+   "D_changed": 368,
+   "A_changed": 0,
+   "core_changed": 368,
+   "baseline_changed": 20,
+   "shared_changed": 0,
+   "median_U": [
+    0.737,
+    0.56
+   ],
+   "without_latin_letters": 0,
+   "scores_changed_without_latin_letters": 0
+  },
+  "Global Voices before 2016 zh": {
+   "segments": 290,
+   "U_changed": 130,
+   "D_changed": 253,
+   "A_changed": 0,
+   "core_changed": 251,
+   "baseline_changed": 22,
+   "shared_changed": 0,
+   "median_U": [
+    0.476,
+    0.434
+   ],
+   "without_latin_letters": 17,
+   "scores_changed_without_latin_letters": 0
+  },
+  "blind set 2 en": {
+   "segments": 8,
+   "U_changed": 8,
+   "D_changed": 8,
+   "A_changed": 0,
+   "core_changed": 8,
+   "baseline_changed": 0,
+   "shared_changed": 0,
+   "median_U": [
+    0.607,
+    0.563
+   ],
+   "without_latin_letters": 0,
+   "scores_changed_without_latin_letters": 0
+  },
+  "blind set 2 zh": {
+   "segments": 8,
+   "U_changed": 0,
+   "D_changed": 0,
+   "A_changed": 0,
+   "core_changed": 0,
+   "baseline_changed": 0,
+   "shared_changed": 0,
+   "median_U": [
+    0.263,
+    0.263
+   ],
+   "without_latin_letters": 8,
+   "scores_changed_without_latin_letters": 0
+  }
+ },
+ "splits": {
+  "p.m. ends a sentence": [
+   [
+    "The museum closes at 5 p.m.",
+    "The shop stays open."
+   ],
+   [
+    "The museum closes at 5 p.m.",
+    "The shop stays open."
+   ]
+  ],
+  "U.S. ends a sentence": [
+   [
+    "He moved to the U.S.",
+    "The family followed."
+   ],
+   [
+    "He moved to the U.S.",
+    "The family followed."
+   ]
+  ],
+  "Inc. ends a sentence": [
+   [
+    "She works at Acme Inc.",
+    "The office is in Nitra."
+   ],
+   [
+    "She works at Acme Inc.",
+    "The office is in Nitra."
+   ]
+  ],
+  "U.S. inside a sentence": [
+   [
+    "The U.S.",
+    "economy grew.",
+    "Prices fell."
+   ],
+   [
+    "The U.S. economy grew.",
+    "Prices fell."
+   ]
+  ],
+  "no. ends a sentence": [
+   [
+    "The answer is no. The rule stays."
+   ],
+   [
+    "The answer is no.",
+    "The rule stays."
+   ]
+  ],
+  "No. 5": [
+   [
+    "See No. 5 for details.",
+    "Then stop."
+   ],
+   [
+    "See No. 5 for details.",
+    "Then stop."
+   ]
+  ]
+ },
+ "all": {
+  "segments": 842,
+  "U_changed": 545,
+  "D_changed": 696,
+  "A_changed": 0,
+  "baseline_changed": 45,
+  "shared_changed": 0,
+  "without_latin_letters": 65,
+  "scores_changed_without_latin_letters": 0
+ }
+}

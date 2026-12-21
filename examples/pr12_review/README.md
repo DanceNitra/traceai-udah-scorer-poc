@@ -21,3 +21,7 @@
 - `run_frozen.py` stops with version 0.2.2 and writes no result.
 
 The development posts come from Global Voices (CC BY 3.0). Run `../false_t_dev/fetch_gv.py` first.
+
+**Follow-up commit `a9fd4c1`** (`engine_compare_a9fd4c1.json`): `presplit` splits again after `p.m.`, `U.S.` and `Inc.` when the
+next word starts with a capital letter, and the 43 tests pass. On the same 842 segments, U changes in 545, D in 696, A in 0, the
+baseline verdict in 45, and the shared terms verdict in 0. "The U.S. President spoke." is still split after "U.S.", as in 0.2.1.

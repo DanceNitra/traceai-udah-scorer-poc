@@ -1,0 +1,155 @@
+{
+ "frozen": {
+  "articles_sha256": "878a0fc2d3388cbb8f90f60b4acb6de7d4c3977662efc231789bb5216cb714c8",
+  "window": "dev",
+  "drand_round": 5000000,
+  "rule": "frozen",
+  "engine": "0.2.1",
+  "languages": {
+   "en": {
+    "documents": 20,
+    "clean_flagged": {
+     "count": 34,
+     "of": 58,
+     "share": 0.586,
+     "interval_95": [
+      0.436,
+      0.723
+     ]
+    },
+    "replaced_found": {
+     "count": 20,
+     "of": 20,
+     "share": 1.0,
+     "interval_95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "zh": {
+    "documents": 20,
+    "clean_flagged": {
+     "count": 29,
+     "of": 64,
+     "share": 0.453,
+     "interval_95": [
+      0.27,
+      0.642
+     ]
+    },
+    "replaced_found": {
+     "count": 20,
+     "of": 20,
+     "share": 1.0,
+     "interval_95": [
+      1.0,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "A": {
+  "articles_sha256": "878a0fc2d3388cbb8f90f60b4acb6de7d4c3977662efc231789bb5216cb714c8",
+  "window": "dev",
+  "drand_round": 5000000,
+  "rule": "A",
+  "engine": "0.2.1",
+  "languages": {
+   "en": {
+    "documents": 20,
+    "clean_flagged": {
+     "count": 4,
+     "of": 58,
+     "share": 0.069,
+     "interval_95": [
+      0.0,
+      0.148
+     ]
+    },
+    "replaced_found": {
+     "count": 19,
+     "of": 20,
+     "share": 0.95,
+     "interval_95": [
+      0.85,
+      1.0
+     ]
+    }
+   },
+   "zh": {
+    "documents": 20,
+    "clean_flagged": {
+     "count": 21,
+     "of": 64,
+     "share": 0.328,
+     "interval_95": [
+      0.19,
+      0.477
+     ]
+    },
+    "replaced_found": {
+     "count": 20,
+     "of": 20,
+     "share": 1.0,
+     "interval_95": [
+      1.0,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "B": {
+  "articles_sha256": "878a0fc2d3388cbb8f90f60b4acb6de7d4c3977662efc231789bb5216cb714c8",
+  "window": "dev",
+  "drand_round": 5000000,
+  "rule": "B",
+  "engine": "0.2.1",
+  "languages": {
+   "en": {
+    "documents": 20,
+    "clean_flagged": {
+     "count": 1,
+     "of": 58,
+     "share": 0.017,
+     "interval_95": [
+      0.0,
+      0.054
+     ]
+    },
+    "replaced_found": {
+     "count": 18,
+     "of": 20,
+     "share": 0.9,
+     "interval_95": [
+      0.75,
+      1.0
+     ]
+    }
+   },
+   "zh": {
+    "documents": 20,
+    "clean_flagged": {
+     "count": 13,
+     "of": 64,
+     "share": 0.203,
+     "interval_95": [
+      0.102,
+      0.317
+     ]
+    },
+    "replaced_found": {
+     "count": 20,
+     "of": 20,
+     "share": 1.0,
+     "interval_95": [
+      1.0,
+      1.0
+     ]
+    }
+   }
+  }
+ }
+}
