@@ -1,0 +1,53 @@
+{
+ "articles_sha256": "79a9e65649d5bfbd2acaa57d56484f3e0d7a94e0839eb1f5d6ac2a7d6df6a865",
+ "window": "test",
+ "drand_round": 6753206,
+ "rule": "frozen",
+ "engine": "0.2.1",
+ "languages": {
+  "en": {
+   "documents": 120,
+   "clean_flagged": {
+    "count": 156,
+    "of": 352,
+    "share": 0.443,
+    "interval_95": [
+     0.376,
+     0.512
+    ]
+   },
+   "replaced_found": {
+    "count": 115,
+    "of": 120,
+    "share": 0.958,
+    "interval_95": [
+     0.917,
+     0.992
+    ]
+   },
+   "passes": false
+  },
+  "zh": {
+   "documents": 120,
+   "clean_flagged": {
+    "count": 207,
+    "of": 354,
+    "share": 0.585,
+    "interval_95": [
+     0.506,
+     0.659
+    ]
+   },
+   "replaced_found": {
+    "count": 119,
+    "of": 120,
+    "share": 0.992,
+    "interval_95": [
+     0.975,
+     1.0
+    ]
+   },
+   "passes": false
+  }
+ }
+}

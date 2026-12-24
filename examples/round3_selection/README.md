@@ -28,5 +28,21 @@ from 2016 to 2025. From 2009 to 2013 it has 3402. No rule was run on posts of th
 random posts per language and counted the usable ones: 14 English and 19 Chinese, so about 2137 and 258 in the window.
 An earlier check of the filter counted the sentences of 20 posts from June 2011.
 
-**Text credit:** the articles in `dev.json` are by the authors of Global Voices, CC BY 3.0. The link of each article is in
+## Result of the test
+
+One run on 2026-12-24 from 02:00 to 02:31 UTC, with drand round 6753206 and the three frozen files. 120 documents per
+language, posts from January 2009 to December 2013.
+
+| Rule | English: clean flagged | English: replaced found | Chinese: clean flagged | Chinese: replaced found |
+|---|---|---|---|---|
+| B (tested) | 24 of 352 (6.8%) | 106 of 120 (88.3%) | 91 of 354 (25.7%) | 113 of 120 (94.2%) |
+| frozen (reference) | 156 of 352 (44.3%) | 115 of 120 (95.8%) | 207 of 354 (58.5%) | 119 of 120 (99.2%) |
+
+The limits are 20% or less clean flagged and 80% or more replaced found. **B passes in English and fails in Chinese.**
+
+    79a9e65649d5bfbd2acaa57d56484f3e0d7a94e0839eb1f5d6ac2a7d6df6a865  round3.json
+    0699309b26ff24bbfc40f2879e8c21df23153b968e495031089d55b09835a960  result_B.json
+    dc3d6103bc8af488d74efa40b6d581633e2b0fe257b02d0f6b93f8c42baaaf96  result_frozen.json
+
+**Text credit:** the articles in `dev.json` and `round3.json` are by the authors of Global Voices, CC BY 3.0. The link of each article is in
 the file. The text is cut into segments, and one segment per article has a replacement next to it.
