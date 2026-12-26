@@ -1,0 +1,48 @@
+name: round 3 selection
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [round3-runner]
+
+permissions:
+  contents: read
+
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: DanceNitra/traceai-udah-scorer-poc
+          ref: e9ade2122d6220bc68501c2cc8a7de7eb3fe5b0e
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the frozen files
+        working-directory: examples/round3_selection
+        run: |
+          grep -E " (round3|result_B|result_frozen)\.json$" README.md | sed 's/^ *//' > /tmp/published.txt
+          cat /tmp/published.txt
+          test "$(wc -l < /tmp/published.txt)" = 3
+          sha256sum select_round3.py score_round3.py READING.md
+          mkdir /tmp/run && cp select_round3.py score_round3.py /tmp/run/
+      - run: python -m pip install udah-scorer==0.2.1 py_ecc==8.0.0
+      - name: Select the articles
+        working-directory: /tmp/run
+        run: python select_round3.py --round 6753206 --window test --documents 120 --out round3.json --frozen-at 2026-12-22T12:00:00+00:00
+      - name: Score both rules
+        working-directory: /tmp/run
+        run: |
+          python score_round3.py round3.json --rule B --out result_B.json
+          python score_round3.py round3.json --rule frozen --out result_frozen.json
+          sha256sum round3.json result_B.json result_frozen.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: round3
+          path: /tmp/run/*.json
+      - name: Compare with the published files
+        working-directory: /tmp/run
+        run: sha256sum -c /tmp/published.txt
